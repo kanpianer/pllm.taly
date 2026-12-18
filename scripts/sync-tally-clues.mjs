@@ -18,6 +18,7 @@ export const FIELD_ORDER = [
   '已使用时长',
   '近期续费套餐时长',
   '证据链接',
+  '证据图片',
   '此前使用体验',
   '当前使用体验',
   '其他细节补充',
@@ -66,7 +67,15 @@ const LABELS = [
 ];
 
 export function normalizeAnswer(response, optionTextById = new Map()) {
-  const value = response?.formattedAnswer ?? response?.answer;
+  const rawValue = response?.answer;
+  if (
+    Array.isArray(rawValue) &&
+    rawValue.length > 0 &&
+    rawValue.every((item) => item && typeof item === 'object' && ('url' in item || 'mimeType' in item))
+  ) {
+    return `已上传 ${rawValue.length} 张证据图片，文件保存在 Tally，审核时查看。`;
+  }
+  const value = response?.formattedAnswer ?? rawValue;
   if (value === null || value === undefined) return '';
   if (Array.isArray(value)) {
     return value
@@ -192,7 +201,7 @@ export function issueBody(submission, answers) {
   lines.push(
     '### 审核提示',
     '',
-    '本 Issue 由 Tally 表单自动同步，尚未人工审核。社交媒体帖子链接只校验域名，未自动核实帖子作者和正文。',
+    '本 Issue 由 Tally 表单自动同步，尚未人工审核。社交媒体帖子链接只校验域名，未自动核实截图帖子的作者和内容。证据图片保存在 Tally，原始文件链接不写入公开 Issue。',
   );
   return lines.join('\n');
 }

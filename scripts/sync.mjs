@@ -18,6 +18,27 @@ const REPOSITORIES = [
 ];
 const GITHUB_TOKEN = process.env.GITHUB_TOKEN || '';
 const OUTPUT_FILE = path.join(__dirname, '../src/data/issues.json');
+const OVERRIDES_FILE = path.join(__dirname, '../src/data/classification-overrides.json');
+const CLASSIFICATION_OVERRIDES = fs.existsSync(OVERRIDES_FILE)
+  ? JSON.parse(fs.readFileSync(OVERRIDES_FILE, 'utf8'))
+  : { upstream: {} };
+const RISK_LABELS = {
+  runaway: { name: '已跑路', color: 'b60205' },
+  high: { name: '预警', color: 'd93f0b' },
+  warning: { name: '观察中 👀', color: '5750e0' },
+  resolved: { name: '已恢复', color: '0e8a16' },
+  archive: { name: '归档', color: '6a737d' },
+};
+
+function classificationOverride(issue, source) {
+  if (source !== 'upstream') return null;
+  const override = CLASSIFICATION_OVERRIDES.upstream?.[String(issue.number)];
+  if (!override || !RISK_LABELS[override.riskLevel]) return null;
+  const issueUpdated = Date.parse(issue.updated_at || issue.updatedAt || '');
+  const reviewedUpdated = Date.parse(override.reviewedUpdatedAt || '');
+  if (!Number.isNaN(issueUpdated) && !Number.isNaN(reviewedUpdated) && issueUpdated > reviewedUpdated) return null;
+  return override;
+}
 
 async function fetchJSON(url) {
   const headers = {
@@ -105,6 +126,8 @@ function cleanSummary(cleanedBody = '') {
 }
 
 function detectRiskLevel(issue, source = 'upstream') {
+  const override = classificationOverride(issue, source);
+  if (override) return override.riskLevel;
   const state = (issue.state || '').toUpperCase();
   const labels = (issue.labels || []).map((l) => (typeof l === 'string' ? l : l.name || ''));
   const title = issue.title || '';
@@ -195,7 +218,7 @@ function detectRiskLevel(issue, source = 'upstream') {
   return 'warning';
 }
 
-function normalizeLabels(issue, source, riskLevel) {
+function normalizeLabels(issue, source, riskLevel, hasOverride = false) {
   const labels = (issue.labels || []).map((l) => {
     let name = typeof l === 'string' ? l : l.name || '';
     if (name.includes('过久无人回应')) name = '过久无人回应 💤';
@@ -206,14 +229,15 @@ function normalizeLabels(issue, source, riskLevel) {
   if (source === 'site') {
     const additions = [{ name: '网站线索', color: '0e8a16' }];
     if ((issue.state || '').toUpperCase() === 'OPEN') additions.push({ name: '待审核', color: 'fbca04' });
-    if (riskLevel === 'runaway') additions.push({ name: '已跑路', color: 'b60205' });
-    else if (riskLevel === 'high') additions.push({ name: '预警', color: 'd93f0b' });
-    else if (riskLevel === 'warning') additions.push({ name: '观察中 👀', color: '5750e0' });
-    else if (riskLevel === 'resolved') additions.push({ name: '已恢复', color: '0e8a16' });
-    else additions.push({ name: '归档', color: '6a737d' });
+    additions.push(RISK_LABELS[riskLevel] || RISK_LABELS.warning);
     for (const label of additions) {
       if (!labels.some((item) => item.name === label.name)) labels.push(label);
     }
+  } else if (hasOverride) {
+    const categoryNames = new Set(Object.values(RISK_LABELS).map((label) => label.name));
+    const kept = labels.filter((label) => !categoryNames.has(label.name));
+    kept.push(RISK_LABELS[riskLevel] || RISK_LABELS.warning);
+    return kept;
   }
   return labels;
 }
@@ -323,7 +347,7 @@ async function sync() {
     const riskLevel = detectRiskLevel(issue, source);
     const cleanedBody = source === 'site' ? cleanSiteBody(issue.body || '') : cleanIssueBody(issue.body || '');
     const summary = cleanSummary(cleanedBody);
-    const labels = normalizeLabels(issue, source, riskLevel);
+    const labels = normalizeLabels(issue, source, riskLevel, Boolean(classificationOverride(issue, source)));
     const commentResult = commentsBySource.get(source);
     const freshComments = commentResult.commentsByIssue.get(issue.number) || [];
     const displayId = source === 'site' ? `site-${issue.number}` : issue.number;

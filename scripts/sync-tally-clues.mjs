@@ -5,7 +5,6 @@ export const FIELD_ORDER = [
   '机场网址',
   '机场状态',
   '异常开始日期',
-  '昵称',
   '使用的系统',
   '使用的客户端',
   '使用的运营商',
@@ -17,10 +16,10 @@ export const FIELD_ORDER = [
   '1 周内不可用天数',
   '已使用时长',
   '近期续费套餐时长',
-  '证据链接',
   '此前使用体验',
   '当前使用体验',
   '其他细节补充',
+  '昵称',
   '社交媒体帖子链接',
 ];
 
@@ -123,7 +122,7 @@ export function validateAnswers(answers) {
   if (answers['是否更新订阅链接'] === '是' && !['是', '否'].includes(answers['更新订阅是否成功'])) {
     errors.push('更新订阅后未填写是否成功');
   }
-  for (const field of ['机场网址', '证据链接']) {
+  for (const field of ['机场网址']) {
     if (answers[field] && !isHttpUrl(answers[field])) errors.push(`${field}不是有效网址`);
   }
   return errors;

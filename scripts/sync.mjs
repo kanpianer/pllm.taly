@@ -117,9 +117,9 @@ function detectRiskLevel(issue, source = 'upstream') {
     if (labels.some((l) => l.includes('已解决') || l.includes('误报') || l.includes('已恢复'))) return 'resolved';
     const status = airportStatus(issue.body || '');
     const statusOptions = ['已跑路', '服务暂不可用', '节点大面积超时', '客服失联', '无法登录或订阅', '其他异常'].filter((item) => status.includes(item));
-    if (statusOptions.length < 6 && statusOptions.includes('已跑路')) return 'runaway';
+    if (!status.includes('...') && statusOptions.length < 6 && statusOptions.includes('已跑路')) return 'runaway';
     if (state === 'CLOSED') return 'archive';
-    if (statusOptions.length < 6 && statusOptions.some((item) => ['服务暂不可用', '客服失联', '无法登录或订阅'].includes(item))) return 'high';
+    if (!status.includes('...') && statusOptions.length < 6 && statusOptions.some((item) => ['服务暂不可用', '客服失联', '无法登录或订阅'].includes(item))) return 'high';
     return 'warning';
   }
 

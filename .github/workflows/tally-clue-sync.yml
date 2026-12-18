@@ -1,0 +1,36 @@
+name: 同步 Tally 跑路线索
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: tally-clue-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    name: Sync Tally submissions to Issues
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出代码
+        uses: actions/checkout@v7
+
+      - name: 配置 Node.js 22
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+
+      - name: 同步 Tally 提交
+        env:
+          TALLY_API_KEY: ${{ secrets.TALLY_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          TALLY_FORM_ID: VplxD6
+          DAILY_LIMIT: '20'
+        run: npm run sync:tally

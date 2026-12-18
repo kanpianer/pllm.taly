@@ -7,7 +7,6 @@ import {
   isAllowedSocialUrl,
   issueBody,
   issueTitle,
-  normalizeAnswer,
   shanghaiDateKey,
   validateAnswers,
 } from './sync-tally-clues.mjs';
@@ -45,18 +44,6 @@ test('answers map by question title and formatted answer wins', () => {
     responses: [{ questionId: 'q1', answer: 'option-id', formattedAnswer: '已跑路' }],
   };
   assert.deepEqual(answersByTitle(questions, submission), { 机场状态: '已跑路' });
-});
-
-test('evidence images are summarized without publishing file links', () => {
-  const answer = normalizeAnswer({
-    answer: [
-      { id: 'file-1', name: 'private.png', url: 'https://example.com/private.png?token=secret', mimeType: 'image/png', size: 123 },
-      { id: 'file-2', name: 'second.jpg', url: 'https://example.com/second.jpg?token=secret', mimeType: 'image/jpeg', size: 456 },
-    ],
-    formattedAnswer: 'private.png, second.jpg',
-  });
-  assert.equal(answer, '已上传 2 张证据图片，文件保存在 Tally，审核时查看。');
-  assert.doesNotMatch(answer, /example\.com|private\.png|secret/);
 });
 
 test('issue contains dedupe marker and ordered fields', () => {

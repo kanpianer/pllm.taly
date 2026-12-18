@@ -26,15 +26,7 @@ export const FIELD_ORDER = [
 export const CONSENT_TITLE =
   '我确认内容真实，并同意审核后公开展示。已遮挡邮箱、手机号、订单号、用户 ID、IP 和付款信息。';
 
-const REQUIRED_FIELDS = [
-  '机场名称',
-  '机场状态',
-  '是否更新订阅链接',
-  '机场是否发布相关通知',
-  '当前使用体验',
-  '其他细节补充',
-  '社交媒体帖子链接',
-];
+const REQUIRED_FIELDS = FIELD_ORDER.filter((field) => field !== '其他细节补充');
 
 const SOCIAL_DOMAINS = [
   'threads.com',

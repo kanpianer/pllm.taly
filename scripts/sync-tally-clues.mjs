@@ -8,7 +8,7 @@ export const FIELD_ORDER = [
   '使用的系统',
   '使用的客户端',
   '使用的运营商',
-  '是否更新订阅链接',
+  '是否重置订阅链接',
   '更新订阅是否成功',
   '机场是否发布相关通知',
   '能否联系机场方',
@@ -123,7 +123,7 @@ export function validateAnswers(answers) {
   if (answers['社交媒体帖子链接'] && !isAllowedSocialUrl(answers['社交媒体帖子链接'])) {
     errors.push('社交媒体帖子链接域名不在允许清单');
   }
-  if (answers['是否更新订阅链接'] === '是' && !['是', '否'].includes(answers['更新订阅是否成功'])) {
+  if (answers['是否重置订阅链接'] === '是' && !['是', '否'].includes(answers['更新订阅是否成功'])) {
     errors.push('更新订阅后未填写是否成功');
   }
   for (const field of ['机场网址']) {

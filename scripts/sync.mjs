@@ -175,10 +175,13 @@ function detectRiskLevel(issue, source = 'upstream') {
     return 'high';
   }
 
-  // 8. 预警 / 异常 / 风险
+  // 8. 预警 / 风险标签或标题 -> 预警
+  if (labels.some((l) => l.includes('预警') || l.includes('风险')) || title.includes('预警')) {
+    return 'high';
+  }
+
+  // 9. 观察 / 断流 / 全红 / 超时 / 风控 -> 观察中
   if (
-    labels.some((l) => l.includes('预警') || l.includes('风险')) ||
-    title.includes('预警') ||
     title.includes('观察') ||
     title.includes('断流') ||
     title.includes('全红') ||

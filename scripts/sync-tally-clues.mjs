@@ -312,7 +312,7 @@ export async function syncTallyClues(env = process.env) {
   const githubToken = env.GITHUB_TOKEN;
   const repository = env.GITHUB_REPOSITORY || 'kanpianer/pllm.taly';
   const formId = env.TALLY_FORM_ID || 'VplxD6';
-  const dailyLimit = Number(env.DAILY_LIMIT || 20);
+  const dailyLimit = Number(env.DAILY_LIMIT || 200);
 
   if (!tallyApiKey) throw new Error('缺少 TALLY_API_KEY');
   if (!githubToken) throw new Error('缺少 GITHUB_TOKEN');

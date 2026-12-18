@@ -22,9 +22,9 @@ jobs:
             const match = body.match(/^###\s*机场状态\s*\n+([\s\S]*?)(?=\n###\s|$)/m) || body.match(/机场状态\*{0,2}[：:]\s*([^\n]+)/);
             const status = match ? match[1].trim() : '';
             const statusOptions = ['已跑路', '服务暂不可用', '节点大面积超时', '客服失联', '无法登录或订阅', '其他异常'].filter((item) => status.includes(item));
-            const classification = statusOptions.length < 6 && statusOptions.includes('已跑路')
+            const classification = !status.includes('...') && statusOptions.length < 6 && statusOptions.includes('已跑路')
               ? '已跑路'
-              : statusOptions.length < 6 && statusOptions.some((item) => ['服务暂不可用', '客服失联', '无法登录或订阅'].includes(item))
+              : !status.includes('...') && statusOptions.length < 6 && statusOptions.some((item) => ['服务暂不可用', '客服失联', '无法登录或订阅'].includes(item))
                 ? '预警'
                 : '观察中 👀';
             const colors = { '已跑路': 'b60205', '预警': 'd93f0b', '观察中 👀': '1d76db' };

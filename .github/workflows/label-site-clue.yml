@@ -19,7 +19,7 @@ jobs:
           script: |
             const issue = context.payload.issue;
             const body = issue.body || '';
-            const match = body.match(/^###\s*机场状态\s*\n+([\s\S]*?)(?=\n###\s|$)/m);
+            const match = body.match(/^###\s*机场状态\s*\n+([\s\S]*?)(?=\n###\s|$)/m) || body.match(/机场状态\*{0,2}[：:]\s*([^\n]+)/);
             const status = match ? match[1].trim() : '';
             const classification = status.includes('已跑路')
               ? '已跑路'

@@ -54,16 +54,14 @@ const LABELS = [
   { name: '待审核', color: 'fbca04', description: '等待人工审核' },
   { name: '观察中 👀', color: '1d76db', description: '观察中的机场风险反馈' },
   { name: '预警', color: 'd93f0b', description: '机场服务异常或失联预警' },
-  { name: '已跑路', color: 'b60205', description: '反馈称机场已经跑路' },
+  { name: '已跑路', color: 'b60205', description: '人工确认机场已经跑路' },
 ];
 
 export function issueLabels(answers) {
   const status = String(answers['机场状态'] || '');
-  const classification = status.includes('已跑路')
-    ? '已跑路'
-    : ['服务暂不可用', '客服失联', '无法登录或订阅'].some((item) => status.includes(item))
-      ? '预警'
-      : '观察中 👀';
+  const classification = ['已跑路', '服务暂不可用', '客服失联', '无法登录或订阅'].some((item) => status.includes(item))
+    ? '预警'
+    : '观察中 👀';
   return ['网站线索', '待审核', classification];
 }
 

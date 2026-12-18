@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * scripts/sync.mjs
- * 同步 GitHub limbopro/Paolujichang Issues 及用户评论到 src/data/issues.json
+ * 同步 GitHub 上游与本站仓库 Issues 及用户评论到 src/data/issues.json
  */
 
 import fs from 'node:fs';
@@ -12,7 +12,10 @@ import { cleanIssueBody } from '../src/utils/issueCleaner.mjs';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-const REPO = 'limbopro/Paolujichang';
+const REPOSITORIES = [
+  { repo: 'limbopro/Paolujichang', source: 'upstream' },
+  { repo: 'kanpianer/pllm.taly', source: 'site' },
+];
 const GITHUB_TOKEN = process.env.GITHUB_TOKEN || '';
 const OUTPUT_FILE = path.join(__dirname, '../src/data/issues.json');
 
@@ -38,24 +41,45 @@ async function fetchJSON(url) {
   return res.json();
 }
 
+function sectionValue(body, title) {
+  const escaped = title.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const match = String(body || '').match(new RegExp(`^###\\s*${escaped}\\s*\\n+([\\s\\S]*?)(?=\\n###\\s|$)`, 'm'));
+  return match ? match[1].trim().replace(/\s+/g, ' ') : '';
+}
+
+function airportStatus(body = '') {
+  const section = sectionValue(body, '机场状态');
+  if (section) return section;
+  const match = String(body).match(/机场状态[\*：:]+\s*([^\n]+)/);
+  return match ? match[1].trim() : '';
+}
+
 function cleanSummary(cleanedBody = '') {
   if (!cleanedBody) return '原贴未提供文字描述';
 
   // 提取用户填写的有效信息
   const fields = [];
-  const nameMatch = cleanedBody.match(/[\*🏷️\s]*机场名称[\*：:]+\s*([^\n]+)/);
+  const sectionName = sectionValue(cleanedBody, '机场名称');
+  if (sectionName) fields.push(`【机场】${sectionName}`);
+  const nameMatch = sectionName ? null : cleanedBody.match(/[\*🏷️\s]*机场名称[\*：:]+\s*([^\n]+)/);
   if (nameMatch && nameMatch[1].trim() && !nameMatch[1].includes('**')) {
     fields.push(`【机场】${nameMatch[1].trim()}`);
   }
-  const expMatch = cleanedBody.match(/[\*📊\s]*机场当前使用体验[\*：:]+\s*([^\n]+)/);
+  const sectionExperience = sectionValue(cleanedBody, '当前使用体验');
+  if (sectionExperience) fields.push(`【现状】${sectionExperience}`);
+  const expMatch = sectionExperience ? null : cleanedBody.match(/[\*📊\s]*机场当前使用体验[\*：:]+\s*([^\n]+)/);
   if (expMatch && expMatch[1].trim() && !expMatch[1].includes('**')) {
     fields.push(`【现状】${expMatch[1].trim()}`);
   }
-  const daysMatch = cleanedBody.match(/[\*📅\s]*1周内的不可用天数[\*：:]+\s*([^\n]+)/);
+  const sectionDays = sectionValue(cleanedBody, '1 周内不可用天数');
+  if (sectionDays) fields.push(`【不可用】${sectionDays}天`);
+  const daysMatch = sectionDays ? null : cleanedBody.match(/[\*📅\s]*1周内的不可用天数[\*：:]+\s*([^\n]+)/);
   if (daysMatch && daysMatch[1].trim() && !daysMatch[1].includes('**')) {
     fields.push(`【不可用】${daysMatch[1].trim()}天`);
   }
-  const noteMatch = cleanedBody.match(/[\*📌\s]*其他细节补充[\*：:]+\s*([^\n]+)/);
+  const sectionNote = sectionValue(cleanedBody, '其他细节补充');
+  if (sectionNote && sectionNote !== '未填写') fields.push(`【补充】${sectionNote}`);
+  const noteMatch = sectionNote ? null : cleanedBody.match(/[\*📌\s]*其他细节补充[\*：:]+\s*([^\n]+)/);
   if (noteMatch && noteMatch[1].trim() && !noteMatch[1].includes('**')) {
     fields.push(`【补充】${noteMatch[1].trim()}`);
   }
@@ -80,7 +104,7 @@ function cleanSummary(cleanedBody = '') {
   return (summary || cleanText || '原贴未提供文字摘要，请前往 GitHub 查看原贴。').slice(0, 220);
 }
 
-function detectRiskLevel(issue) {
+function detectRiskLevel(issue, source = 'upstream') {
   const state = (issue.state || '').toUpperCase();
   const labels = (issue.labels || []).map((l) => (typeof l === 'string' ? l : l.name || ''));
   const title = issue.title || '';
@@ -88,6 +112,15 @@ function detectRiskLevel(issue) {
   const updatedMs = updatedRaw ? new Date(updatedRaw).getTime() : NaN;
   const isStale90d =
     state === 'OPEN' && !Number.isNaN(updatedMs) && Date.now() - updatedMs > 90 * 86400000;
+
+  if (source === 'site') {
+    if (labels.some((l) => l.includes('已解决') || l.includes('误报') || l.includes('已恢复'))) return 'resolved';
+    const status = airportStatus(issue.body || '');
+    if (status.includes('已跑路')) return 'runaway';
+    if (state === 'CLOSED') return 'archive';
+    if (['服务暂不可用', '客服失联', '无法登录或订阅'].some((item) => status.includes(item))) return 'high';
+    return 'warning';
+  }
 
   // 1. 明确标记已解决 / 误报 / 已恢复（无论是否已关闭或标题含跑路字样，均归类到已恢复）
   if (labels.some((l) => l.includes('已解决') || l.includes('问题已解决') || l.includes('误报') || l.includes('已恢复'))) {
@@ -157,17 +190,47 @@ function detectRiskLevel(issue) {
   return 'warning';
 }
 
+function normalizeLabels(issue, source, riskLevel) {
+  const labels = (issue.labels || []).map((l) => {
+    let name = typeof l === 'string' ? l : l.name || '';
+    if (name.includes('过久无人回应')) name = '过久无人回应 💤';
+    else if (name.includes('问题已解决')) name = '已解决 👌';
+    else if (name.includes('需要更多反馈')) name = '需更多反馈 🤔';
+    return { name, color: typeof l === 'string' ? '666666' : l.color || '666666' };
+  }).filter((label) => label.name);
+  if (source === 'site') {
+    const additions = [{ name: '网站线索', color: '0e8a16' }];
+    if ((issue.state || '').toUpperCase() === 'OPEN') additions.push({ name: '待审核', color: 'fbca04' });
+    if (riskLevel === 'runaway') additions.push({ name: '已跑路', color: 'b60205' });
+    else if (riskLevel === 'high') additions.push({ name: '预警', color: 'd93f0b' });
+    else if (riskLevel === 'warning') additions.push({ name: '观察中 👀', color: '5750e0' });
+    else if (riskLevel === 'resolved') additions.push({ name: '已恢复', color: '0e8a16' });
+    else additions.push({ name: '归档', color: '6a737d' });
+    for (const label of additions) {
+      if (!labels.some((item) => item.name === label.name)) labels.push(label);
+    }
+  }
+  return labels;
+}
+
+function cleanSiteBody(body = '') {
+  return cleanIssueBody(body)
+    .replace(/^###\s*线索来源\s*\n+[\s\S]*?(?=\n###\s*机场名称)/m, '')
+    .replace(/\n###\s*审核提示\s*\n+[\s\S]*$/m, '')
+    .trim();
+}
+
 /**
  * 抓取仓库范围内的最新用户评论并按 Issue 归集
  */
-async function fetchRepoComments(maxPages = 200) {
-  console.log('💬 正在抓取社区用户评论...');
+async function fetchRepoComments(repo, maxPages = 200) {
+  console.log(`💬 正在抓取 ${repo} 社区用户评论...`);
   const commentsByIssue = new Map();
   let complete = true;
 
   for (let page = 1; page <= maxPages; page++) {
     try {
-      const url = `https://api.github.com/repos/${REPO}/issues/comments?per_page=100&sort=updated&direction=desc&page=${page}`;
+      const url = `https://api.github.com/repos/${repo}/issues/comments?per_page=100&sort=updated&direction=desc&page=${page}`;
       const batch = await fetchJSON(url);
       if (!Array.isArray(batch) || batch.length === 0) break;
 
@@ -200,126 +263,105 @@ async function fetchRepoComments(maxPages = 200) {
   return { commentsByIssue, complete };
 }
 
-async function sync() {
-  const forceFresh = process.argv.includes('--fresh');
-  console.log('🚀 开始同步 limbopro/Paolujichang Issues...');
-  if (GITHUB_TOKEN) {
-    console.log('🔑 已检测到 GITHUB_TOKEN，使用鉴权模式');
-  } else {
-    console.log('⚠️ 未提供 GITHUB_TOKEN，使用匿名模式（受 60 次/小时限制）');
-  }
-
-  // 1. 抓取所有 Issue
+async function fetchRepoIssues(repository) {
   const rawIssues = [];
-  let page = 1;
-
-  while (true) {
-    const url = `https://api.github.com/repos/${REPO}/issues?state=all&per_page=100&page=${page}`;
-    console.log(`📥 正在拉取第 ${page} 页 Issue...`);
-
+  let complete = true;
+  for (let page = 1; page <= 50; page++) {
+    const url = `https://api.github.com/repos/${repository.repo}/issues?state=all&per_page=100&page=${page}`;
+    console.log(`📥 正在拉取 ${repository.repo} 第 ${page} 页 Issue...`);
     let list;
     try {
       list = await fetchJSON(url);
     } catch (err) {
-      console.warn(`第 ${page} 页抓取中断: ${err.message}`);
+      console.warn(`${repository.repo} 第 ${page} 页抓取中断: ${err.message}`);
+      complete = false;
       break;
     }
-
-    if (!Array.isArray(list) || list.length === 0) {
-      console.log(`✅ 第 ${page} 页无更多数据，Issue 拉取完成。`);
-      break;
-    }
-
-    rawIssues.push(...list);
-    if (list.length < 100) {
-      console.log(`✅ 第 ${page} 页已达末尾，Issue 拉取完成。`);
-      break;
-    }
-    page++;
-    if (page > 50) break;
+    if (!Array.isArray(list) || list.length === 0) break;
+    rawIssues.push(...list.filter((issue) => !issue.pull_request).map((issue) => ({ ...issue, __source: repository.source, __repo: repository.repo })));
+    if (list.length < 100) break;
     await new Promise((r) => setTimeout(r, 200));
   }
+  return { issues: rawIssues, complete };
+}
 
-  const issuesOnly = rawIssues.filter((i) => !i.pull_request);
-  console.log(`📊 共获取到 ${issuesOnly.length} 条有效 Issue 数据`);
+async function sync() {
+  const forceFresh = process.argv.includes('--fresh');
+  console.log('🚀 开始同步上游与本站仓库 Issues...');
+  console.log(GITHUB_TOKEN ? '🔑 已检测到 GITHUB_TOKEN，使用鉴权模式' : '⚠️ 未提供 GITHUB_TOKEN，使用匿名模式（受 60 次/小时限制）');
 
-  if (issuesOnly.length === 0 && fs.existsSync(OUTPUT_FILE)) {
+  const existingIssues = !forceFresh && fs.existsSync(OUTPUT_FILE)
+    ? JSON.parse(fs.readFileSync(OUTPUT_FILE, 'utf8'))
+    : [];
+  const existingIssuesMap = new Map(existingIssues.map((item) => [`${item.source || 'upstream'}:${item.id}`, item]));
+
+  const fetched = [];
+  for (const repository of REPOSITORIES) {
+    const result = await fetchRepoIssues(repository);
+    fetched.push({ repository, ...result });
+    console.log(`📊 ${repository.repo} 获取到 ${result.issues.length} 条 Issue，完整拉取: ${result.complete ? '是' : '否'}`);
+  }
+
+  const rawIssues = fetched.flatMap((item) => item.issues);
+  if (rawIssues.length === 0 && fs.existsSync(OUTPUT_FILE)) {
     console.log('ℹ️ 未获取到新数据，保留原有的 issues.json 文件。');
     return;
   }
 
-  // 1.5 读取已有数据以便在非完整抓取时继承历史评论
-  const existingIssuesMap = new Map();
-  if (!forceFresh && fs.existsSync(OUTPUT_FILE)) {
-    try {
-      const prev = JSON.parse(fs.readFileSync(OUTPUT_FILE, 'utf8'));
-      for (const item of prev) {
-        existingIssuesMap.set(item.id, item);
-      }
-    } catch (e) {}
+  const commentsBySource = new Map();
+  for (const { repository } of fetched) {
+    commentsBySource.set(repository.source, await fetchRepoComments(repository.repo, GITHUB_TOKEN ? 200 : 10));
   }
 
-  // 2. 抓取最新评论
-  const { commentsByIssue: commentsMap, complete: commentsComplete } = await fetchRepoComments(
-    GITHUB_TOKEN ? 200 : 10
-  );
-
-  // 3. 组装格式化数据
-  const formattedIssues = issuesOnly.map((issue) => {
-    const riskLevel = detectRiskLevel(issue);
-    const cleanedBody = cleanIssueBody(issue.body || '');
+  const formattedIssues = rawIssues.map((issue) => {
+    const source = issue.__source;
+    const riskLevel = detectRiskLevel(issue, source);
+    const cleanedBody = source === 'site' ? cleanSiteBody(issue.body || '') : cleanIssueBody(issue.body || '');
     const summary = cleanSummary(cleanedBody);
-    const labels = (issue.labels || []).map((l) => {
-      let name = typeof l === 'string' ? l : l.name || '';
-      if (name.includes('过久无人回应')) {
-        name = '过久无人回应 💤';
-      } else if (name.includes('问题已解决')) {
-        name = '已解决 👌';
-      } else if (name.includes('需要更多反馈')) {
-        name = '需更多反馈 🤔';
-      }
-
-      return {
-        name,
-        color: typeof l === 'string' ? '666666' : l.color || '666666',
-      };
-    });
-
-    const freshComments = commentsMap.get(issue.number) || [];
+    const labels = normalizeLabels(issue, source, riskLevel);
+    const commentResult = commentsBySource.get(source);
+    const freshComments = commentResult.commentsByIssue.get(issue.number) || [];
+    const displayId = source === 'site' ? `site-${issue.number}` : issue.number;
     const mergedComments = [...freshComments];
-    if (!commentsComplete && !forceFresh) {
-      const prevComments = existingIssuesMap.get(issue.number)?.latestComments || [];
+    if (!commentResult.complete && !forceFresh) {
+      const prevComments = existingIssuesMap.get(`${source}:${displayId}`)?.latestComments || [];
       for (const pc of prevComments) {
-        if (!mergedComments.some((fc) => fc.createdAt === pc.createdAt || fc.text === pc.text)) {
-          mergedComments.push(pc);
-        }
+        if (!mergedComments.some((fc) => fc.createdAt === pc.createdAt || fc.text === pc.text)) mergedComments.push(pc);
       }
     }
     mergedComments.sort((a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime());
-    const comments = mergedComments.slice(0, 100);
 
     return {
-      id: issue.number,
+      id: displayId,
+      issueNumber: issue.number,
+      source,
+      repository: issue.__repo,
       title: issue.title || `Issue #${issue.number}`,
       state: (issue.state || 'open').toUpperCase(),
-      url: issue.html_url || `https://github.com/${REPO}/issues/${issue.number}`,
+      url: issue.html_url || `https://github.com/${issue.__repo}/issues/${issue.number}`,
       createdAt: issue.created_at || new Date().toISOString(),
       updatedAt: issue.updated_at || new Date().toISOString(),
       riskLevel,
       labels,
       summary,
-      body: cleanedBody, // 仅包含用户提交的净有效内容，彻底剔除说明与模板规则
+      body: cleanedBody,
       commentCount: issue.comments || 0,
       reactionCount: issue.reactions?.total_count || 0,
-      latestComments: comments,
+      latestComments: mergedComments.slice(0, 100),
     };
   });
 
-  const outDir = path.dirname(OUTPUT_FILE);
-  if (!fs.existsSync(outDir)) {
-    fs.mkdirSync(outDir, { recursive: true });
+  for (const item of fetched) {
+    if (item.complete) continue;
+    const fetchedIds = new Set(formattedIssues.filter((issue) => issue.source === item.repository.source).map((issue) => String(issue.id)));
+    for (const existing of existingIssues) {
+      const source = existing.source || 'upstream';
+      if (source === item.repository.source && !fetchedIds.has(String(existing.id))) formattedIssues.push(existing);
+    }
   }
 
+  formattedIssues.sort((a, b) => new Date(b.updatedAt).getTime() - new Date(a.updatedAt).getTime());
+  fs.mkdirSync(path.dirname(OUTPUT_FILE), { recursive: true });
   fs.writeFileSync(OUTPUT_FILE, JSON.stringify(formattedIssues, null, 2), 'utf8');
   console.log(`✅ 成功写入 ${formattedIssues.length} 条数据至 ${OUTPUT_FILE}`);
 }

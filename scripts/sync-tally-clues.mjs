@@ -54,7 +54,19 @@ const LABELS = [
   { name: '网站线索', color: '0e8a16', description: '由网站表单提交的跑路线索' },
   { name: '待审核', color: 'fbca04', description: '等待人工审核' },
   { name: '观察中 👀', color: '1d76db', description: '观察中的机场风险反馈' },
+  { name: '预警', color: 'd93f0b', description: '机场服务异常或失联预警' },
+  { name: '已跑路', color: 'b60205', description: '反馈称机场已经跑路' },
 ];
+
+export function issueLabels(answers) {
+  const status = String(answers['机场状态'] || '');
+  const classification = status.includes('已跑路')
+    ? '已跑路'
+    : ['服务暂不可用', '客服失联', '无法登录或订阅'].some((item) => status.includes(item))
+      ? '预警'
+      : '观察中 👀';
+  return ['网站线索', '待审核', classification];
+}
 
 export function normalizeAnswer(response, optionTextById = new Map()) {
   const value = response?.formattedAnswer ?? response?.answer;
@@ -353,12 +365,24 @@ export async function syncTallyClues(env = process.env) {
       body: JSON.stringify({
         title: issueTitle(answers),
         body: issueBody(submission, answers),
-        labels: LABELS.map((label) => label.name),
+        labels: issueLabels(answers),
       }),
     });
     created += 1;
     createdToday += 1;
     console.log(`已创建 Issue #${issue.number}：${issue.html_url}`);
+  }
+
+  if (created > 0) {
+    await requestJson(
+      `https://api.github.com/repos/${repository}/actions/workflows/daily-refresh.yml/dispatches`,
+      {
+        method: 'POST',
+        headers: { ...githubHeaders(githubToken), 'Content-Type': 'application/json' },
+        body: JSON.stringify({ ref: 'main' }),
+      },
+    );
+    console.log('已触发网站数据同步，新的网站线索将显示在网站中。');
   }
 
   return { created, skipped, pending: pending.length };

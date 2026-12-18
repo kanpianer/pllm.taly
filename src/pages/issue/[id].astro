@@ -34,7 +34,7 @@ const commentThreads = await buildCommentTree(item.latestComments || [], 100);
   <article class="detail-card" data-pagefind-body>
     <div class="detail-meta">
       <span class={`risk-tag ${meta.className}`} data-pagefind-filter="风险等级">{meta.icon} {meta.label}</span>
-      <span class="meta-text">Issue #{item.id} · 状态：{item.state}</span>
+      <span class="meta-text">{item.source === 'site' ? `网站线索 Issue #${item.issueNumber}` : `Issue #${item.issueNumber || item.id}`} · 状态：{item.state}</span>
       <span class="meta-text">更新时间：{item.updatedAt ? item.updatedAt.slice(0, 10) : ''}</span>
     </div>
 

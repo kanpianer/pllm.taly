@@ -6,6 +6,7 @@ import {
   answersByTitle,
   isAllowedSocialUrl,
   issueBody,
+  issueLabels,
   issueTitle,
   shanghaiDateKey,
   validateAnswers,
@@ -63,6 +64,12 @@ test('issue contains dedupe marker and ordered fields', () => {
   assert.match(body, /<!-- tally-submission:abc123 -->/);
   assert.ok(body.indexOf('### 机场名称') < body.indexOf('### 社交媒体帖子链接'));
   assert.equal(issueTitle(validAnswers), '[机场跑路/风险反馈]：测试云');
+});
+
+test('issue labels classify airport status', () => {
+  assert.deepEqual(issueLabels({ 机场状态: '已跑路' }), ['网站线索', '待审核', '已跑路']);
+  assert.deepEqual(issueLabels({ 机场状态: '客服失联' }), ['网站线索', '待审核', '预警']);
+  assert.deepEqual(issueLabels({ 机场状态: '节点大面积超时' }), ['网站线索', '待审核', '观察中 👀']);
 });
 
 test('Shanghai date key uses Asia Shanghai', () => {

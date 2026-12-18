@@ -2,7 +2,7 @@ name: 给网站线索分类
 
 on:
   issues:
-    types: [opened, edited, reopened]
+    types: [opened, edited, reopened, labeled, unlabeled]
 
 permissions:
   issues: write
@@ -22,9 +22,10 @@ jobs:
             const match = body.match(/^###\s*机场状态\s*\n+([\s\S]*?)(?=\n###\s|$)/m) || body.match(/机场状态\*{0,2}[：:]\s*([^\n]+)/);
             const status = match ? match[1].trim() : '';
             const statusOptions = ['已跑路', '服务暂不可用', '节点大面积超时', '客服失联', '无法登录或订阅', '其他异常'].filter((item) => status.includes(item));
-            const classification = !status.includes('...') && statusOptions.length < 6 && statusOptions.includes('已跑路')
+            const currentLabels = issue.labels.map((label) => typeof label === 'string' ? label : label.name);
+            const classification = currentLabels.includes('已跑路')
               ? '已跑路'
-              : !status.includes('...') && statusOptions.length < 6 && statusOptions.some((item) => ['服务暂不可用', '客服失联', '无法登录或订阅'].includes(item))
+              : !status.includes('...') && statusOptions.length < 6 && statusOptions.some((item) => ['已跑路', '服务暂不可用', '客服失联', '无法登录或订阅'].includes(item))
                 ? '预警'
                 : '观察中 👀';
             const colors = { '已跑路': 'b60205', '预警': 'd93f0b', '观察中 👀': '1d76db' };
@@ -34,7 +35,7 @@ jobs:
               if (error.status !== 404) throw error;
               await github.rest.issues.createLabel({ owner: context.repo.owner, repo: context.repo.repo, name: classification, color: colors[classification], description: '机场线索分类' });
             }
-            const current = issue.labels.map((label) => typeof label === 'string' ? label : label.name);
+            const current = currentLabels;
             for (const name of ['已跑路', '预警', '观察中 👀']) {
               if (name !== classification && current.includes(name)) {
                 await github.rest.issues.removeLabel({ owner: context.repo.owner, repo: context.repo.repo, issue_number: issue.number, name });
@@ -44,7 +45,7 @@ jobs:
               await github.rest.issues.addLabels({ owner: context.repo.owner, repo: context.repo.repo, issue_number: issue.number, labels: [classification] });
             }
       - name: 同步到网站
-        if: github.event.action == 'opened'
+        if: github.event.action == 'opened' || github.event.label.name == '已跑路'
         uses: actions/github-script@v7
         with:
           script: |

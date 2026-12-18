@@ -1,5 +1,36 @@
 [
   {
+    "id": "site-1",
+    "issueNumber": 1,
+    "source": "site",
+    "repository": "kanpianer/pllm.taly",
+    "title": "[机场跑路/风险反馈]：测试机场请忽略",
+    "state": "OPEN",
+    "url": "https://github.com/kanpianer/pllm.taly/issues/1",
+    "createdAt": "2026-12-18T16:21:46Z",
+    "updatedAt": "2026-12-18T16:21:46Z",
+    "riskLevel": "warning",
+    "labels": [
+      {
+        "name": "网站线索",
+        "color": "0e8a16"
+      },
+      {
+        "name": "待审核",
+        "color": "fbca04"
+      },
+      {
+        "name": "观察中 👀",
+        "color": "1d76db"
+      }
+    ],
+    "summary": "【机场】测试机场请忽略 · 【现状】测试提交请忽略 · 【不可用】1天 · 【补充】这是系统测试线索，请忽略 - 机场名称 测试机场请忽略 机场网址 https://example.com 机场状态 节点大面积超时 异常开始日期 2026-12-19 使用的系统 iOS 使用的客户端 Shadowrocket 使用的运营商 移动 是否更新订阅链接 否 ",
+    "body": "### 机场名称\n\n测试机场请忽略\n\n### 机场网址\n\nhttps://example.com\n\n### 机场状态\n\n节点大面积超时\n\n### 异常开始日期\n\n2026-12-19\n\n### 使用的系统\n\niOS\n\n### 使用的客户端\n\nShadowrocket\n\n### 使用的运营商\n\n移动\n\n### 是否更新订阅链接\n\n否\n\n### 更新订阅是否成功\n\n否\n\n### 机场是否发布相关通知\n\n不知道\n\n### 能否联系机场方\n\n不确定\n\n### 机场方是否有回应\n\n不确定\n\n### 1 周内不可用天数\n\n1\n\n### 已使用时长\n\n1 个月\n\n### 近期续费套餐时长\n\n月付\n\n### 此前使用体验\n\n测试提交请忽略\n\n### 当前使用体验\n\n测试提交请忽略\n\n### 其他细节补充\n\n这是系统测试线索，请忽略\n\n### 昵称\n\n测试\n\n### 社交媒体帖子链接\n\nhttps://x.com/",
+    "commentCount": 0,
+    "reactionCount": 0,
+    "latestComments": []
+  },
+  {
     "id": 386,
     "issueNumber": 386,
     "source": "upstream",

@@ -1,0 +1,546 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import CommentThreadNode from '../../components/CommentThreadNode.astro';
+import issues from '../../data/issues.json';
+import { renderMarkdown } from '../../utils/markdown';
+import { buildCommentTree } from '../../utils/comments';
+import { cleanIssueBody } from '../../utils/issueCleaner.mjs';
+
+export function getStaticPaths() {
+  return issues.map((item) => ({
+    params: { id: String(item.id) },
+    props: { item },
+  }));
+}
+
+const { item } = Astro.props;
+
+const riskMeta: Record<string, { label: string; className: string; icon: string }> = {
+  high: { label: '预警 / 疑似跑路', className: 'badge-high', icon: '🔴' },
+  warning: { label: '异常观察中', className: 'badge-warning', icon: '🟡' },
+  resolved: { label: '已恢复 / 误报', className: 'badge-resolved', icon: '🟢' },
+  runaway: { label: '已跑路', className: 'badge-runaway', icon: '💀' },
+  archive: { label: '归档', className: 'badge-archive', icon: '⚪' },
+};
+
+const meta = riskMeta[item.riskLevel] || riskMeta.archive;
+const cleanedBody = cleanIssueBody(item.body || '', { fallback: '' });
+const bodySource = cleanedBody || item.summary || '原贴未提供文字摘要，请前往 GitHub 查看原贴讨论。';
+const renderedBody = await renderMarkdown(bodySource);
+const commentThreads = await buildCommentTree(item.latestComments || [], 100);
+---
+
+<Layout title={`${item.title} | 你的机场，跑路了吗？`} description={item.summary} showBackBtn={true}>
+  <article class="detail-card" data-pagefind-body>
+    <div class="detail-meta">
+      <span class={`risk-tag ${meta.className}`} data-pagefind-filter="风险等级">{meta.icon} {meta.label}</span>
+      <span class="meta-text">Issue #{item.id} · 状态：{item.state}</span>
+      <span class="meta-text">更新时间：{item.updatedAt ? item.updatedAt.slice(0, 10) : ''}</span>
+    </div>
+
+    <h1 class="detail-title">{item.title}</h1>
+
+    {item.labels && item.labels.length > 0 && (
+      <div class="tags-wrap">
+        {item.labels.map((l) => (
+          <span class="tag-chip" data-pagefind-filter="标签">{l.name}</span>
+        ))}
+      </div>
+    )}
+
+    <!-- 仅显示用户实际提交的有效内容，已剔除静态说明与指引模板 -->
+    <section class="detail-section">
+      <div class="section-title-bar">
+        <h2>线索提交内容</h2>
+        <div class="jiakuan-promo" data-pagefind-ignore>
+          <span>到</span>
+          <a
+            href="https://jiakuan.link/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="jiakuan-btn"
+            title="前往家宽导航"
+          >
+            <img
+              src="/icons/jiakuan.png"
+              alt="家宽导航"
+              class="jiakuan-favicon"
+              width="15"
+              height="15"
+              loading="lazy"
+            />
+            <span>家宽导航</span>
+          </a>
+          <span>买还没跑路的机场</span>
+        </div>
+      </div>
+      <div class="body-content">
+        <div class="body-text markdown-body" set:html={renderedBody} />
+      </div>
+    </section>
+
+    <!-- 用户评论列表展示（支持最多 100 条及评论/引用树形串联） -->
+    {commentThreads.length > 0 ? (
+      <section class="detail-section">
+        <h2>
+          用户最新讨论与社区跟进（共 {item.commentCount} 条讨论{item.commentCount > 100 ? '，展示最新 100 条' : ''}）
+        </h2>
+        <ul class="comment-list">
+          {commentThreads.map((thread) => (
+            <li class="comment-item">
+              <CommentThreadNode node={thread} depth={0} />
+            </li>
+          ))}
+        </ul>
+      </section>
+    ) : item.commentCount > 0 ? (
+      <section class="detail-section">
+        <h2>用户讨论（共 {item.commentCount} 条）</h2>
+        <p class="empty-comment-hint">
+          原帖共有 {item.commentCount} 条社区用户跟进讨论，可点击下方按钮前往 GitHub 查看完整讨论与截图。
+        </p>
+      </section>
+    ) : null}
+
+    <div class="cta-bar" data-pagefind-ignore>
+      <a
+        href={item.url}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-primary"
+      >
+        <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+        </svg>
+        <span>前往 GitHub 原帖查看完整截图与全部讨论 ↗</span>
+      </a>
+    </div>
+  </article>
+</Layout>
+
+<style>
+  .detail-card {
+    background: var(--surface);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: none;
+    border-radius: 14px;
+    padding: 26px;
+    min-width: 0;
+    overflow: hidden;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.35);
+  }
+
+  .detail-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+    font-size: 0.82rem;
+    color: var(--text-muted);
+  }
+
+  /* 机场状态标记与主页统一，颜色保持一致，无边框 */
+  .risk-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 2px 10px;
+    border-radius: 8px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    border: none;
+    flex-shrink: 0;
+  }
+
+  .badge-high {
+    background: var(--risk-high-bg);
+    color: var(--risk-high-text);
+  }
+
+  .badge-warning {
+    background: var(--risk-warn-bg);
+    color: var(--risk-warn-text);
+  }
+
+  .badge-resolved {
+    background: var(--risk-ok-bg);
+    color: var(--risk-ok-text);
+  }
+
+  .badge-runaway {
+    background: var(--risk-runaway-bg);
+    color: var(--risk-runaway-text);
+  }
+
+  .badge-archive {
+    background: var(--risk-arch-bg);
+    color: var(--risk-arch-text);
+  }
+
+  .detail-title {
+    margin: 0 0 14px;
+    font-size: 1.45rem;
+    line-height: 1.35;
+    word-break: break-word;
+    overflow-wrap: anywhere;
+  }
+
+  .tags-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 22px;
+  }
+
+  .tag-chip {
+    font-size: 0.76rem;
+    padding: 2px 9px;
+    border-radius: 8px;
+    background: rgba(148, 163, 184, 0.14);
+    color: var(--text-muted);
+    border: none;
+  }
+
+  .detail-section {
+    margin-top: 22px;
+    padding-top: 18px;
+    border-top: none;
+  }
+
+  .detail-section > h2 {
+    margin: 0 0 12px;
+    font-size: 1.05rem;
+    color: var(--text);
+  }
+
+  .section-title-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    margin-bottom: 12px;
+  }
+
+  .section-title-bar h2 {
+    margin: 0;
+    font-size: 1.05rem;
+    color: var(--text);
+  }
+
+  .jiakuan-promo {
+    margin-left: auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    line-height: 1.4;
+  }
+
+  .jiakuan-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 3px 10px;
+    border-radius: 6px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: #6ee7b7;
+    background: rgba(16, 185, 129, 0.16);
+    border: none;
+    outline: none;
+    text-decoration: none;
+    transition: all 0.16s ease;
+    cursor: pointer;
+    line-height: 1.25;
+    white-space: nowrap;
+  }
+
+  .jiakuan-btn:hover {
+    color: #ffffff;
+    background: rgba(16, 185, 129, 0.3);
+    transform: translateY(-1px);
+  }
+
+  .jiakuan-btn:active {
+    transform: translateY(0);
+  }
+
+  .jiakuan-favicon {
+    width: 15px;
+    height: 15px;
+    object-fit: contain;
+    border-radius: 3px;
+    flex-shrink: 0;
+  }
+
+  .body-content {
+    background: rgba(15, 23, 42, 0.5);
+    border: none;
+    border-radius: 10px;
+    padding: 16px;
+    min-width: 0;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  }
+
+  .body-text {
+    margin: 0;
+    color: #e2e8f0;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    word-break: break-word;
+    overflow-wrap: anywhere;
+  }
+
+  .comment-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .comment-item {
+    background: rgba(15, 23, 42, 0.65);
+    border: none;
+    border-radius: 10px;
+    padding: 14px;
+    min-width: 0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  }
+
+  .empty-comment-hint {
+    margin: 0;
+    font-size: 0.86rem;
+    color: var(--text-muted);
+    background: rgba(15, 23, 42, 0.4);
+    border: none;
+    border-radius: 8px;
+    padding: 12px 14px;
+    word-break: break-word;
+  }
+
+  .cta-bar {
+    margin-top: 28px;
+    padding-top: 20px;
+    border-top: none;
+  }
+
+  .cta-bar .btn {
+    border: none;
+    background: rgba(17, 24, 39, 0.7);
+    font-family: inherit;
+  }
+
+  .cta-bar .btn:hover {
+    color: #ffffff;
+    background: var(--surface-hover);
+    box-shadow: 0 4px 14px rgba(255, 255, 255, 0.1);
+  }
+
+  @media (max-width: 640px) {
+    .detail-card {
+      padding: 16px 14px;
+      border-radius: 12px;
+    }
+    .detail-meta {
+      gap: 6px 10px;
+      font-size: 0.76rem;
+    }
+    .detail-title {
+      font-size: 1.22rem;
+      margin-bottom: 12px;
+    }
+    .tags-wrap {
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+    .detail-section {
+      margin-top: 16px;
+      padding-top: 14px;
+    }
+    .detail-section > h2 {
+      font-size: 0.96rem;
+      margin-bottom: 10px;
+    }
+    .section-title-bar {
+      margin-bottom: 10px;
+      gap: 6px 12px;
+    }
+    .section-title-bar h2 {
+      font-size: 0.96rem;
+      margin-bottom: 0;
+    }
+    .jiakuan-promo {
+      font-size: 0.78rem;
+      gap: 4px;
+    }
+    .jiakuan-btn {
+      padding: 2px 7px;
+      font-size: 0.75rem;
+      gap: 4px;
+      border-radius: 5px;
+    }
+    .jiakuan-favicon {
+      width: 13px;
+      height: 13px;
+    }
+    .body-content {
+      padding: 12px;
+    }
+    .body-text {
+      font-size: 0.86rem;
+      line-height: 1.6;
+    }
+    .comment-item {
+      padding: 10px 12px;
+    }
+    .cta-bar {
+      margin-top: 20px;
+      padding-top: 16px;
+    }
+    .cta-bar .btn {
+      width: 100%;
+      padding: 10px 12px;
+      font-size: 0.82rem;
+      justify-content: center;
+      text-align: center;
+      white-space: normal;
+      line-height: 1.4;
+    }
+  }
+</style>
+
+<style is:global>
+  .markdown-body > *:first-child {
+    margin-top: 0;
+  }
+
+  .markdown-body > *:last-child {
+    margin-bottom: 0;
+  }
+
+  .markdown-body h1,
+  .markdown-body h2,
+  .markdown-body h3,
+  .markdown-body h4,
+  .markdown-body h5,
+  .markdown-body h6 {
+    margin: 1em 0 0.5em;
+    color: #f8fafc;
+    font-weight: 700;
+    line-height: 1.4;
+  }
+
+  .markdown-body h1 {
+    font-size: 1.2rem;
+  }
+
+  .markdown-body h2 {
+    font-size: 1.06rem;
+  }
+
+  .markdown-body h3,
+  .markdown-body h4,
+  .markdown-body h5,
+  .markdown-body h6 {
+    font-size: 0.96rem;
+  }
+
+  .markdown-body p {
+    margin: 0 0 0.75em;
+  }
+
+  .markdown-body strong,
+  .markdown-body b {
+    color: #f8fafc;
+    font-weight: 600;
+  }
+
+  .markdown-body a {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    word-break: break-all;
+  }
+
+  .markdown-body a:hover {
+    color: #a7f3d0;
+  }
+
+  .markdown-body blockquote {
+    margin: 0.75em 0;
+    padding: 8px 14px;
+    border-left: 3px solid var(--accent);
+    background: rgba(16, 185, 129, 0.08);
+    border-radius: 0 8px 8px 0;
+    color: #cbd5e1;
+  }
+
+  .markdown-body ul,
+  .markdown-body ol {
+    margin: 0.6em 0;
+    padding-left: 1.4em;
+  }
+
+  .markdown-body li {
+    margin: 0.25em 0;
+  }
+
+  .markdown-body code {
+    background: rgba(148, 163, 184, 0.16);
+    padding: 2px 6px;
+    border-radius: 5px;
+    font-size: 0.86em;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+
+  .markdown-body pre {
+    background: rgba(2, 6, 23, 0.7);
+    padding: 12px 14px;
+    border-radius: 8px;
+    overflow-x: auto;
+    margin: 0.75em 0;
+  }
+
+  .markdown-body pre code {
+    background: none;
+    padding: 0;
+    font-size: 0.84em;
+  }
+
+  .markdown-body img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin: 10px 0;
+  }
+
+  .markdown-body hr {
+    border: none;
+    border-top: 1px solid rgba(148, 163, 184, 0.2);
+    margin: 14px 0;
+  }
+
+  .markdown-body table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0.75em 0;
+    display: block;
+    overflow-x: auto;
+  }
+
+  .markdown-body th,
+  .markdown-body td {
+    border: 1px solid rgba(148, 163, 184, 0.22);
+    padding: 6px 10px;
+    text-align: left;
+  }
+</style>

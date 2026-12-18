@@ -1,0 +1,19 @@
+{
+  "name": "paolu-dashboard-taly-test",
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "astro dev --host --port 4321",
+    "sync": "node scripts/sync.mjs",
+    "sync:tally": "node scripts/sync-tally-clues.mjs",
+    "test:tally": "node --test scripts/sync-tally-clues.test.mjs",
+    "build": "astro build && pagefind --site dist && cp -r dist/pagefind public/",
+    "preview": "astro preview --host --port 4321"
+  },
+  "dependencies": {
+    "astro": "^5.0.0"
+  },
+  "devDependencies": {
+    "pagefind": "^1.3.0"
+  }
+}

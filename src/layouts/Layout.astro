@@ -1,0 +1,1203 @@
+---
+import TallyCluePopup from '../components/TallyCluePopup.astro';
+
+interface Props {
+  title: string;
+  description?: string;
+  showBackBtn?: boolean;
+}
+
+const {
+  title,
+  description = '基于社区开源数据自动同步的机场跑路预警与状态追踪看板',
+  showBackBtn = false,
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, shrink-to-fit=no, viewport-fit=cover" />
+    <meta name="description" content={description} />
+    <title>{title}</title>
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
+    <script src="/pagefind/pagefind-ui.js" is:inline></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@300;400;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+    <noscript>
+      <link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@300;400;700&display=swap" rel="stylesheet" />
+    </noscript>
+    <script is:inline>
+      // 全局禁止各种手势缩放、多指缩放与快捷键缩放
+      (function disableZoom() {
+        // 1. 禁止移动端手势缩放 (iOS Safari)
+        document.addEventListener('gesturestart', (e) => e.preventDefault(), { passive: false });
+        document.addEventListener('gesturechange', (e) => e.preventDefault(), { passive: false });
+        document.addEventListener('gestureend', (e) => e.preventDefault(), { passive: false });
+
+        // 2. 禁止移动端多点触控缩放 (Pinch-to-zoom)
+        document.addEventListener('touchstart', (e) => {
+          if (e.touches && e.touches.length > 1) {
+            e.preventDefault();
+          }
+        }, { passive: false });
+
+        // 3. 禁止双击屏幕放大 (排除表单元素避免影响正常聚焦输入)
+        let lastTouchEnd = 0;
+        document.addEventListener('touchend', (e) => {
+          const now = Date.now();
+          if (now - lastTouchEnd <= 300) {
+            if (!e.target.closest('input, textarea, select, button')) {
+              e.preventDefault();
+            }
+          }
+          lastTouchEnd = now;
+        }, { passive: false });
+
+        // 4. 禁止桌面端 Ctrl / Meta + 鼠标滚轮缩放
+        window.addEventListener('wheel', (e) => {
+          if (e.ctrlKey || e.metaKey) {
+            e.preventDefault();
+          }
+        }, { passive: false });
+
+        // 5. 禁止桌面端快捷键缩放 (Ctrl/Cmd +/ - / 0)
+        window.addEventListener('keydown', (e) => {
+          if ((e.ctrlKey || e.metaKey) && (e.key === '=' || e.key === '-' || e.key === '+' || e.key === '_' || e.key === '0')) {
+            e.preventDefault();
+          }
+        });
+      })();
+
+      // 清除历史旧版本 Service Worker 缓存，避免客户端显示蓝色旧版缓存
+      try {
+        if ('caches' in window) {
+          caches.delete('paolu-home-cache-v1').catch(() => {});
+        }
+      } catch (e) {}
+
+      // 优先从 localStorage 读取静态资源（字体、背景图、Logo）并立即生效
+      try {
+        const cachedFont = localStorage.getItem('paolu_static_font_lxgw');
+        if (cachedFont) {
+          const style = document.createElement('style');
+          style.id = 'cached-font-lxgw';
+          style.textContent = cachedFont;
+          document.head.appendChild(style);
+        }
+        const cachedBg = localStorage.getItem('paolu_static_bg');
+        if (cachedBg) {
+          document.documentElement.style.setProperty('--bg-art-image', 'url(' + cachedBg + ')');
+        }
+        const cachedLogo = localStorage.getItem('paolu_static_logo');
+        if (cachedLogo) {
+          window.__CACHED_LOGO__ = cachedLogo;
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <!-- 屏幕中心固定跑路背景图（以人为中心，向四周平滑径向淡化） -->
+    <div class="fixed-bg-art" aria-hidden="true"></div>
+
+    <header class="site-header" data-pagefind-ignore>
+      <div class="container header-inner">
+        <a href="/" class="brand" aria-label="你的机场，跑路了吗？首页">
+          <img src="/icons/logo-white.png" alt="跑路预警 Logo" class="brand-logo" width="34" height="34" />
+          <script is:inline>
+            if (window.__CACHED_LOGO__) {
+              const img = document.querySelector('.brand-logo');
+              if (img) img.src = window.__CACHED_LOGO__;
+            }
+          </script>
+          <div class="brand-info">
+            <span class="brand-title">你的机场，跑路了吗？</span>
+          </div>
+        </a>
+        <div class="header-actions">
+          <button type="button" class="btn btn-ghost" data-tally-clue-open aria-haspopup="dialog">
+            <svg class="btn-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+            </svg>
+            <span>跑路线索</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container main-content">
+      <slot />
+    </main>
+
+    <!-- 回到顶部悬浮按钮（纯图标设计） -->
+    <button id="back-to-top" class="back-to-top" aria-label="回到顶部" title="回到顶部">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M18 15l-6-6-6 6"/>
+      </svg>
+    </button>
+
+    {showBackBtn && (
+      <!-- 悬浮返回按钮（纯图标设计，与回到顶部按钮UI与层级完全一致） -->
+      <a href="/" id="floating-back" class="floating-back-btn" data-pagefind-ignore aria-label="返回" title="返回">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+      </a>
+    )}
+
+    <!-- 首次访问提示弹窗 -->
+    <div id="first-visit-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" data-pagefind-ignore>
+      <div class="modal-card">
+        <div class="modal-header">
+          <div class="modal-badge">
+            <svg class="btn-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="16" x2="12" y2="12"></line>
+              <line x1="12" y1="8" x2="12.01" y2="8"></line>
+            </svg>
+            <span>访问提示</span>
+          </div>
+          <button id="modal-close-btn" class="modal-close-icon" aria-label="关闭提示">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+        <div class="modal-body">
+          <p class="modal-lead">
+            上榜的机场不代表真的就跑路了，但可以看到某机场在不同用户使用中的表现，具体需要根据用户反馈自行判断，一般反馈的越多，信息越准确。内容仅作公开信息聚合展示与风险提示，不构成任何定性结论或消费建议。
+          </p>
+          <p class="modal-meta-line">
+            本站数据来自：<a href="https://github.com/limbopro/Paolujichang" target="_blank" rel="noopener noreferrer" class="modal-gh-link"><svg class="inline-gh-svg" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg><span>Paolujichang</span></a>，你可以直接点右上角的<button type="button" class="modal-action-link" data-tally-clue-open>跑路线索</button>提交。
+          </p>
+        </div>
+        <div class="modal-footer">
+          <button id="modal-confirm-btn" class="btn btn-ghost modal-btn-confirm">
+            <svg class="btn-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span>我知道了</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <TallyCluePopup />
+
+    <footer class="site-footer" data-pagefind-ignore>
+      <div class="container">
+        <p class="disclaimer">
+          免责声明：本站数据自动同步自开源社区
+          <a href="https://github.com/limbopro/Paolujichang" target="_blank" rel="noopener noreferrer">
+            limbopro/Paolujichang
+          </a>
+          ，仅作公开信息聚合展示与风险提示，不构成任何定性结论或消费建议。如相关运营方认为存在误报或已恢复服务，请直接前往原
+          GitHub Issue 举证申诉，社区关闭或更新标签后本站将自动同步。
+        </p>
+      </div>
+    </footer>
+
+    <script is:inline>
+      // 悬浮按钮（回到顶部与返回按钮）：位置始终固定不变，在网页滚动、点击屏幕或移动鼠标时显示，无操作2.2秒后自动消失
+      let hideTimer = null;
+      let hoveredBtn = null;
+
+      const bttBtn = document.getElementById('back-to-top');
+      const backBtn = document.querySelector('.floating-back-btn');
+
+      function showFloatingButtons() {
+        if (bttBtn) {
+          if (window.scrollY > 0) {
+            bttBtn.classList.add('visible');
+          } else {
+            bttBtn.classList.remove('visible');
+            if (hoveredBtn === bttBtn) hoveredBtn = null;
+          }
+        }
+        if (backBtn) {
+          backBtn.classList.add('visible');
+        }
+      }
+
+      function hideFloatingButtons() {
+        if (hoveredBtn) return;
+        if (bttBtn) bttBtn.classList.remove('visible');
+        if (backBtn) backBtn.classList.remove('visible');
+      }
+
+      function resetHideTimer() {
+        if (hideTimer) clearTimeout(hideTimer);
+        hideTimer = setTimeout(() => {
+          hideFloatingButtons();
+        }, 2200);
+      }
+
+      function handleUserActivity() {
+        showFloatingButtons();
+        resetHideTimer();
+      }
+
+      window.addEventListener('scroll', handleUserActivity, { passive: true });
+      window.addEventListener('mousemove', handleUserActivity, { capture: true, passive: true });
+      window.addEventListener('touchstart', handleUserActivity, { capture: true, passive: true });
+      window.addEventListener('click', handleUserActivity, { capture: true, passive: true });
+
+      function bindButtonHover(btn) {
+        if (!btn) return;
+        btn.addEventListener('pointerenter', (e) => {
+          if (e.pointerType !== 'mouse') return;
+          hoveredBtn = btn;
+          if (hideTimer) clearTimeout(hideTimer);
+        });
+        btn.addEventListener('pointerleave', (e) => {
+          if (e.pointerType !== 'mouse') return;
+          if (hoveredBtn === btn) hoveredBtn = null;
+          resetHideTimer();
+        });
+      }
+
+      bindButtonHover(bttBtn);
+      bindButtonHover(backBtn);
+
+      if (bttBtn) {
+        bttBtn.addEventListener('click', () => {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      }
+
+      if (backBtn) {
+        const isFromSameSite = () => {
+          try {
+            return (
+              window.history.length > 1 &&
+              document.referrer &&
+              new URL(document.referrer).origin === window.location.origin
+            );
+          } catch (e) {
+            return false;
+          }
+        };
+
+        backBtn.addEventListener('click', (e) => {
+          if (isFromSameSite()) {
+            e.preventDefault();
+            window.history.back();
+          }
+        });
+
+        const brandLogoLink = document.querySelector('.site-header .brand');
+        if (brandLogoLink) {
+          brandLogoLink.addEventListener('click', (e) => {
+            if (isFromSameSite()) {
+              e.preventDefault();
+              window.history.back();
+            }
+          });
+        }
+      }
+
+      // 首次访问弹窗提示逻辑
+      const modal = document.getElementById('first-visit-modal');
+      const closeBtn = document.getElementById('modal-close-btn');
+      const confirmBtn = document.getElementById('modal-confirm-btn');
+
+      function dismissNoticeModal() {
+        if (modal) {
+          modal.classList.remove('active');
+          try {
+            localStorage.setItem('paolu_notice_seen_v2', 'true');
+          } catch (e) {}
+        }
+      }
+
+      try {
+        if (modal && !localStorage.getItem('paolu_notice_seen_v2')) {
+          setTimeout(() => {
+            modal.classList.add('active');
+          }, 240);
+        }
+      } catch (e) {}
+
+      if (closeBtn) closeBtn.addEventListener('click', dismissNoticeModal);
+      if (confirmBtn) confirmBtn.addEventListener('click', dismissNoticeModal);
+      if (modal) {
+        modal.addEventListener('click', (e) => {
+          if (e.target === modal) dismissNoticeModal();
+        });
+      }
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && modal && modal.classList.contains('active')) {
+          dismissNoticeModal();
+        }
+      });
+
+      // 注册 Service Worker 并保持缓存最新
+      if ('serviceWorker' in navigator && (window.location.protocol === 'https:' || window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js').then((reg) => {
+            reg.update().catch(() => {});
+          }).catch(() => {});
+        });
+      }
+
+      // 首次访问将静态资源（字体样式、Logo、背景图片）保存至 localStorage，提升下次秒开速度
+      window.addEventListener('load', () => {
+        const idle = window.requestIdleCallback || ((cb) => setTimeout(cb, 1000));
+        idle(() => {
+          // 1. 缓存谷歌字体 LXGW WenKai 样式表
+          try {
+            if (!localStorage.getItem('paolu_static_font_lxgw')) {
+              fetch('https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@300;400;700&display=swap')
+                .then((r) => (r.ok ? r.text() : null))
+                .then((css) => {
+                  if (css && css.includes('@font-face')) {
+                    localStorage.setItem('paolu_static_font_lxgw', css);
+                  }
+                })
+                .catch(() => {});
+            }
+          } catch (e) {}
+
+          // 2. 缓存站点 Logo 为 Base64 Data URL
+          try {
+            if (!localStorage.getItem('paolu_static_logo')) {
+              fetch('/icons/logo-white.png')
+                .then((r) => (r.ok ? r.blob() : null))
+                .then((blob) => {
+                  if (!blob) return;
+                  const reader = new FileReader();
+                  reader.onloadend = () => {
+                    try {
+                      if (reader.result) localStorage.setItem('paolu_static_logo', reader.result);
+                    } catch (e) {}
+                  };
+                  reader.readAsDataURL(blob);
+                })
+                .catch(() => {});
+            }
+          } catch (e) {}
+
+          // 3. 缓存固定跑路背景图为 Base64 Data URL
+          try {
+            if (!localStorage.getItem('paolu_static_bg')) {
+              fetch('/images/bg-runner.jpg')
+                .then((r) => (r.ok ? r.blob() : null))
+                .then((blob) => {
+                  if (!blob) return;
+                  const reader = new FileReader();
+                  reader.onloadend = () => {
+                    try {
+                      if (reader.result) localStorage.setItem('paolu_static_bg', reader.result);
+                    } catch (e) {}
+                  };
+                  reader.readAsDataURL(blob);
+                })
+                .catch(() => {});
+            }
+          } catch (e) {}
+        });
+      });
+    </script>
+  </body>
+</html>
+
+<style is:global>
+  :root {
+    --bg: #0b1120;
+    --surface: rgba(17, 24, 39, 0.72);
+    --surface-hover: rgba(23, 32, 51, 0.84);
+    --surface-solid: #111827;
+    --border: #1f2937;
+    --border-strong: #334155;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --accent: #10b981;
+    accent-color: #10b981;
+
+    /* 跑路中心固定背景图配置 */
+    --bg-art-image: url('/images/bg-runner.jpg');
+    --bg-art-opacity: 0.42;
+    --bg-art-size: min(780px, 86vw);
+
+    --risk-high-bg: rgba(239, 68, 68, 0.14);
+    --risk-high-text: #fca5a5;
+    --risk-high-border: rgba(239, 68, 68, 0.35);
+
+    --risk-warn-bg: rgba(245, 158, 11, 0.14);
+    --risk-warn-text: #fcd34d;
+    --risk-warn-border: rgba(245, 158, 11, 0.35);
+
+    --risk-ok-bg: rgba(16, 185, 129, 0.14);
+    --risk-ok-text: #6ee7b7;
+    --risk-ok-border: rgba(16, 185, 129, 0.35);
+
+    --risk-runaway-bg: rgba(168, 85, 247, 0.16);
+    --risk-runaway-text: #d8b4fe;
+    --risk-runaway-border: rgba(168, 85, 247, 0.35);
+
+    --risk-arch-bg: rgba(148, 163, 184, 0.12);
+    --risk-arch-text: #cbd5e1;
+    --risk-arch-border: rgba(148, 163, 184, 0.25);
+
+    /* Pagefind 深色主题适配变量 */
+    --pagefind-ui-scale: 0.92;
+    --pagefind-ui-primary: #10b981;
+    --pagefind-ui-text: #f1f5f9;
+    --pagefind-ui-background: rgba(17, 24, 39, 0.72);
+    --pagefind-ui-border: transparent;
+    --pagefind-ui-tag: #1e293b;
+    --pagefind-ui-border-width: 0px;
+    --pagefind-ui-border-radius: 12px;
+    --pagefind-ui-font: 'LXGW WenKai TC', 'LXGW WenKai', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  ::selection {
+    background: rgba(16, 185, 129, 0.3) !important;
+    color: #ffffff !important;
+  }
+  ::-moz-selection {
+    background: rgba(16, 185, 129, 0.3) !important;
+    color: #ffffff !important;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent) !important;
+    outline-offset: 2px;
+  }
+
+  html,
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'LXGW WenKai TC', 'LXGW WenKai', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    touch-action: manipulation;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font-family: 'LXGW WenKai TC', 'LXGW WenKai', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    touch-action: manipulation;
+  }
+
+  /* 全站禁止输入框在移动端聚焦时被自动放大 (iOS Safari 当 font-size < 16px 时会强制放大视口) */
+  input,
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .container {
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgba(11, 17, 32, 0.88);
+    backdrop-filter: blur(12px);
+    border-bottom: none;
+  }
+
+  .header-inner {
+    height: 68px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .brand-logo {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+    flex-shrink: 0;
+    transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.2s ease;
+  }
+
+  .brand:hover .brand-logo {
+    transform: scale(1.1) rotate(-3deg);
+    filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.45));
+  }
+
+  .brand-info {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .brand-title {
+    font-weight: 800;
+    font-size: 1.45rem;
+    letter-spacing: -0.02em;
+    color: #fff;
+    line-height: 1.1;
+  }
+
+  /* 副标题：纯文本无边框无框框，金橙预警色 */
+  .brand-subtitle {
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: #fbbf24;
+    letter-spacing: 0.03em;
+    line-height: 1.2;
+    background: none !important;
+    border: none !important;
+    box-shadow: none !important;
+    outline: none !important;
+    padding: 0 !important;
+  }
+
+  .header-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    transition: all 0.15s ease;
+    cursor: pointer;
+    line-height: 1;
+  }
+
+  .btn-icon {
+    flex-shrink: 0;
+  }
+
+  .btn-ghost {
+    color: var(--text-muted);
+    border: none;
+    background: rgba(17, 24, 39, 0.6);
+  }
+
+  .btn-ghost:hover {
+    color: #ffffff;
+    background: var(--surface-hover);
+  }
+
+  /* 屏幕中心固定跑路背景图：始终固定于视口中心，以人物为中心向外辐射渐变淡化，无硬边界 */
+  .fixed-bg-art {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: var(--bg-art-size);
+    height: var(--bg-art-size);
+    background-image: var(--bg-art-image);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: contain;
+    pointer-events: none;
+    z-index: 0;
+    opacity: var(--bg-art-opacity);
+    /* 以人为视觉中心（50% 50%），向四周径向渐变淡化，完全消除图像方形边缘 */
+    -webkit-mask-image: radial-gradient(circle at 50% 50%, rgba(0, 0, 0, 0.95) 18%, rgba(0, 0, 0, 0.5) 45%, transparent 72%);
+    mask-image: radial-gradient(circle at 50% 50%, rgba(0, 0, 0, 0.95) 18%, rgba(0, 0, 0, 0.5) 45%, transparent 72%);
+  }
+
+  .main-content {
+    position: relative;
+    z-index: 1;
+    padding-top: 28px;
+    padding-bottom: 28px;
+    min-height: auto;
+  }
+
+  /* 悬浮操作按钮规范（回到顶部与返回按钮）：UI完全一致、纯深色不透明、纯图标、无框线、位置始终固定不变、滚动/点击屏幕/移动鼠标时显示2.2秒后消失 */
+  .back-to-top,
+  .floating-back-btn {
+    position: fixed;
+    bottom: 28px;
+    z-index: 99;
+    width: 44px;
+    height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #111827; /* 纯深色完全不透明 */
+    color: var(--text);
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+    user-select: none;
+    -webkit-user-select: none;
+    text-decoration: none;
+    line-height: 1;
+    padding: 0;
+    box-sizing: border-box;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(8px);
+    transition: opacity 0.25s ease, visibility 0.25s ease, transform 0.25s ease, background 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .back-to-top {
+    right: max(20px, calc((100vw - 1120px) / 2 + 20px));
+  }
+
+  .floating-back-btn {
+    left: max(20px, calc((100vw - 1120px) / 2 + 20px));
+  }
+
+  .back-to-top.visible,
+  .floating-back-btn.visible {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+
+  /* 悬浮按钮 hover 时颜色变化改为纯白，无框线 */
+  .back-to-top:hover,
+  .floating-back-btn:hover {
+    background: #1f2937;
+    color: #ffffff;
+    box-shadow: 0 6px 20px rgba(255, 255, 255, 0.18);
+    transform: translateY(-3px);
+  }
+
+  .back-to-top svg,
+  .floating-back-btn svg {
+    display: block;
+    flex-shrink: 0;
+  }
+
+  /* Pagefind 全局深度定制：背景与阴影和信息卡片保持一致，只保留框阴影 */
+  .pagefind-ui__search-input {
+    color: #ffffff !important;
+    font-size: 16px !important;
+    height: 44px !important;
+    padding: 0 58px 0 42px !important;
+    background: var(--surface) !important;
+    backdrop-filter: blur(10px) !important;
+    -webkit-backdrop-filter: blur(10px) !important;
+    border: none !important;
+    border-radius: 12px !important;
+    font-weight: 500 !important;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2) !important;
+    transition: background 0.15s ease, box-shadow 0.2s ease !important;
+    touch-action: manipulation !important;
+  }
+
+  .pagefind-ui__search-input::placeholder {
+    color: var(--text-muted) !important;
+    opacity: 0.65 !important;
+    font-weight: 400 !important;
+  }
+
+  .pagefind-ui__search-input:focus {
+    outline: none !important;
+    border: none !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35) !important;
+    transform: none !important;
+    font-size: 16px !important;
+  }
+
+  /* 搜索图标定位垂直居中 */
+  .pagefind-ui__form:before {
+    width: 16px !important;
+    height: 16px !important;
+    top: 14px !important;
+    left: 14px !important;
+    background-color: var(--accent) !important;
+    opacity: 0.85 !important;
+  }
+
+  /* 重新设计搜索框清空按钮：无外框，固定定位在搜索输入框内垂直居中（避免被展开的 .pagefind-ui__drawer 撑偏） */
+  .pagefind-ui__search-clear {
+    top: 8px !important;
+    transform: none !important;
+    right: 8px !important;
+    height: 28px !important;
+    z-index: 9 !important;
+    padding: 0 10px !important;
+    border-radius: 6px !important;
+    background: rgba(30, 41, 59, 0.85) !important;
+    border: none !important;
+    color: var(--text-muted) !important;
+    font-size: 0.78rem !important;
+    font-weight: 500 !important;
+    line-height: 1 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    cursor: pointer !important;
+    transition: all 0.15s ease !important;
+    user-select: none !important;
+    -webkit-user-select: none !important;
+  }
+
+  .pagefind-ui__search-clear:hover {
+    color: #ffffff !important;
+    background: rgba(239, 68, 68, 0.25) !important;
+    box-shadow: 0 2px 8px rgba(239, 68, 68, 0.2) !important;
+  }
+
+  /* 搜索结果抽屉与过滤内容框：向左靠齐“买前搜一下”左侧，背景与阴影与信息卡片一致，宽度适中 */
+  .pagefind-ui__drawer {
+    margin-left: calc(-3.12rem - 16px) !important;
+    width: calc(100% + 3.12rem + 16px) !important;
+    gap: 20px !important;
+    margin-top: 14px !important;
+  }
+
+  .pagefind-ui__filter-panel {
+    border: none !important;
+    border-radius: 12px !important;
+    background: var(--surface) !important;
+    backdrop-filter: blur(10px) !important;
+    -webkit-backdrop-filter: blur(10px) !important;
+    padding: 8px 12px 12px !important;
+    margin-top: 0 !important;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2) !important;
+    flex: 0 0 182px !important;
+    width: 182px !important;
+    max-width: 182px !important;
+    min-width: 182px !important;
+    box-sizing: border-box !important;
+  }
+
+  .pagefind-ui__results-area {
+    margin-top: 0 !important;
+    flex: 1 !important;
+    min-width: 0 !important;
+  }
+
+  .pagefind-ui__filter-panel-label {
+    display: none !important;
+  }
+
+  .pagefind-ui__filter-block {
+    border-bottom: none !important;
+    padding: 8px 0 !important;
+  }
+
+  .pagefind-ui__filter-block:last-of-type {
+    border-bottom: none !important;
+  }
+
+  .pagefind-ui__filter-group {
+    padding-top: 8px !important;
+    gap: 8px !important;
+  }
+
+  .pagefind-ui__filter-name {
+    color: var(--text) !important;
+    font-size: 0.86rem !important;
+    font-weight: 600 !important;
+  }
+
+  .pagefind-ui__filter-value {
+    color: var(--text-muted) !important;
+    font-size: 0.8rem !important;
+    white-space: nowrap !important;
+  }
+
+  .pagefind-ui__filter-checkbox {
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    background-color: rgba(30, 41, 59, 0.7) !important;
+    border-radius: 4px !important;
+  }
+
+  .pagefind-ui__filter-checkbox:checked {
+    background-color: var(--accent) !important;
+    border-color: var(--accent) !important;
+  }
+
+  /* Pagefind 搜索结果高亮与内容卡片优化：统一绿色主题与现代卡片质感 */
+  .pagefind-ui mark {
+    background-color: rgba(16, 185, 129, 0.22) !important;
+    color: #10b981 !important;
+    padding: 1px 4px !important;
+    border-radius: 4px !important;
+    font-weight: 600 !important;
+  }
+
+  .pagefind-ui__result {
+    border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+    padding: 16px 0 !important;
+  }
+
+  .pagefind-ui__result:last-of-type {
+    border-bottom: none !important;
+  }
+
+  .pagefind-ui__result-link {
+    color: #ffffff !important;
+    font-size: 1.05rem !important;
+    font-weight: 700 !important;
+    transition: color 0.15s ease !important;
+  }
+
+  .pagefind-ui__result-link:hover {
+    color: var(--accent) !important;
+    text-decoration: none !important;
+  }
+
+  .pagefind-ui__result-excerpt {
+    color: #cbd5e1 !important;
+    font-size: 0.88rem !important;
+    line-height: 1.5 !important;
+    margin-top: 6px !important;
+  }
+
+  .pagefind-ui__message {
+    color: var(--text-muted) !important;
+    font-size: 0.88rem !important;
+    font-weight: 600 !important;
+    padding: 8px 0 14px 0 !important;
+  }
+
+  .pagefind-ui__button {
+    color: var(--accent) !important;
+    border: 1px solid var(--accent) !important;
+    background: var(--surface) !important;
+    border-radius: 8px !important;
+    font-size: 0.9rem !important;
+    font-weight: 600 !important;
+    transition: all 0.15s ease !important;
+    cursor: pointer !important;
+    touch-action: manipulation !important;
+  }
+
+  .pagefind-ui__button:hover {
+    color: #ffffff !important;
+    background-color: var(--accent) !important;
+    border-color: var(--accent) !important;
+    box-shadow: 0 4px 14px rgba(16, 185, 129, 0.35) !important;
+  }
+
+  /* 首次访问提示弹窗样式：UI与机场信息卡片保持一致 */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(3, 7, 18, 0.72);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.25s ease, visibility 0.25s ease;
+  }
+
+  .modal-backdrop.active {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .modal-card {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    background: var(--surface);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: none;
+    border-radius: 12px;
+    padding: 20px 22px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45);
+    transform: scale(0.95) translateY(8px);
+    transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .modal-backdrop.active .modal-card {
+    transform: scale(1) translateY(0);
+  }
+
+  .modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+  }
+
+  /* 访问提示标识：添加橙色背景，与卡片预警/观察中标识风格保持一致 */
+  .modal-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 3px 10px;
+    border-radius: 8px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    line-height: 1.2;
+    background: rgba(245, 158, 11, 0.18);
+    color: #fbbf24;
+    border: none;
+    user-select: none;
+  }
+
+  .modal-close-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border: none;
+    border-radius: 8px;
+    background: rgba(17, 24, 39, 0.6);
+    color: var(--text-muted);
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+
+  .modal-close-icon:hover {
+    color: #ffffff;
+    background: var(--surface-hover);
+  }
+
+  .modal-body {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+
+  .modal-lead {
+    margin: 0;
+    font-size: 0.88rem;
+    line-height: 1.65;
+    color: #cbd5e1;
+  }
+
+  /* 来源与提交线索提示居中显示 */
+  .modal-meta-line {
+    margin: 0;
+    font-size: 0.84rem;
+    line-height: 1.65;
+    color: var(--text-muted);
+    text-align: center;
+  }
+
+  .modal-gh-link {
+    display: inline;
+    color: var(--text);
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.15s ease;
+  }
+
+  .modal-gh-link:hover {
+    color: var(--accent);
+  }
+
+  .modal-gh-link span {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .inline-gh-svg {
+    display: inline-block;
+    vertical-align: -0.16em;
+    margin-right: 3px;
+    flex-shrink: 0;
+  }
+
+  .modal-action-link {
+    border: none;
+    background: none;
+    padding: 0;
+    font: inherit;
+    color: var(--accent);
+    font-weight: 500;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    cursor: pointer;
+  }
+
+  .modal-action-link:hover {
+    color: #6ee7b7;
+  }
+
+  .modal-footer {
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  .modal-btn-confirm {
+    padding: 6px 14px;
+    border-radius: 8px;
+    border: none;
+    font-size: 0.82rem;
+    color: var(--text);
+    background: rgba(17, 24, 39, 0.6);
+  }
+
+  .modal-btn-confirm:hover {
+    color: #ffffff;
+    background: var(--surface-hover);
+  }
+
+  .site-footer {
+    position: relative;
+    z-index: 1;
+    border-top: none;
+    padding: 24px 0 36px;
+  }
+
+  .disclaimer {
+    margin: 0;
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    line-height: 1.7;
+  }
+
+  .disclaimer a {
+    color: var(--accent);
+    text-decoration: underline;
+  }
+
+  @media (max-width: 640px) {
+    .container {
+      padding: 0 14px;
+    }
+    .main-content {
+      padding-top: 16px;
+      padding-bottom: 20px;
+    }
+    .header-inner {
+      height: 54px;
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: nowrap;
+    }
+    .brand {
+      gap: 8px;
+      min-width: 0;
+      flex-shrink: 1;
+    }
+    .brand-logo {
+      width: 28px;
+      height: 28px;
+    }
+    .brand-info {
+      min-width: 0;
+    }
+    .brand-title {
+      font-size: 1.18rem;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .header-actions {
+      width: auto;
+      flex-shrink: 0;
+    }
+    .header-actions .btn {
+      padding: 6px 10px;
+      font-size: 0.8rem;
+      gap: 4px;
+      white-space: nowrap;
+    }
+    .modal-backdrop {
+      padding: 14px;
+    }
+    .modal-card {
+      padding: 16px 14px;
+      border-radius: 10px;
+    }
+    .back-to-top {
+      right: 14px;
+      bottom: 16px;
+      width: 40px;
+      height: 40px;
+    }
+    .floating-back-btn {
+      left: 14px;
+      bottom: 16px;
+      width: 40px;
+      height: 40px;
+    }
+    /* 移动端搜索：过滤框与搜索结果内容宽度增加至和“买前搜一下”左侧对齐，font-size保持16px防止iOS放大 */
+    .pagefind-ui__search-input {
+      height: 40px !important;
+      font-size: 16px !important;
+      padding: 0 52px 0 36px !important;
+      touch-action: manipulation !important;
+      transform: none !important;
+    }
+    .pagefind-ui__search-clear {
+      top: 6px !important;
+      right: 6px !important;
+      height: 28px !important;
+      padding: 0 8px !important;
+    }
+    .pagefind-ui__form:before {
+      top: 11px !important;
+      left: 12px !important;
+      width: 15px !important;
+      height: 15px !important;
+    }
+    .pagefind-ui__drawer {
+      margin-left: calc(-2.7rem - 10px) !important;
+      width: calc(100% + 2.7rem + 10px) !important;
+      gap: 12px !important;
+      margin-top: 12px !important;
+      flex-direction: column !important;
+    }
+    .pagefind-ui__filter-panel {
+      flex: 1 1 auto !important;
+      width: 100% !important;
+      max-width: 100% !important;
+      min-width: 0 !important;
+      margin-top: 0 !important;
+      border-radius: 10px !important;
+      box-sizing: border-box !important;
+    }
+    .pagefind-ui__results-area {
+      width: 100% !important;
+      min-width: 0 !important;
+      margin-top: 0 !important;
+      box-sizing: border-box !important;
+    }
+  }
+</style>

@@ -1,0 +1,49 @@
+---
+import tallyForm from '../data/tally-form.json';
+---
+
+<script is:inline define:vars={{ formId: tallyForm.formId, formUrl: tallyForm.formUrl }}>
+  (() => {
+    let loading = null;
+
+    const loadTally = () => {
+      if (window.Tally?.openPopup) return Promise.resolve(window.Tally);
+      if (loading) return loading;
+
+      loading = new Promise((resolve, reject) => {
+        const script = document.createElement('script');
+        script.src = 'https://tally.so/widgets/embed.js';
+        script.async = true;
+        script.onload = () => {
+          if (window.Tally?.openPopup) resolve(window.Tally);
+          else reject(new Error('Tally popup unavailable'));
+        };
+        script.onerror = () => reject(new Error('Tally script failed to load'));
+        document.head.appendChild(script);
+      });
+
+      return loading;
+    };
+
+    const openClueForm = async (event) => {
+      event.preventDefault();
+      try {
+        const tally = await loadTally();
+        tally.openPopup(formId, {
+          layout: 'modal',
+          width: 760,
+          overlay: true,
+          alignLeft: true,
+          hideTitle: false,
+          autoClose: 3000,
+        });
+      } catch {
+        window.open(formUrl, '_blank', 'noopener,noreferrer');
+      }
+    };
+
+    document.querySelectorAll('[data-tally-clue-open]').forEach((button) => {
+      button.addEventListener('click', openClueForm);
+    });
+  })();
+</script>

@@ -66,7 +66,7 @@ test('issue contains dedupe marker and ordered fields', () => {
 });
 
 test('issue labels classify airport status', () => {
-  assert.deepEqual(issueLabels({ 机场状态: '已跑路' }), ['网站线索', '待审核', '已跑路']);
+  assert.deepEqual(issueLabels({ 机场状态: '已跑路' }), ['网站线索', '待审核', '预警']);
   assert.deepEqual(issueLabels({ 机场状态: '客服失联' }), ['网站线索', '待审核', '预警']);
   assert.deepEqual(issueLabels({ 机场状态: '节点大面积超时' }), ['网站线索', '待审核', '观察中 👀']);
 });

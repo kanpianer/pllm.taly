@@ -1,0 +1,196 @@
+name: 提交跑路线索
+description: 提交机场跑路或异常线索，提交后会显示在跑路了吗网站中
+title: "[机场跑路/风险反馈]："
+labels: ["网站线索", "待审核"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请先描述事实，再表达判断。不要填写账号、密码、订阅链接、完整订单号和付款信息。
+        截图前请遮挡邮箱、手机号、订单号、用户 ID、IP 和付款信息。
+  - type: input
+    id: airport-name
+    attributes:
+      label: 机场名称
+      placeholder: 例如：某某云
+    validations:
+      required: true
+  - type: input
+    id: airport-url
+    attributes:
+      label: 机场网址
+      placeholder: https://example.com
+    validations:
+      required: true
+  - type: dropdown
+    id: airport-status
+    attributes:
+      label: 机场状态
+      options:
+        - 已跑路
+        - 服务暂不可用
+        - 节点大面积超时
+        - 客服失联
+        - 无法登录或订阅
+        - 其他异常
+    validations:
+      required: true
+  - type: input
+    id: abnormal-date
+    attributes:
+      label: 异常开始日期
+      placeholder: 2026-12-19
+      description: 请按年-月-日填写。
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: 使用的系统
+      options:
+        - Windows
+        - macOS
+        - iOS
+        - iPadOS
+        - Android
+        - Linux
+        - ChromeOS
+        - 鸿蒙
+        - 其他
+    validations:
+      required: true
+  - type: input
+    id: client
+    attributes:
+      label: 使用的客户端
+      placeholder: 例如：Shadowrocket、Clash、v2rayN
+    validations:
+      required: true
+  - type: dropdown
+    id: carrier
+    attributes:
+      label: 使用的运营商
+      options:
+        - 移动
+        - 联通
+        - 电信
+        - 广电
+        - 其他
+    validations:
+      required: true
+  - type: dropdown
+    id: updated-subscription
+    attributes:
+      label: 是否更新订阅链接
+      options:
+        - 是
+        - 否
+        - 不懂
+    validations:
+      required: true
+  - type: dropdown
+    id: subscription-success
+    attributes:
+      label: 更新订阅是否成功
+      options:
+        - 是
+        - 否
+    validations:
+      required: true
+  - type: dropdown
+    id: airport-notice
+    attributes:
+      label: 机场是否发布相关通知
+      options:
+        - 是
+        - 否
+        - 不知道
+    validations:
+      required: true
+  - type: dropdown
+    id: can-contact
+    attributes:
+      label: 能否联系机场方
+      options:
+        - 能
+        - 否
+        - 不确定
+    validations:
+      required: true
+  - type: dropdown
+    id: airport-response
+    attributes:
+      label: 机场方是否有回应
+      options:
+        - 有
+        - 无
+        - 部分回应
+        - 不确定
+    validations:
+      required: true
+  - type: input
+    id: unavailable-days
+    attributes:
+      label: 1 周内不可用天数
+      placeholder: 例如：3
+    validations:
+      required: true
+  - type: input
+    id: used-duration
+    attributes:
+      label: 已使用时长
+      placeholder: 例如：3 个月
+    validations:
+      required: true
+  - type: input
+    id: renewal-duration
+    attributes:
+      label: 近期续费套餐时长
+      placeholder: 例如：月付、季付、年付
+    validations:
+      required: true
+  - type: textarea
+    id: previous-experience
+    attributes:
+      label: 此前使用体验
+      placeholder: 简要说明异常发生前是否稳定
+    validations:
+      required: true
+  - type: textarea
+    id: current-experience
+    attributes:
+      label: 当前使用体验
+      placeholder: 简要说明现在的实际表现
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 其他细节补充
+      placeholder: 可选。可以补充公告、客服回应等公开信息，不要放隐私信息
+    validations:
+      required: false
+  - type: input
+    id: nickname
+    attributes:
+      label: 昵称
+      placeholder: 怎么称呼你
+    validations:
+      required: true
+  - type: input
+    id: social-url
+    attributes:
+      label: 社交媒体帖子链接
+      description: 请把本条反馈和证据图片发布到自己的社交媒体，再把帖子链接填在这里。
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: public-consent
+    attributes:
+      label: 公开同意
+      description: 本 Issue 和网站展示均为公开内容。
+      options:
+        - 同意
+    validations:
+      required: true

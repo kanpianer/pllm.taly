@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 在这里提交线索
+    url: https://tally.so/r/VplxD6
+    about: 不使用 GitHub 时，可直接填写本站表单
+  - name: 到 Paolujichang 提交线索
+    url: https://github.com/limbopro/Paolujichang/issues/new/choose
+    about: 前往上游仓库提交

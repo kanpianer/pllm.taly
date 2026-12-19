@@ -2,7 +2,6 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 
 import {
-  CONSENT_TITLE,
   answersByTitle,
   isAllowedSocialUrl,
   issueBody,
@@ -30,7 +29,6 @@ const validAnswers = {
   此前使用体验: '此前稳定',
   当前使用体验: '节点全部超时',
   社交媒体帖子链接: 'https://www.threads.com/@example/post/abc',
-  [CONSENT_TITLE]: '同意',
 };
 
 test('valid answers pass validation', () => {

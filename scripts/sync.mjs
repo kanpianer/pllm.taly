@@ -68,42 +68,39 @@ function sectionValue(body, title) {
   return match ? match[1].trim().replace(/\s+/g, ' ') : '';
 }
 
-function airportStatus(body = '') {
+export function airportStatus(body = '') {
   const section = sectionValue(body, '机场状态');
   if (section) return section;
   const match = String(body).match(/机场状态[\*：:]+\s*([^\n]+)/);
   return match ? match[1].trim() : '';
 }
 
-function cleanSummary(cleanedBody = '') {
+// 兼容三种写法：### 标题加值、标题：值同行、标题：单独一行加值在下一行
+export function fieldValue(body, title) {
+  const section = sectionValue(body, title);
+  if (section) return section;
+  const escaped = title.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const inline = String(body || '').match(new RegExp(`^[\\*🏷️📊📅📌\\s]*${escaped}[\\*：:]+\\s*([^\\n]+)`, 'm'));
+  if (inline && inline[1].trim() && !inline[1].includes('**')) return inline[1].trim();
+  const block = String(body || '').match(
+    new RegExp(`^${escaped}[：:]\\s*\\n([\\s\\S]*?)(?=\\n\\s*\\n[^\\n]+[：:]\\s*(?:\\n|$)|\\n###\\s|$)`, 'm'),
+  );
+  return block ? block[1].trim().replace(/\s+/g, ' ') : '';
+}
+
+export function cleanSummary(cleanedBody = '') {
   if (!cleanedBody) return '原贴未提供文字描述';
 
   // 提取用户填写的有效信息
   const fields = [];
-  const sectionName = sectionValue(cleanedBody, '机场名称');
-  if (sectionName) fields.push(`【机场】${sectionName}`);
-  const nameMatch = sectionName ? null : cleanedBody.match(/[\*🏷️\s]*机场名称[\*：:]+\s*([^\n]+)/);
-  if (nameMatch && nameMatch[1].trim() && !nameMatch[1].includes('**')) {
-    fields.push(`【机场】${nameMatch[1].trim()}`);
-  }
-  const sectionExperience = sectionValue(cleanedBody, '当前使用体验');
-  if (sectionExperience) fields.push(`【现状】${sectionExperience}`);
-  const expMatch = sectionExperience ? null : cleanedBody.match(/[\*📊\s]*机场当前使用体验[\*：:]+\s*([^\n]+)/);
-  if (expMatch && expMatch[1].trim() && !expMatch[1].includes('**')) {
-    fields.push(`【现状】${expMatch[1].trim()}`);
-  }
-  const sectionDays = sectionValue(cleanedBody, '1 周内不可用天数');
-  if (sectionDays) fields.push(`【不可用】${sectionDays}天`);
-  const daysMatch = sectionDays ? null : cleanedBody.match(/[\*📅\s]*1周内的不可用天数[\*：:]+\s*([^\n]+)/);
-  if (daysMatch && daysMatch[1].trim() && !daysMatch[1].includes('**')) {
-    fields.push(`【不可用】${daysMatch[1].trim()}天`);
-  }
-  const sectionNote = sectionValue(cleanedBody, '其他细节补充');
-  if (sectionNote && sectionNote !== '未填写') fields.push(`【补充】${sectionNote}`);
-  const noteMatch = sectionNote ? null : cleanedBody.match(/[\*📌\s]*其他细节补充[\*：:]+\s*([^\n]+)/);
-  if (noteMatch && noteMatch[1].trim() && !noteMatch[1].includes('**')) {
-    fields.push(`【补充】${noteMatch[1].trim()}`);
-  }
+  const name = fieldValue(cleanedBody, '机场名称');
+  if (name) fields.push(`【机场】${name}`);
+  const experience = fieldValue(cleanedBody, '当前使用体验') || fieldValue(cleanedBody, '机场当前使用体验');
+  if (experience) fields.push(`【现状】${experience}`);
+  const days = fieldValue(cleanedBody, '1 周内不可用天数') || fieldValue(cleanedBody, '1周内的不可用天数');
+  if (days) fields.push(`【不可用】${days}天`);
+  const note = fieldValue(cleanedBody, '其他细节补充');
+  if (note && note !== '未填写') fields.push(`【补充】${note}`);
 
   // 净化其余文字作为摘要
   const cleanText = cleanedBody
@@ -242,9 +239,9 @@ function normalizeLabels(issue, source, riskLevel, hasOverride = false) {
   return labels;
 }
 
-function cleanSiteBody(body = '') {
+export function cleanSiteBody(body = '') {
   return cleanIssueBody(body)
-    .replace(/^###\s*线索来源\s*\n+[\s\S]*?(?=\n###\s*机场名称)/m, '')
+    .replace(/^###\s*线索来源\s*\n+[\s\S]*?(?=\n(?:###\s*机场名称|机场名称[：:]))/m, '')
     .replace(/\n###\s*审核提示\s*\n+[\s\S]*$/m, '')
     .trim();
 }
@@ -395,7 +392,8 @@ async function sync() {
   console.log(`✅ 成功写入 ${formattedIssues.length} 条数据至 ${OUTPUT_FILE}`);
 }
 
-sync().catch((err) => {
+const isMain = process.argv[1] && import.meta.url === new URL(`file://${process.argv[1]}`).href;
+if (isMain) sync().catch((err) => {
   console.error('❌ 同步发生错误:', err);
   if (!fs.existsSync(OUTPUT_FILE)) {
     fs.mkdirSync(path.dirname(OUTPUT_FILE), { recursive: true });

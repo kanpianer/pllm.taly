@@ -178,11 +178,19 @@ export function issueBody(submission, answers) {
     '',
   ];
 
-  for (const field of FIELD_ORDER) {
+  const blockStart = FIELD_ORDER.indexOf('此前使用体验');
+  FIELD_ORDER.forEach((field, index) => {
     let value = answers[field] || '';
     if (field === '异常开始日期') value = formatDateAnswer(value);
-    lines.push(`### ${field}`, '', cleanText(value) || '未填写', '');
-  }
+    const text = cleanText(value) || '未填写';
+    if (index < blockStart) {
+      // 同行格式，行尾两空格让 GitHub 按行换行显示
+      lines.push(`${field}：${text}  `);
+    } else {
+      if (index === blockStart) lines.push('');
+      lines.push(`${field}：  `, text, '');
+    }
+  });
 
   lines.push(
     '### 审核提示',

@@ -47,7 +47,9 @@ export function cleanIssueBody(body = '', options = {}) {
   }
 
   const outLines = [];
-  for (let line of text.split('\n')) {
+  const allLines = text.split('\n');
+  for (let i = 0; i < allLines.length; i++) {
+    let line = allLines[i];
     const trimmed = line.trim();
     if (!trimmed) {
       outLines.push('');
@@ -75,7 +77,13 @@ export function cleanIssueBody(body = '', options = {}) {
     }
 
     if (EMPTY_FIELD_RE.test(line.trim())) {
-      continue;
+      // 标签单独一行且下一行是填写的值时保留标签，如其他细节补充：换行显示
+      const next = allLines.slice(i + 1).find((item) => item.trim());
+      const nextIsValue =
+        next &&
+        !EMPTY_FIELD_RE.test(next.trim()) &&
+        !/^(?:#{1,3}\s|>|⚠️|请按|如何正确换行|Tips)/i.test(next.trim());
+      if (!nextIsValue) continue;
     }
 
     const hintMatch = line.match(INLINE_HINT_RE);

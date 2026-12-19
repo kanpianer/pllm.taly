@@ -21,9 +21,6 @@ export const FIELD_ORDER = [
   '社交媒体帖子链接',
 ];
 
-export const CONSENT_TITLE =
-  '我确认内容真实，并同意审核后公开展示。已遮挡邮箱、手机号、订单号、用户 ID、IP 和付款信息。';
-
 const REQUIRED_FIELDS = FIELD_ORDER.filter((field) => field !== '其他细节补充');
 
 const SOCIAL_DOMAINS = [
@@ -115,7 +112,6 @@ export function validateAnswers(answers) {
   for (const field of REQUIRED_FIELDS) {
     if (!String(answers[field] || '').trim()) errors.push(`缺少${field}`);
   }
-  if (answers[CONSENT_TITLE] !== '同意') errors.push('未同意审核后公开展示');
   if (answers['社交媒体帖子链接'] && !isAllowedSocialUrl(answers['社交媒体帖子链接'])) {
     errors.push('社交媒体帖子链接域名不在允许清单');
   }

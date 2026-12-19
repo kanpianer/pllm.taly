@@ -1,5 +1,36 @@
 [
   {
+    "id": "site-3",
+    "issueNumber": 3,
+    "source": "site",
+    "repository": "kanpianer/pllm.taly",
+    "title": "[机场跑路/风险反馈]：测试机场",
+    "state": "OPEN",
+    "url": "https://github.com/kanpianer/pllm.taly/issues/3",
+    "createdAt": "2026-12-19T05:10:20Z",
+    "updatedAt": "2026-12-19T05:10:20Z",
+    "riskLevel": "high",
+    "labels": [
+      {
+        "name": "网站线索",
+        "color": "0e8a16"
+      },
+      {
+        "name": "待审核",
+        "color": "fbca04"
+      },
+      {
+        "name": "预警",
+        "color": "d93f0b"
+      }
+    ],
+    "summary": "【机场】测试机场 · 【现状】打电话大伯 · 【不可用】7天 · 【补充】封多久呢 - 机场名称 测试机场 机场网址 https://ceshi.com 机场状态 客服失联 异常开始日期 2026-12-07 使用的系统 iOS 使用的客户端 clash 使用的运营商 联通 是否重置订阅链接 否 更新订阅是否成功 否 机场是否",
+    "body": "### 机场名称\n\n测试机场\n\n### 机场网址\n\nhttps://ceshi.com\n\n### 机场状态\n\n客服失联\n\n### 异常开始日期\n\n2026-12-07\n\n### 使用的系统\n\niOS\n\n### 使用的客户端\n\nclash\n\n### 使用的运营商\n\n联通\n\n### 是否重置订阅链接\n\n否\n\n### 更新订阅是否成功\n\n否\n\n### 机场是否发布相关通知\n\n否\n\n### 能否联系机场方\n\n否\n\n### 1 周内不可用天数\n\n7\n\n### 已使用时长\n\n7月\n\n### 近期续费套餐时长\n\n7 month\n\n### 此前使用体验\n\n的打井大男大女\n\n### 当前使用体验\n\n打电话大伯\n\n### 其他细节补充\n\n封多久呢\n\n### 社交媒体帖子链接\n\nhttps://www.threads.com/share/ENY7Y5UXZ",
+    "commentCount": 0,
+    "reactionCount": 0,
+    "latestComments": []
+  },
+  {
     "id": "site-2",
     "issueNumber": 2,
     "source": "site",

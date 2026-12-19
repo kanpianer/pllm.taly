@@ -21,7 +21,7 @@ import tallyForm from '../data/tally-form.json';
         <span class="clue-option-title">到 GitHub 提交线索</span>
         <span class="clue-option-desc">到跑路了吗官方GitHub仓库提交线索</span>
       </a>
-      <button type="button" class="clue-option" data-tally-clue-open>
+      <button type="button" class="clue-option clue-option-primary" data-tally-clue-open>
         <span class="clue-option-title">在这里提交线索</span>
         <span class="clue-option-desc">直接填写本站表单，不需要 GitHub 账号</span>
       </button>
@@ -102,6 +102,9 @@ import tallyForm from '../data/tally-form.json';
     transition: background 0.15s ease, transform 0.15s ease;
   }
   .clue-option:hover { background: var(--surface-hover); transform: translateY(-1px); }
+  .clue-option-primary { background: #bbf7d0; color: #14532d; }
+  .clue-option-primary:hover { background: #86efac; }
+  .clue-option-primary .clue-option-desc { color: #166534; }
   .clue-option-title { font-size: 0.94rem; font-weight: 650; }
   .clue-option-desc { font-size: 0.82rem; line-height: 1.45; color: var(--text-muted); }
 </style>

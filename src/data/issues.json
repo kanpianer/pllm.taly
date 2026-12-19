@@ -1,5 +1,36 @@
 [
   {
+    "id": "site-2",
+    "issueNumber": 2,
+    "source": "site",
+    "repository": "kanpianer/pllm.taly",
+    "title": "[机场跑路/风险反馈]：测试云",
+    "state": "OPEN",
+    "url": "https://github.com/kanpianer/pllm.taly/issues/2",
+    "createdAt": "2026-12-19T05:05:31Z",
+    "updatedAt": "2026-12-19T05:05:31Z",
+    "riskLevel": "high",
+    "labels": [
+      {
+        "name": "网站线索",
+        "color": "0e8a16"
+      },
+      {
+        "name": "待审核",
+        "color": "fbca04"
+      },
+      {
+        "name": "预警",
+        "color": "d93f0b"
+      }
+    ],
+    "summary": "【机场】测试云 · 【现状】It’s like shit · 【不可用】7天 · 【补充】I don’t wanna see anymore - 机场名称 测试云 机场网址 https://ceshi.com 机场状态 服务暂不可用 异常开始日期 2026-12-15 使用的系统 macOS 使用的客户端 Clash 使用的运营商 广电 是否重置订阅链接 是 更新订阅是否成功 否 机",
+    "body": "### 机场名称\n\n测试云\n\n### 机场网址\n\nhttps://ceshi.com\n\n### 机场状态\n\n服务暂不可用\n\n### 异常开始日期\n\n2026-12-15\n\n### 使用的系统\n\nmacOS\n\n### 使用的客户端\n\nClash\n\n### 使用的运营商\n\n广电\n\n### 是否重置订阅链接\n\n是\n\n### 更新订阅是否成功\n\n否\n\n### 机场是否发布相关通知\n\n不知道\n\n### 能否联系机场方\n\n能\n\n### 1 周内不可用天数\n\n7\n\n### 已使用时长\n\n1 month\n\n### 近期续费套餐时长\n\n1 month\n\n### 此前使用体验\n\nIt’s pretty good\n\n### 当前使用体验\n\nIt’s like shit\n\n### 其他细节补充\n\nI don’t wanna see anymore\n\n### 社交媒体帖子链接\n\nhttps://www.threads.com/share/ENY7Y5UXZ",
+    "commentCount": 0,
+    "reactionCount": 0,
+    "latestComments": []
+  },
+  {
     "id": 240,
     "issueNumber": 240,
     "source": "upstream",

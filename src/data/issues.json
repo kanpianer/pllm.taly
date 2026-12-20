@@ -8,7 +8,7 @@
     "state": "OPEN",
     "url": "https://github.com/kanpianer/pllm.taly/issues/10",
     "createdAt": "2026-12-20T14:08:38Z",
-    "updatedAt": "2026-12-20T14:08:38Z",
+    "updatedAt": "2026-12-20T18:01:21Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -26,6 +26,72 @@
     ],
     "summary": "【机场】垃圾得很云 · 【现状】Xxhxjdbdbxj · 【不可用】5天 · 【补充】Xxxhxbb - 机场名称：垃圾得很云 机场网址：https://lalala.com 机场状态：节点大面积超时 异常开始日期：2026-12-09 使用的系统：iPadOS 使用的客户端：Clash 使用的运营商：电信 是否重置订阅链接：是 更新订阅是否成",
     "body": "机场名称：垃圾得很云  \n机场网址：https://lalala.com  \n机场状态：节点大面积超时  \n异常开始日期：2026-12-09  \n使用的系统：iPadOS  \n使用的客户端：Clash  \n使用的运营商：电信  \n是否重置订阅链接：是  \n更新订阅是否成功：否  \n机场是否发布相关通知：否  \n能否联系机场方：否  \n1 周内不可用天数：5  \n已使用时长：6yue  \n近期续费套餐时长：6yue  \n\n此前使用体验：  \nDddbbdjdn\n\n当前使用体验：  \nXxhxjdbdbxj\n\n其他细节补充：  \nXxxhxbb\n\n社交媒体帖子链接：  \nhttps://www.threads.com/share/GrGOC0lzc",
+    "commentCount": 0,
+    "reactionCount": 0,
+    "latestComments": []
+  },
+  {
+    "id": "site-1",
+    "issueNumber": 1,
+    "source": "site",
+    "repository": "kanpianer/pllm.taly",
+    "title": "[机场跑路/风险反馈]：测试机场请忽略",
+    "state": "OPEN",
+    "url": "https://github.com/kanpianer/pllm.taly/issues/1",
+    "createdAt": "2026-12-18T16:21:46Z",
+    "updatedAt": "2026-12-20T17:59:20Z",
+    "riskLevel": "warning",
+    "labels": [
+      {
+        "name": "网站线索",
+        "color": "0e8a16"
+      },
+      {
+        "name": "观察中 👀",
+        "color": "1d76db"
+      },
+      {
+        "name": "归档",
+        "color": "ededed"
+      },
+      {
+        "name": "待审核",
+        "color": "fbca04"
+      }
+    ],
+    "summary": "【机场】测试机场请忽略 · 【现状】测试提交请忽略 · 【不可用】1天 · 【补充】这是系统测试线索，请忽略 - 机场名称 测试机场请忽略 机场网址 https://example.com 机场状态 节点大面积超时 异常开始日期 2026-12-19 使用的系统 iOS 使用的客户端 Shadowrocket 使用的运营商 移动 是否更新订阅链接 否 ",
+    "body": "### 机场名称\n\n测试机场请忽略\n\n### 机场网址\n\nhttps://example.com\n\n### 机场状态\n\n节点大面积超时\n\n### 异常开始日期\n\n2026-12-19\n\n### 使用的系统\n\niOS\n\n### 使用的客户端\n\nShadowrocket\n\n### 使用的运营商\n\n移动\n\n### 是否更新订阅链接\n\n否\n\n### 更新订阅是否成功\n\n否\n\n### 机场是否发布相关通知\n\n不知道\n\n### 能否联系机场方\n\n不确定\n\n### 机场方是否有回应\n\n不确定\n\n### 1 周内不可用天数\n\n1\n\n### 已使用时长\n\n1 个月\n\n### 近期续费套餐时长\n\n月付\n\n### 此前使用体验\n\n测试提交请忽略\n\n### 当前使用体验\n\n测试提交请忽略\n\n### 其他细节补充\n\n这是系统测试线索，请忽略\n\n### 昵称\n\n测试\n\n### 社交媒体帖子链接\n\nhttps://x.com/",
+    "commentCount": 0,
+    "reactionCount": 0,
+    "latestComments": []
+  },
+  {
+    "id": "site-7",
+    "issueNumber": 7,
+    "source": "site",
+    "repository": "kanpianer/pllm.taly",
+    "title": "[机场跑路/风险反馈]：垃圾机场",
+    "state": "OPEN",
+    "url": "https://github.com/kanpianer/pllm.taly/issues/7",
+    "createdAt": "2026-12-19T19:35:58Z",
+    "updatedAt": "2026-12-20T17:59:16Z",
+    "riskLevel": "warning",
+    "labels": [
+      {
+        "name": "网站线索",
+        "color": "0e8a16"
+      },
+      {
+        "name": "待审核",
+        "color": "fbca04"
+      },
+      {
+        "name": "观察中 👀",
+        "color": "1d76db"
+      }
+    ],
+    "summary": "【机场】垃圾机场 · 【现状】选项进行将心比心吧 · 【不可用】7天 · 【补充】选项选将心比心宝贝 - 机场名称：垃圾机场 机场网址：https://laji.com 机场状态：节点大面积超时 异常开始日期：2026-12-14 使用的系统：iPadOS 使用的客户端：小火箭 使用的运营商：电信 是否重置订阅链接：是 更新订阅是否成功：否 机",
+    "body": "机场名称：垃圾机场  \n机场网址：https://laji.com  \n机场状态：节点大面积超时  \n异常开始日期：2026-12-14  \n使用的系统：iPadOS  \n使用的客户端：小火箭  \n使用的运营商：电信  \n是否重置订阅链接：是  \n更新订阅是否成功：否  \n机场是否发布相关通知：否  \n能否联系机场方：否  \n1 周内不可用天数：7  \n已使用时长：一月  \n近期续费套餐时长：2月  \n\n此前使用体验：  \n的大型活动和小宝贝\n\n当前使用体验：  \n选项进行将心比心吧\n\n其他细节补充：  \n选项选将心比心宝贝\n\n社交媒体帖子链接：  \nhttps://www.threads.com/share/FQQVG6B5D",
     "commentCount": 0,
     "reactionCount": 0,
     "latestComments": []
@@ -245,72 +311,6 @@
     ],
     "summary": "【机场】拉打电话 · 【现状】发动机喜欢 · 【不可用】7天 · 【补充】打的电话 - 机场名称：拉打电话 机场网址：https://ksdh.com 机场状态：客服失联 异常开始日期：2026-12-21 使用的系统：iPadOS 使用的客户端：Dxbb 使用的运营商：广电 是否重置订阅链接：否 更新订阅是否成功：否 机场是",
     "body": "机场名称：拉打电话  \n机场网址：https://ksdh.com  \n机场状态：客服失联  \n异常开始日期：2026-12-21  \n使用的系统：iPadOS  \n使用的客户端：Dxbb  \n使用的运营商：广电  \n是否重置订阅链接：否  \n更新订阅是否成功：否  \n机场是否发布相关通知：不知道  \n能否联系机场方：不确定  \n1 周内不可用天数：7  \n已使用时长：1月  \n近期续费套餐时长：1年  \n\n此前使用体验：  \nddjdjddddu\n\n当前使用体验：  \n发动机喜欢\n\n其他细节补充：  \n打的电话\n\n社交媒体帖子链接：  \nhttps://www.threads.com/share/FQQVG6B5D",
-    "commentCount": 0,
-    "reactionCount": 0,
-    "latestComments": []
-  },
-  {
-    "id": "site-7",
-    "issueNumber": 7,
-    "source": "site",
-    "repository": "kanpianer/pllm.taly",
-    "title": "[机场跑路/风险反馈]：垃圾机场",
-    "state": "OPEN",
-    "url": "https://github.com/kanpianer/pllm.taly/issues/7",
-    "createdAt": "2026-12-19T19:35:58Z",
-    "updatedAt": "2026-12-19T19:35:58Z",
-    "riskLevel": "warning",
-    "labels": [
-      {
-        "name": "网站线索",
-        "color": "0e8a16"
-      },
-      {
-        "name": "待审核",
-        "color": "fbca04"
-      },
-      {
-        "name": "观察中 👀",
-        "color": "1d76db"
-      }
-    ],
-    "summary": "【机场】垃圾机场 · 【现状】选项进行将心比心吧 · 【不可用】7天 · 【补充】选项选将心比心宝贝 - 机场名称：垃圾机场 机场网址：https://laji.com 机场状态：节点大面积超时 异常开始日期：2026-12-14 使用的系统：iPadOS 使用的客户端：小火箭 使用的运营商：电信 是否重置订阅链接：是 更新订阅是否成功：否 机",
-    "body": "机场名称：垃圾机场  \n机场网址：https://laji.com  \n机场状态：节点大面积超时  \n异常开始日期：2026-12-14  \n使用的系统：iPadOS  \n使用的客户端：小火箭  \n使用的运营商：电信  \n是否重置订阅链接：是  \n更新订阅是否成功：否  \n机场是否发布相关通知：否  \n能否联系机场方：否  \n1 周内不可用天数：7  \n已使用时长：一月  \n近期续费套餐时长：2月  \n\n此前使用体验：  \n的大型活动和小宝贝\n\n当前使用体验：  \n选项进行将心比心吧\n\n其他细节补充：  \n选项选将心比心宝贝\n\n社交媒体帖子链接：  \nhttps://www.threads.com/share/FQQVG6B5D",
-    "commentCount": 0,
-    "reactionCount": 0,
-    "latestComments": []
-  },
-  {
-    "id": "site-1",
-    "issueNumber": 1,
-    "source": "site",
-    "repository": "kanpianer/pllm.taly",
-    "title": "[机场跑路/风险反馈]：测试机场请忽略",
-    "state": "OPEN",
-    "url": "https://github.com/kanpianer/pllm.taly/issues/1",
-    "createdAt": "2026-12-18T16:21:46Z",
-    "updatedAt": "2026-12-19T18:00:12Z",
-    "riskLevel": "warning",
-    "labels": [
-      {
-        "name": "网站线索",
-        "color": "0e8a16"
-      },
-      {
-        "name": "观察中 👀",
-        "color": "1d76db"
-      },
-      {
-        "name": "归档",
-        "color": "ededed"
-      },
-      {
-        "name": "待审核",
-        "color": "fbca04"
-      }
-    ],
-    "summary": "【机场】测试机场请忽略 · 【现状】测试提交请忽略 · 【不可用】1天 · 【补充】这是系统测试线索，请忽略 - 机场名称 测试机场请忽略 机场网址 https://example.com 机场状态 节点大面积超时 异常开始日期 2026-12-19 使用的系统 iOS 使用的客户端 Shadowrocket 使用的运营商 移动 是否更新订阅链接 否 ",
-    "body": "### 机场名称\n\n测试机场请忽略\n\n### 机场网址\n\nhttps://example.com\n\n### 机场状态\n\n节点大面积超时\n\n### 异常开始日期\n\n2026-12-19\n\n### 使用的系统\n\niOS\n\n### 使用的客户端\n\nShadowrocket\n\n### 使用的运营商\n\n移动\n\n### 是否更新订阅链接\n\n否\n\n### 更新订阅是否成功\n\n否\n\n### 机场是否发布相关通知\n\n不知道\n\n### 能否联系机场方\n\n不确定\n\n### 机场方是否有回应\n\n不确定\n\n### 1 周内不可用天数\n\n1\n\n### 已使用时长\n\n1 个月\n\n### 近期续费套餐时长\n\n月付\n\n### 此前使用体验\n\n测试提交请忽略\n\n### 当前使用体验\n\n测试提交请忽略\n\n### 其他细节补充\n\n这是系统测试线索，请忽略\n\n### 昵称\n\n测试\n\n### 社交媒体帖子链接\n\nhttps://x.com/",
     "commentCount": 0,
     "reactionCount": 0,
     "latestComments": []
@@ -18831,7 +18831,7 @@
     "summary": "【机场】三分机场 sanfennetwork · 【现状】超时的节点不少，性价比很低，购买及上当 · 【补充】[根据三分机场用户服务协议（Terms of Service）](https://sanfennetwork.github.io/tos.html)，新购套餐后24小时内，且已使用流量少于1GB，可申请全额退款。之前存在Vless协议的VIP1套餐现已无法购买，我买了VIP3的套餐并尝试退款遭到拒绝。",
     "body": "🏷️ **机场名称**：  三分机场 sanfennetwork\n🔗 **机场网址**：  三分机场.xyz / https://sanfen.gonghailin.xin/\n🔄 **机场状态**：vip1无法购买且已购买的vip3拒绝退款\n⏳ **已使用时长**：小于24小时  \n💰 **近期续费套餐时长**：1个月\n📊 **机场当前使用体验**：  超时的节点不少，性价比很低，购买及上当 \n📞 **是否能够与机场方取得联系**：能 \n💬 **机场方是否有回应**：有，但牛头不对马嘴，tg群聊禁言\n📝 **机场方给出的原因或说明**：无，单方面违约\n📌 **其他细节补充**：[根据三分机场用户服务协议（Terms of Service）](https://sanfennetwork.github.io/tos.html)，新购套餐后24小时内，且已使用流量少于1GB，可申请全额退款。之前存在Vless协议的VIP1套餐现已无法购买，我买了VIP3的套餐并尝试退款遭到拒绝。\n\n<img width=\"1570\" height=\"1420\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/247768b4-df29-4a45-b09e-a69f76e5ca79\" />\n\n<img width=\"1688\" height=\"740\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/a9948d09-331f-402a-80cf-1cd4510e76f5\" />\n\n<img width=\"1454\" height=\"1288\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/be60d084-0ba1-47ac-8bc3-bfede1f8f377\" />",
     "commentCount": 1,
-    "reactionCount": 2,
+    "reactionCount": 4,
     "latestComments": [
       {
         "author": "limbopro",

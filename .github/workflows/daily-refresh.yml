@@ -7,6 +7,12 @@ on:
   push:
     branches:
       - main
+    paths:
+      - 'src/**'
+      - 'public/**'
+      - 'astro.config.*'
+      - 'package.json'
+      - 'package-lock.json'
   workflow_dispatch: # 支持 GitHub 控制台手动一键触发
 
 permissions:

@@ -61,14 +61,14 @@ test('issue contains dedupe marker and ordered fields', () => {
   assert.ok(body.indexOf('🏷️ 机场名称：测试云') < body.indexOf('📱 社交媒体帖子链接：'));
   assert.equal(issueTitle(validAnswers), '[机场跑路/风险反馈]：测试云');
   // 此前使用体验之前同行显示，不再用三级标题
-  assert.match(body, /^使用的客户端：Shadowrocket {2}$/m);
-  assert.match(body, /^使用的运营商：移动 {2}$/m);
+  assert.match(body, /^💻 使用的客户端：Shadowrocket {2}$/m);
+  assert.match(body, /^📡 使用的运营商：移动 {2}$/m);
   assert.doesNotMatch(body, /### (机场名称|机场状态|使用的客户端)/);
   // 此前使用体验及之后换行显示，项名称后加冒号
   assert.match(body, /^📖 此前使用体验： {2}\n此前稳定$/m);
-  assert.match(body, /^当前使用体验： {2}\n节点全部超时$/m);
-  assert.match(body, /^其他细节补充： {2}\n补充一句$/m);
-  assert.match(body, /^社交媒体帖子链接： {2}\nhttps:\/\/www\.threads\.com/m);
+  assert.match(body, /^📊 当前使用体验： {2}\n节点全部超时$/m);
+  assert.match(body, /^📌 其他细节补充： {2}\n补充一句$/m);
+  assert.match(body, /^📱 社交媒体帖子链接： {2}\nhttps:\/\/www\.threads\.com/m);
   // 线索来源与审核提示保持原样
   assert.match(body, /### 线索来源/);
   assert.match(body, /### 审核提示/);

@@ -1,5 +1,40 @@
 [
   {
+    "id": "site-1",
+    "issueNumber": 1,
+    "source": "site",
+    "repository": "kanpianer/pllm.taly",
+    "title": "[机场跑路/风险反馈]：测试机场请忽略",
+    "state": "OPEN",
+    "url": "https://github.com/kanpianer/pllm.taly/issues/1",
+    "createdAt": "2026-12-18T16:21:46Z",
+    "updatedAt": "2026-12-20T20:09:18Z",
+    "riskLevel": "warning",
+    "labels": [
+      {
+        "name": "网站线索",
+        "color": "0e8a16"
+      },
+      {
+        "name": "归档",
+        "color": "ededed"
+      },
+      {
+        "name": "待审核",
+        "color": "fbca04"
+      },
+      {
+        "name": "观察中 👀",
+        "color": "5750e0"
+      }
+    ],
+    "summary": "【机场】测试机场请忽略 · 【现状】测试提交请忽略 · 【不可用】1天 · 【补充】这是系统测试线索，请忽略 - 机场名称 测试机场请忽略 机场网址 https://example.com 机场状态 节点大面积超时 异常开始日期 2026-12-19 使用的系统 iOS 使用的客户端 Shadowrocket 使用的运营商 移动 是否更新订阅链接 否 ",
+    "body": "### 机场名称\n\n测试机场请忽略\n\n### 机场网址\n\nhttps://example.com\n\n### 机场状态\n\n节点大面积超时\n\n### 异常开始日期\n\n2026-12-19\n\n### 使用的系统\n\niOS\n\n### 使用的客户端\n\nShadowrocket\n\n### 使用的运营商\n\n移动\n\n### 是否更新订阅链接\n\n否\n\n### 更新订阅是否成功\n\n否\n\n### 机场是否发布相关通知\n\n不知道\n\n### 能否联系机场方\n\n不确定\n\n### 机场方是否有回应\n\n不确定\n\n### 1 周内不可用天数\n\n1\n\n### 已使用时长\n\n1 个月\n\n### 近期续费套餐时长\n\n月付\n\n### 此前使用体验\n\n测试提交请忽略\n\n### 当前使用体验\n\n测试提交请忽略\n\n### 其他细节补充\n\n这是系统测试线索，请忽略\n\n### 昵称\n\n测试\n\n### 社交媒体帖子链接\n\nhttps://x.com/",
+    "commentCount": 0,
+    "reactionCount": 0,
+    "latestComments": []
+  },
+  {
     "id": "site-10",
     "issueNumber": 10,
     "source": "site",
@@ -26,41 +61,6 @@
     ],
     "summary": "【机场】垃圾得很云 · 【现状】Xxhxjdbdbxj · 【不可用】5天 · 【补充】Xxxhxbb - 机场名称：垃圾得很云 机场网址：https://lalala.com 机场状态：节点大面积超时 异常开始日期：2026-12-09 使用的系统：iPadOS 使用的客户端：Clash 使用的运营商：电信 是否重置订阅链接：是 更新订阅是否成",
     "body": "机场名称：垃圾得很云  \n机场网址：https://lalala.com  \n机场状态：节点大面积超时  \n异常开始日期：2026-12-09  \n使用的系统：iPadOS  \n使用的客户端：Clash  \n使用的运营商：电信  \n是否重置订阅链接：是  \n更新订阅是否成功：否  \n机场是否发布相关通知：否  \n能否联系机场方：否  \n1 周内不可用天数：5  \n已使用时长：6yue  \n近期续费套餐时长：6yue  \n\n此前使用体验：  \nDddbbdjdn\n\n当前使用体验：  \nXxhxjdbdbxj\n\n其他细节补充：  \nXxxhxbb\n\n社交媒体帖子链接：  \nhttps://www.threads.com/share/GrGOC0lzc",
-    "commentCount": 0,
-    "reactionCount": 0,
-    "latestComments": []
-  },
-  {
-    "id": "site-1",
-    "issueNumber": 1,
-    "source": "site",
-    "repository": "kanpianer/pllm.taly",
-    "title": "[机场跑路/风险反馈]：测试机场请忽略",
-    "state": "OPEN",
-    "url": "https://github.com/kanpianer/pllm.taly/issues/1",
-    "createdAt": "2026-12-18T16:21:46Z",
-    "updatedAt": "2026-12-20T17:59:20Z",
-    "riskLevel": "warning",
-    "labels": [
-      {
-        "name": "网站线索",
-        "color": "0e8a16"
-      },
-      {
-        "name": "观察中 👀",
-        "color": "1d76db"
-      },
-      {
-        "name": "归档",
-        "color": "ededed"
-      },
-      {
-        "name": "待审核",
-        "color": "fbca04"
-      }
-    ],
-    "summary": "【机场】测试机场请忽略 · 【现状】测试提交请忽略 · 【不可用】1天 · 【补充】这是系统测试线索，请忽略 - 机场名称 测试机场请忽略 机场网址 https://example.com 机场状态 节点大面积超时 异常开始日期 2026-12-19 使用的系统 iOS 使用的客户端 Shadowrocket 使用的运营商 移动 是否更新订阅链接 否 ",
-    "body": "### 机场名称\n\n测试机场请忽略\n\n### 机场网址\n\nhttps://example.com\n\n### 机场状态\n\n节点大面积超时\n\n### 异常开始日期\n\n2026-12-19\n\n### 使用的系统\n\niOS\n\n### 使用的客户端\n\nShadowrocket\n\n### 使用的运营商\n\n移动\n\n### 是否更新订阅链接\n\n否\n\n### 更新订阅是否成功\n\n否\n\n### 机场是否发布相关通知\n\n不知道\n\n### 能否联系机场方\n\n不确定\n\n### 机场方是否有回应\n\n不确定\n\n### 1 周内不可用天数\n\n1\n\n### 已使用时长\n\n1 个月\n\n### 近期续费套餐时长\n\n月付\n\n### 此前使用体验\n\n测试提交请忽略\n\n### 当前使用体验\n\n测试提交请忽略\n\n### 其他细节补充\n\n这是系统测试线索，请忽略\n\n### 昵称\n\n测试\n\n### 社交媒体帖子链接\n\nhttps://x.com/",
     "commentCount": 0,
     "reactionCount": 0,
     "latestComments": []
@@ -190,8 +190,13 @@
     "url": "https://github.com/limbopro/Paolujichang/issues/239",
     "createdAt": "2026-05-21T04:28:06Z",
     "updatedAt": "2026-12-20T07:24:46Z",
-    "riskLevel": "high",
-    "labels": [],
+    "riskLevel": "warning",
+    "labels": [
+      {
+        "name": "观察中 👀",
+        "color": "5750e0"
+      }
+    ],
     "summary": "【机场】红海pro · 【不可用】7天 - ：红海pro ：https://honghai.xn--cesw6hd3s99f.com/#/login ：服务长时不可用 ：2年 ：年 ：否 ：04.10-目前250621 ：7 ： 无法联系到客服，并且无法订阅",
     "body": "**机场名称**：红海pro \n**机场网址**：https://honghai.xn--cesw6hd3s99f.com/#/login\n**机场状态**：服务长时不可用\n**已使用时长**：2年\n**近期续费套餐时长**：年\n**能否与机场方取的联系**：否\n**不可用情况起止时间**：04.10-目前250621\n**1周内的不可用天数**：7\n\n**其他补充**：\n无法联系到客服，并且无法订阅",
     "commentCount": 17,
@@ -325,15 +330,15 @@
     "url": "https://github.com/limbopro/Paolujichang/issues/351",
     "createdAt": "2026-10-16T06:52:30Z",
     "updatedAt": "2026-12-19T16:49:01Z",
-    "riskLevel": "warning",
+    "riskLevel": "high",
     "labels": [
-      {
-        "name": "观察中 👀",
-        "color": "5750e0"
-      },
       {
         "name": "持续异常 ⚠️",
         "color": "f59e0b"
+      },
+      {
+        "name": "预警",
+        "color": "d93f0b"
       }
     ],
     "summary": "【机场】微风网络 · 【现状】全部节点持续 Timeout（连接超时），完全无法连通 · 【不可用】持续不可用天 · 【补充】购买了 1 个月 200G 的套餐，实际仅消耗了 2.95G 流量后，所有节点便全部出现持续 Timeout，服务彻底中断。随后在后台提交工单反馈异常并申请退款，但全程无任何人工客服接入，仅有机器人自动回复要求发送邮箱；在按要求提交邮箱后便彻底杳无音信，没有任何进展与退款回应。",

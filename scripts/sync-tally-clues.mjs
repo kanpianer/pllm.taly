@@ -373,18 +373,6 @@ export async function syncTallyClues(env = process.env) {
     console.log(`已创建 Issue #${issue.number}：${issue.html_url}`);
   }
 
-  if (created > 0) {
-    await requestJson(
-      `https://api.github.com/repos/${repository}/actions/workflows/daily-refresh.yml/dispatches`,
-      {
-        method: 'POST',
-        headers: { ...githubHeaders(githubToken), 'Content-Type': 'application/json' },
-        body: JSON.stringify({ ref: 'main' }),
-      },
-    );
-    console.log('已触发网站数据同步，新的网站线索将显示在网站中。');
-  }
-
   return { created, skipped, pending: pending.length };
 }
 

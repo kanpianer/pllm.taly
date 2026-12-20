@@ -80,10 +80,10 @@ export function fieldValue(body, title) {
   const section = sectionValue(body, title);
   if (section) return section;
   const escaped = title.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  const inline = String(body || '').match(new RegExp(`^[\\*🏷️📊📅📌\\s]*${escaped}[\\*：:]+\\s*([^\\n]+)`, 'm'));
+  const inline = String(body || '').match(new RegExp(`^[^\\n\\w\\u4e00-\\u9fff]*${escaped}[\\*：:]+\\s*([^\\n]+)`, 'm'));
   if (inline && inline[1].trim() && !inline[1].includes('**')) return inline[1].trim();
   const block = String(body || '').match(
-    new RegExp(`^${escaped}[：:]\\s*\\n([\\s\\S]*?)(?=\\n\\s*\\n[^\\n]+[：:]\\s*(?:\\n|$)|\\n###\\s|$)`, 'm'),
+    new RegExp(`^[^\\n\\w\\u4e00-\\u9fff]*${escaped}[：:]\\s*\\n([\\s\\S]*?)(?=\\n\\s*\\n[^\\n]+[：:]\\s*(?:\\n|$)|\\n###\\s|$)`, 'm'),
   );
   return block ? block[1].trim().replace(/\s+/g, ' ') : '';
 }
@@ -241,7 +241,7 @@ function normalizeLabels(issue, source, riskLevel, hasOverride = false) {
 
 export function cleanSiteBody(body = '') {
   return cleanIssueBody(body)
-    .replace(/^###\s*线索来源\s*\n+[\s\S]*?(?=\n(?:###\s*机场名称|机场名称[：:]))/m, '')
+    .replace(/^###\s*线索来源\s*\n+[\s\S]*?(?=\n(?:###\s*机场名称|[^\n\w\u4e00-\u9fff]*机场名称[：:]))/m, '')
     .replace(/\n###\s*审核提示\s*\n+[\s\S]*$/m, '')
     .trim();
 }

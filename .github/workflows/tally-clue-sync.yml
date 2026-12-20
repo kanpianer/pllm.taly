@@ -2,7 +2,7 @@ name: 同步 Tally 跑路线索
 
 on:
   schedule:
-    - cron: '30 4,16 * * *' # 北京时间 12:30、00:30，每天两次
+    - cron: '0 18 * * *' # 北京时间次日 02:00，每天一次统一建 Issue
   workflow_dispatch:
 
 permissions:

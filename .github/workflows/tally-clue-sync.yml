@@ -2,13 +2,12 @@ name: 同步 Tally 跑路线索
 
 on:
   schedule:
-    - cron: '0 * * * *'
+    - cron: '30 4,16 * * *' # 北京时间 12:30、00:30，每天两次
   workflow_dispatch:
 
 permissions:
   contents: read
   issues: write
-  actions: write
 
 concurrency:
   group: tally-clue-sync

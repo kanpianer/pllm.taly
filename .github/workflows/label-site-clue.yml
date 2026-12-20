@@ -2,15 +2,14 @@ name: 给网站线索分类
 
 on:
   issues:
-    types: [opened, edited, reopened, labeled, unlabeled]
+    types: [opened, edited, reopened]
 
 permissions:
   issues: write
-  actions: write
 
 jobs:
   label:
-    if: contains(github.event.issue.labels.*.name, '网站线索')
+    if: contains(github.event.issue.labels.*.name, '网站线索') && !contains(github.event.issue.labels.*.name, '已恢复') && !contains(github.event.issue.labels.*.name, '归档')
     runs-on: ubuntu-latest
     steps:
       - name: 按机场状态打分类标签
@@ -23,6 +22,7 @@ jobs:
             const status = match ? match[1].trim() : '';
             const statusOptions = ['已跑路', '服务暂不可用', '节点大面积超时', '客服失联', '无法登录或订阅', '其他异常'].filter((item) => status.includes(item));
             const currentLabels = issue.labels.map((label) => typeof label === 'string' ? label : label.name);
+            if (context.payload.action !== 'opened' && currentLabels.some((name) => ['已跑路', '预警', '观察中 👀'].includes(name))) return;
             const classification = currentLabels.includes('已跑路')
               ? '已跑路'
               : !status.includes('...') && statusOptions.length < 6 && statusOptions.some((item) => ['已跑路', '服务暂不可用', '客服失联', '无法登录或订阅'].includes(item))
@@ -44,14 +44,3 @@ jobs:
             if (!current.includes(classification)) {
               await github.rest.issues.addLabels({ owner: context.repo.owner, repo: context.repo.repo, issue_number: issue.number, labels: [classification] });
             }
-      - name: 同步到网站
-        if: github.event.action == 'opened' || github.event.label.name == '已跑路'
-        uses: actions/github-script@v7
-        with:
-          script: |
-            await github.rest.actions.createWorkflowDispatch({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              workflow_id: 'daily-refresh.yml',
-              ref: 'main'
-            });

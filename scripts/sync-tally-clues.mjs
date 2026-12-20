@@ -320,9 +320,9 @@ export async function syncTallyClues(env = process.env) {
   if (!githubToken) throw new Error('缺少 GITHUB_TOKEN');
   if (!Number.isInteger(dailyLimit) || dailyLimit < 1) throw new Error('DAILY_LIMIT 必须是正整数');
 
-  // 只取最近 48 小时的新反馈，不再把全部历史反馈过一遍。
+  // 只取最近 24 小时的新反馈，不再把全部历史反馈过一遍。
   // 已建 Issue 正文里的 submission ID 仍做去重，窗口内重复触发也不会重复建。
-  const windowStart = new Date(Date.now() - 48 * 60 * 60 * 1000).toISOString();
+  const windowStart = new Date(Date.now() - 24 * 60 * 60 * 1000).toISOString();
   const [{ questions, submissions }, optionTextById, existingIssues] = await Promise.all([
     fetchTallySubmissions(formId, tallyApiKey, windowStart),
     fetchOptionTextById(formId, tallyApiKey),
@@ -342,7 +342,7 @@ export async function syncTallyClues(env = process.env) {
 
   const pending = submissions.filter((submission) => !processedIds.has(submission.id));
   console.log(
-    `Tally 最近48小时已完成提交 ${submissions.length} 条，未同步 ${pending.length} 条，今天已建网站线索 Issue ${createdToday} 个，每日上限 ${dailyLimit} 个。`,
+    `Tally 最近24小时已完成提交 ${submissions.length} 条，未同步 ${pending.length} 条，今天已建网站线索 Issue ${createdToday} 个，每日上限 ${dailyLimit} 个。`,
   );
 
   if (!pending.length) return { created: 0, skipped: 0, pending: 0 };

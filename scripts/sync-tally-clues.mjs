@@ -21,6 +21,14 @@ export const FIELD_ORDER = [
   '社交媒体帖子链接',
 ];
 
+const FIELD_EMOJI = {
+  '机场名称': '🏷️', '机场网址': '🔗', '机场状态': '🔄', '异常开始日期': '🕐',
+  '使用的系统': '🖥️', '使用的客户端': '💻', '使用的运营商': '📡', '是否重置订阅链接': '🔁',
+  '更新订阅是否成功': '✅', '机场是否发布相关通知': '📢', '能否联系机场方': '📞',
+  '1 周内不可用天数': '📅', '已使用时长': '⏳', '近期续费套餐时长': '💰',
+  '此前使用体验': '📖', '当前使用体验': '📊', '其他细节补充': '📌', '社交媒体帖子链接': '📱',
+};
+
 const REQUIRED_FIELDS = FIELD_ORDER.filter((field) => field !== '其他细节补充');
 
 const SOCIAL_DOMAINS = [
@@ -185,10 +193,10 @@ export function issueBody(submission, answers) {
     const text = cleanText(value) || '未填写';
     if (index < blockStart) {
       // 同行格式，行尾两空格让 GitHub 按行换行显示
-      lines.push(`${field}：${text}  `);
+      lines.push(`${FIELD_EMOJI[field] || ''} ${field}：${text}  `);
     } else {
       if (index === blockStart) lines.push('');
-      lines.push(`${field}：  `, text, '');
+      lines.push(`${FIELD_EMOJI[field] || ''} ${field}：  `, text, '');
     }
   });
 

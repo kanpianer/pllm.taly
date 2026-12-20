@@ -245,7 +245,7 @@ async function fetchOptionTextById(formId, apiKey) {
   return optionTextById;
 }
 
-async function fetchTallySubmissions(formId, apiKey) {
+async function fetchTallySubmissions(formId, apiKey, startDate) {
   let page = 1;
   let questions = [];
   const submissions = [];
@@ -255,6 +255,7 @@ async function fetchTallySubmissions(formId, apiKey) {
       page: String(page),
       limit: '50',
       filter: 'completed',
+      startDate,
     });
     const body = await requestJson(
       `https://api.tally.so/forms/${encodeURIComponent(formId)}/submissions?${query}`,
@@ -270,7 +271,7 @@ async function fetchTallySubmissions(formId, apiKey) {
   return { questions, submissions };
 }
 
-async function fetchExistingIssues(repository, token) {
+async function fetchExistingIssues(repository, token, since) {
   const issues = [];
   let page = 1;
   while (true) {
@@ -279,6 +280,7 @@ async function fetchExistingIssues(repository, token) {
       labels: '网站线索',
       per_page: '100',
       page: String(page),
+      since,
     });
     const body = await requestJson(
       `https://api.github.com/repos/${repository}/issues?${query}`,
@@ -318,10 +320,13 @@ export async function syncTallyClues(env = process.env) {
   if (!githubToken) throw new Error('缺少 GITHUB_TOKEN');
   if (!Number.isInteger(dailyLimit) || dailyLimit < 1) throw new Error('DAILY_LIMIT 必须是正整数');
 
+  // 只取最近 48 小时的新反馈，不再把全部历史反馈过一遍。
+  // 已建 Issue 正文里的 submission ID 仍做去重，窗口内重复触发也不会重复建。
+  const windowStart = new Date(Date.now() - 48 * 60 * 60 * 1000).toISOString();
   const [{ questions, submissions }, optionTextById, existingIssues] = await Promise.all([
-    fetchTallySubmissions(formId, tallyApiKey),
+    fetchTallySubmissions(formId, tallyApiKey, windowStart),
     fetchOptionTextById(formId, tallyApiKey),
-    fetchExistingIssues(repository, githubToken),
+    fetchExistingIssues(repository, githubToken, windowStart),
   ]);
 
   const processedIds = new Set();
@@ -337,7 +342,7 @@ export async function syncTallyClues(env = process.env) {
 
   const pending = submissions.filter((submission) => !processedIds.has(submission.id));
   console.log(
-    `Tally 已完成提交 ${submissions.length} 条，未同步 ${pending.length} 条，今天已建网站线索 Issue ${createdToday} 个，每日上限 ${dailyLimit} 个。`,
+    `Tally 最近48小时已完成提交 ${submissions.length} 条，未同步 ${pending.length} 条，今天已建网站线索 Issue ${createdToday} 个，每日上限 ${dailyLimit} 个。`,
   );
 
   if (!pending.length) return { created: 0, skipped: 0, pending: 0 };

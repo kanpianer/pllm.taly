@@ -1,5 +1,172 @@
 [
   {
+    "id": "site-13",
+    "issueNumber": 13,
+    "source": "site",
+    "repository": "kanpianer/pllm.taly",
+    "title": "[机场跑路/风险反馈]：垃圾得很云",
+    "state": "OPEN",
+    "url": "https://github.com/kanpianer/pllm.taly/issues/13",
+    "createdAt": "2026-12-20T20:55:32Z",
+    "updatedAt": "2026-12-20T22:11:56Z",
+    "riskLevel": "runaway",
+    "labels": [
+      {
+        "name": "网站线索",
+        "color": "0e8a16"
+      },
+      {
+        "name": "待审核",
+        "color": "fbca04"
+      },
+      {
+        "name": "观察中 👀",
+        "color": "1d76db"
+      },
+      {
+        "name": "已跑路",
+        "color": "b60205"
+      }
+    ],
+    "summary": "【机场】垃圾得很云 · 【现状】Xxhxjdbdbxj · 【不可用】5天 · 【补充】Xxxhxbb - 机场名称：垃圾得很云 机场网址：https://lalala.com 机场状态：节点大面积超时 异常开始日期：2026-12-09 使用的系统：iPadOS 使用的客户端：Clash 使用的运营商：电信 是否重置订阅链接：是 更新订阅是否成",
+    "body": "机场名称：垃圾得很云  \n机场网址：https://lalala.com  \n机场状态：节点大面积超时  \n异常开始日期：2026-12-09  \n使用的系统：iPadOS  \n使用的客户端：Clash  \n使用的运营商：电信  \n是否重置订阅链接：是  \n更新订阅是否成功：否  \n机场是否发布相关通知：否  \n能否联系机场方：否  \n1 周内不可用天数：5  \n已使用时长：6yue  \n近期续费套餐时长：6yue  \n\n此前使用体验：  \nDddbbdjdn\n\n当前使用体验：  \nXxhxjdbdbxj\n\n其他细节补充：  \nXxxhxbb\n\n社交媒体帖子链接：  \nhttps://www.threads.com/share/GrGOC0lzc",
+    "commentCount": 0,
+    "reactionCount": 0,
+    "latestComments": []
+  },
+  {
+    "id": "site-12",
+    "issueNumber": 12,
+    "source": "site",
+    "repository": "kanpianer/pllm.taly",
+    "title": "[机场跑路/风险反馈]：拉打电话",
+    "state": "OPEN",
+    "url": "https://github.com/kanpianer/pllm.taly/issues/12",
+    "createdAt": "2026-12-20T20:55:31Z",
+    "updatedAt": "2026-12-20T22:11:56Z",
+    "riskLevel": "runaway",
+    "labels": [
+      {
+        "name": "网站线索",
+        "color": "0e8a16"
+      },
+      {
+        "name": "待审核",
+        "color": "fbca04"
+      },
+      {
+        "name": "预警",
+        "color": "d93f0b"
+      },
+      {
+        "name": "已跑路",
+        "color": "b60205"
+      }
+    ],
+    "summary": "【机场】拉打电话 · 【现状】发动机喜欢 · 【不可用】7天 · 【补充】打的电话 - 机场名称：拉打电话 机场网址：https://ksdh.com 机场状态：客服失联 异常开始日期：2026-12-21 使用的系统：iPadOS 使用的客户端：Dxbb 使用的运营商：广电 是否重置订阅链接：否 更新订阅是否成功：否 机场是",
+    "body": "机场名称：拉打电话  \n机场网址：https://ksdh.com  \n机场状态：客服失联  \n异常开始日期：2026-12-21  \n使用的系统：iPadOS  \n使用的客户端：Dxbb  \n使用的运营商：广电  \n是否重置订阅链接：否  \n更新订阅是否成功：否  \n机场是否发布相关通知：不知道  \n能否联系机场方：不确定  \n1 周内不可用天数：7  \n已使用时长：1月  \n近期续费套餐时长：1年  \n\n此前使用体验：  \nddjdjddddu\n\n当前使用体验：  \n发动机喜欢\n\n其他细节补充：  \n打的电话\n\n社交媒体帖子链接：  \nhttps://www.threads.com/share/FQQVG6B5D",
+    "commentCount": 0,
+    "reactionCount": 0,
+    "latestComments": []
+  },
+  {
+    "id": "site-3",
+    "issueNumber": 3,
+    "source": "site",
+    "repository": "kanpianer/pllm.taly",
+    "title": "[机场跑路/风险反馈]：测试机场",
+    "state": "OPEN",
+    "url": "https://github.com/kanpianer/pllm.taly/issues/3",
+    "createdAt": "2026-12-19T05:10:20Z",
+    "updatedAt": "2026-12-20T22:11:55Z",
+    "riskLevel": "runaway",
+    "labels": [
+      {
+        "name": "网站线索",
+        "color": "0e8a16"
+      },
+      {
+        "name": "待审核",
+        "color": "fbca04"
+      },
+      {
+        "name": "预警",
+        "color": "d93f0b"
+      },
+      {
+        "name": "已跑路",
+        "color": "b60205"
+      }
+    ],
+    "summary": "【机场】测试机场 · 【现状】打电话大伯 · 【不可用】7天 · 【补充】封多久呢 - 机场名称 测试机场 机场网址 https://ceshi.com 机场状态 客服失联 异常开始日期 2026-12-07 使用的系统 iOS 使用的客户端 clash 使用的运营商 联通 是否重置订阅链接 否 更新订阅是否成功 否 机场是否",
+    "body": "### 机场名称\n\n测试机场\n\n### 机场网址\n\nhttps://ceshi.com\n\n### 机场状态\n\n客服失联\n\n### 异常开始日期\n\n2026-12-07\n\n### 使用的系统\n\niOS\n\n### 使用的客户端\n\nclash\n\n### 使用的运营商\n\n联通\n\n### 是否重置订阅链接\n\n否\n\n### 更新订阅是否成功\n\n否\n\n### 机场是否发布相关通知\n\n否\n\n### 能否联系机场方\n\n否\n\n### 1 周内不可用天数\n\n7\n\n### 已使用时长\n\n7月\n\n### 近期续费套餐时长\n\n7 month\n\n### 此前使用体验\n\n的打井大男大女\n\n### 当前使用体验\n\n打电话大伯\n\n### 其他细节补充\n\n封多久呢\n\n### 社交媒体帖子链接\n\nhttps://www.threads.com/share/ENY7Y5UXZ",
+    "commentCount": 0,
+    "reactionCount": 0,
+    "latestComments": []
+  },
+  {
+    "id": "site-14",
+    "issueNumber": 14,
+    "source": "site",
+    "repository": "kanpianer/pllm.taly",
+    "title": "[机场跑路/风险反馈]：测试.打电话想",
+    "state": "OPEN",
+    "url": "https://github.com/kanpianer/pllm.taly/issues/14",
+    "createdAt": "2026-12-20T20:55:32Z",
+    "updatedAt": "2026-12-20T20:55:32Z",
+    "riskLevel": "warning",
+    "labels": [
+      {
+        "name": "网站线索",
+        "color": "0e8a16"
+      },
+      {
+        "name": "待审核",
+        "color": "fbca04"
+      },
+      {
+        "name": "观察中 👀",
+        "color": "1d76db"
+      }
+    ],
+    "summary": "【机场】测试.打电话想 · 【现状】打电话的打井打井的娟姐 · 【不可用】7天天 · 【补充】大的大伯大伯大伯 - 机场名称：测试.打电话想 机场网址：https://ddihd.com 机场状态：节点大面积超时 异常开始日期：2026-12-09 使用的系统：iPadOS 使用的客户端：Clash 使用的运营商：电信 是否重置订阅链接：是 更新订阅是否",
+    "body": "机场名称：测试.打电话想  \n机场网址：https://ddihd.com  \n机场状态：节点大面积超时  \n异常开始日期：2026-12-09  \n使用的系统：iPadOS  \n使用的客户端：Clash  \n使用的运营商：电信  \n是否重置订阅链接：是  \n更新订阅是否成功：否  \n机场是否发布相关通知：否  \n能否联系机场方：否  \n1 周内不可用天数：7天  \n已使用时长：1 月  \n近期续费套餐时长：1年  \n\n此前使用体验：  \n行动不便设置\n\n当前使用体验：  \n打电话的打井打井的娟姐\n\n其他细节补充：  \n大的大伯大伯大伯\n\n社交媒体帖子链接：  \nhttps://www.threads.com/share/Ib_GdQ4nk",
+    "commentCount": 0,
+    "reactionCount": 0,
+    "latestComments": []
+  },
+  {
+    "id": "site-11",
+    "issueNumber": 11,
+    "source": "site",
+    "repository": "kanpianer/pllm.taly",
+    "title": "[机场跑路/风险反馈]：垃圾机场",
+    "state": "OPEN",
+    "url": "https://github.com/kanpianer/pllm.taly/issues/11",
+    "createdAt": "2026-12-20T20:55:31Z",
+    "updatedAt": "2026-12-20T20:55:31Z",
+    "riskLevel": "warning",
+    "labels": [
+      {
+        "name": "网站线索",
+        "color": "0e8a16"
+      },
+      {
+        "name": "待审核",
+        "color": "fbca04"
+      },
+      {
+        "name": "观察中 👀",
+        "color": "1d76db"
+      }
+    ],
+    "summary": "【机场】垃圾机场 · 【现状】选项进行将心比心吧 · 【不可用】7天 · 【补充】选项选将心比心宝贝 - 机场名称：垃圾机场 机场网址：https://laji.com 机场状态：节点大面积超时 异常开始日期：2026-12-14 使用的系统：iPadOS 使用的客户端：小火箭 使用的运营商：电信 是否重置订阅链接：是 更新订阅是否成功：否 机",
+    "body": "机场名称：垃圾机场  \n机场网址：https://laji.com  \n机场状态：节点大面积超时  \n异常开始日期：2026-12-14  \n使用的系统：iPadOS  \n使用的客户端：小火箭  \n使用的运营商：电信  \n是否重置订阅链接：是  \n更新订阅是否成功：否  \n机场是否发布相关通知：否  \n能否联系机场方：否  \n1 周内不可用天数：7  \n已使用时长：一月  \n近期续费套餐时长：2月  \n\n此前使用体验：  \n的大型活动和小宝贝\n\n当前使用体验：  \n选项进行将心比心吧\n\n其他细节补充：  \n选项选将心比心宝贝\n\n社交媒体帖子链接：  \nhttps://www.threads.com/share/FQQVG6B5D",
+    "commentCount": 0,
+    "reactionCount": 0,
+    "latestComments": []
+  },
+  {
     "id": "site-1",
     "issueNumber": 1,
     "source": "site",
@@ -30,68 +197,6 @@
     ],
     "summary": "【机场】测试机场请忽略 · 【现状】测试提交请忽略 · 【不可用】1天 · 【补充】这是系统测试线索，请忽略 - 机场名称 测试机场请忽略 机场网址 https://example.com 机场状态 节点大面积超时 异常开始日期 2026-12-19 使用的系统 iOS 使用的客户端 Shadowrocket 使用的运营商 移动 是否更新订阅链接 否 ",
     "body": "### 机场名称\n\n测试机场请忽略\n\n### 机场网址\n\nhttps://example.com\n\n### 机场状态\n\n节点大面积超时\n\n### 异常开始日期\n\n2026-12-19\n\n### 使用的系统\n\niOS\n\n### 使用的客户端\n\nShadowrocket\n\n### 使用的运营商\n\n移动\n\n### 是否更新订阅链接\n\n否\n\n### 更新订阅是否成功\n\n否\n\n### 机场是否发布相关通知\n\n不知道\n\n### 能否联系机场方\n\n不确定\n\n### 机场方是否有回应\n\n不确定\n\n### 1 周内不可用天数\n\n1\n\n### 已使用时长\n\n1 个月\n\n### 近期续费套餐时长\n\n月付\n\n### 此前使用体验\n\n测试提交请忽略\n\n### 当前使用体验\n\n测试提交请忽略\n\n### 其他细节补充\n\n这是系统测试线索，请忽略\n\n### 昵称\n\n测试\n\n### 社交媒体帖子链接\n\nhttps://x.com/",
-    "commentCount": 0,
-    "reactionCount": 0,
-    "latestComments": []
-  },
-  {
-    "id": "site-10",
-    "issueNumber": 10,
-    "source": "site",
-    "repository": "kanpianer/pllm.taly",
-    "title": "[机场跑路/风险反馈]：垃圾得很云",
-    "state": "OPEN",
-    "url": "https://github.com/kanpianer/pllm.taly/issues/10",
-    "createdAt": "2026-12-20T14:08:38Z",
-    "updatedAt": "2026-12-20T18:01:21Z",
-    "riskLevel": "warning",
-    "labels": [
-      {
-        "name": "网站线索",
-        "color": "0e8a16"
-      },
-      {
-        "name": "待审核",
-        "color": "fbca04"
-      },
-      {
-        "name": "观察中 👀",
-        "color": "1d76db"
-      }
-    ],
-    "summary": "【机场】垃圾得很云 · 【现状】Xxhxjdbdbxj · 【不可用】5天 · 【补充】Xxxhxbb - 机场名称：垃圾得很云 机场网址：https://lalala.com 机场状态：节点大面积超时 异常开始日期：2026-12-09 使用的系统：iPadOS 使用的客户端：Clash 使用的运营商：电信 是否重置订阅链接：是 更新订阅是否成",
-    "body": "机场名称：垃圾得很云  \n机场网址：https://lalala.com  \n机场状态：节点大面积超时  \n异常开始日期：2026-12-09  \n使用的系统：iPadOS  \n使用的客户端：Clash  \n使用的运营商：电信  \n是否重置订阅链接：是  \n更新订阅是否成功：否  \n机场是否发布相关通知：否  \n能否联系机场方：否  \n1 周内不可用天数：5  \n已使用时长：6yue  \n近期续费套餐时长：6yue  \n\n此前使用体验：  \nDddbbdjdn\n\n当前使用体验：  \nXxhxjdbdbxj\n\n其他细节补充：  \nXxxhxbb\n\n社交媒体帖子链接：  \nhttps://www.threads.com/share/GrGOC0lzc",
-    "commentCount": 0,
-    "reactionCount": 0,
-    "latestComments": []
-  },
-  {
-    "id": "site-7",
-    "issueNumber": 7,
-    "source": "site",
-    "repository": "kanpianer/pllm.taly",
-    "title": "[机场跑路/风险反馈]：垃圾机场",
-    "state": "OPEN",
-    "url": "https://github.com/kanpianer/pllm.taly/issues/7",
-    "createdAt": "2026-12-19T19:35:58Z",
-    "updatedAt": "2026-12-20T17:59:16Z",
-    "riskLevel": "warning",
-    "labels": [
-      {
-        "name": "网站线索",
-        "color": "0e8a16"
-      },
-      {
-        "name": "待审核",
-        "color": "fbca04"
-      },
-      {
-        "name": "观察中 👀",
-        "color": "1d76db"
-      }
-    ],
-    "summary": "【机场】垃圾机场 · 【现状】选项进行将心比心吧 · 【不可用】7天 · 【补充】选项选将心比心宝贝 - 机场名称：垃圾机场 机场网址：https://laji.com 机场状态：节点大面积超时 异常开始日期：2026-12-14 使用的系统：iPadOS 使用的客户端：小火箭 使用的运营商：电信 是否重置订阅链接：是 更新订阅是否成功：否 机",
-    "body": "机场名称：垃圾机场  \n机场网址：https://laji.com  \n机场状态：节点大面积超时  \n异常开始日期：2026-12-14  \n使用的系统：iPadOS  \n使用的客户端：小火箭  \n使用的运营商：电信  \n是否重置订阅链接：是  \n更新订阅是否成功：否  \n机场是否发布相关通知：否  \n能否联系机场方：否  \n1 周内不可用天数：7  \n已使用时长：一月  \n近期续费套餐时长：2月  \n\n此前使用体验：  \n的大型活动和小宝贝\n\n当前使用体验：  \n选项进行将心比心吧\n\n其他细节补充：  \n选项选将心比心宝贝\n\n社交媒体帖子链接：  \nhttps://www.threads.com/share/FQQVG6B5D",
     "commentCount": 0,
     "reactionCount": 0,
     "latestComments": []
@@ -288,37 +393,6 @@
         "createdAt": "2026-08-12T00:00:02Z"
       }
     ]
-  },
-  {
-    "id": "site-8",
-    "issueNumber": 8,
-    "source": "site",
-    "repository": "kanpianer/pllm.taly",
-    "title": "[机场跑路/风险反馈]：拉打电话",
-    "state": "OPEN",
-    "url": "https://github.com/kanpianer/pllm.taly/issues/8",
-    "createdAt": "2026-12-19T19:35:58Z",
-    "updatedAt": "2026-12-19T19:35:58Z",
-    "riskLevel": "high",
-    "labels": [
-      {
-        "name": "网站线索",
-        "color": "0e8a16"
-      },
-      {
-        "name": "待审核",
-        "color": "fbca04"
-      },
-      {
-        "name": "预警",
-        "color": "d93f0b"
-      }
-    ],
-    "summary": "【机场】拉打电话 · 【现状】发动机喜欢 · 【不可用】7天 · 【补充】打的电话 - 机场名称：拉打电话 机场网址：https://ksdh.com 机场状态：客服失联 异常开始日期：2026-12-21 使用的系统：iPadOS 使用的客户端：Dxbb 使用的运营商：广电 是否重置订阅链接：否 更新订阅是否成功：否 机场是",
-    "body": "机场名称：拉打电话  \n机场网址：https://ksdh.com  \n机场状态：客服失联  \n异常开始日期：2026-12-21  \n使用的系统：iPadOS  \n使用的客户端：Dxbb  \n使用的运营商：广电  \n是否重置订阅链接：否  \n更新订阅是否成功：否  \n机场是否发布相关通知：不知道  \n能否联系机场方：不确定  \n1 周内不可用天数：7  \n已使用时长：1月  \n近期续费套餐时长：1年  \n\n此前使用体验：  \nddjdjddddu\n\n当前使用体验：  \n发动机喜欢\n\n其他细节补充：  \n打的电话\n\n社交媒体帖子链接：  \nhttps://www.threads.com/share/FQQVG6B5D",
-    "commentCount": 0,
-    "reactionCount": 0,
-    "latestComments": []
   },
   {
     "id": 351,
@@ -1286,37 +1360,6 @@
         "createdAt": "2026-11-24T14:17:20Z"
       }
     ]
-  },
-  {
-    "id": "site-3",
-    "issueNumber": 3,
-    "source": "site",
-    "repository": "kanpianer/pllm.taly",
-    "title": "[机场跑路/风险反馈]：测试机场",
-    "state": "OPEN",
-    "url": "https://github.com/kanpianer/pllm.taly/issues/3",
-    "createdAt": "2026-12-19T05:10:20Z",
-    "updatedAt": "2026-12-19T05:10:20Z",
-    "riskLevel": "high",
-    "labels": [
-      {
-        "name": "网站线索",
-        "color": "0e8a16"
-      },
-      {
-        "name": "待审核",
-        "color": "fbca04"
-      },
-      {
-        "name": "预警",
-        "color": "d93f0b"
-      }
-    ],
-    "summary": "【机场】测试机场 · 【现状】打电话大伯 · 【不可用】7天 · 【补充】封多久呢 - 机场名称 测试机场 机场网址 https://ceshi.com 机场状态 客服失联 异常开始日期 2026-12-07 使用的系统 iOS 使用的客户端 clash 使用的运营商 联通 是否重置订阅链接 否 更新订阅是否成功 否 机场是否",
-    "body": "### 机场名称\n\n测试机场\n\n### 机场网址\n\nhttps://ceshi.com\n\n### 机场状态\n\n客服失联\n\n### 异常开始日期\n\n2026-12-07\n\n### 使用的系统\n\niOS\n\n### 使用的客户端\n\nclash\n\n### 使用的运营商\n\n联通\n\n### 是否重置订阅链接\n\n否\n\n### 更新订阅是否成功\n\n否\n\n### 机场是否发布相关通知\n\n否\n\n### 能否联系机场方\n\n否\n\n### 1 周内不可用天数\n\n7\n\n### 已使用时长\n\n7月\n\n### 近期续费套餐时长\n\n7 month\n\n### 此前使用体验\n\n的打井大男大女\n\n### 当前使用体验\n\n打电话大伯\n\n### 其他细节补充\n\n封多久呢\n\n### 社交媒体帖子链接\n\nhttps://www.threads.com/share/ENY7Y5UXZ",
-    "commentCount": 0,
-    "reactionCount": 0,
-    "latestComments": []
   },
   {
     "id": "site-2",
@@ -4676,7 +4719,7 @@
         "color": "5750e0"
       }
     ],
-    "summary": "- ：狗狗加速。 - ：`2026-10-27` 左右。 - ：节点大量超时不可用、不稳定，流量计算模式不透明，感觉偏高，待继续测试。 - ：持续到2026.11.3仍旧每天大量节点超时不可用。 - ：联系过客服，客服表示开会导致，但是会早已开完，仍旧每天大量节点超时。 - ：截至2026.11.3尚未恢复。 - ：“个人体验”。 - ：“clash-ver",
+    "summary": "【机场】狗狗加速。 · 【补充】“clash-verge-rev”推荐的机场，原以为会比较稳定，目前看要慎重。 - - ：狗狗加速。 - ：`2026-10-27` 左右。 - ：节点大量超时不可用、不稳定，流量计算模式不透明，感觉偏高，待继续测试。 - ：持续到2026.11.3仍旧每天大量节点超时不可用。 - ：联系过客服，客服表示开会导致，但是会早",
     "body": "- **机场名称**：狗狗加速。\n- **什么时候开始出现问题**：`2026-10-27` 左右。\n- **具体遇到了什么问题**：节点大量超时不可用、不稳定，流量计算模式不透明，感觉偏高，待继续测试。\n- **持续了多久**：持续到2026.11.3仍旧每天大量节点超时不可用。\n- **是否联系过机场方**：联系过客服，客服表示开会导致，但是会早已开完，仍旧每天大量节点超时。\n- **目前是否已经恢复**：截至2026.11.3尚未恢复。\n- **如果只是个人体验**：“个人体验”。\n- **其他细节补充**：“clash-verge-rev”推荐的机场，原以为会比较稳定，目前看要慎重。",
     "commentCount": 5,
     "reactionCount": 0,

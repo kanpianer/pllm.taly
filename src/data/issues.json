@@ -1,119 +1,5 @@
 [
   {
-    "id": 325,
-    "issueNumber": 325,
-    "source": "upstream",
-    "repository": "limbopro/Paolujichang",
-    "title": "[机场异常/风险反馈]：TNTCLOUD疑似跑路",
-    "state": "OPEN",
-    "url": "https://github.com/limbopro/Paolujichang/issues/325",
-    "createdAt": "2026-09-07T01:00:14Z",
-    "updatedAt": "2026-12-22T15:51:37Z",
-    "riskLevel": "high",
-    "labels": [
-      {
-        "name": "预警",
-        "color": "d93f0b"
-      }
-    ],
-    "summary": "【机场】TNTCLOUD · 【现状】无法使用 · 【不可用】7天天 · 【补充】无 - 🏷️ ： TNTCLOUD 🔗 ： ### https://w02.tntyunb01.cc/ 💰 ： 📖 ： 中等偏上 📊 ： 无法使用 🕐 ： ⏱️ ： 2026-08-31 至今 📅 ： 7天 🔄 ：否 📞 ：否 \ud83d",
-    "body": "🏷️ **机场名称**：  TNTCLOUD\n🔗 **机场网址**：  ### https://w02.tntyunb01.cc/\n💰 **近期续费套餐时长**： \n📖 **机场此前使用体验**：  中等偏上\n📊 **机场当前使用体验**：  无法使用\n🕐 **异常开始时间**： \n⏱️ **近期不可用情况起止时间**：  2026-08-31 至今\n📅 **1周内的不可用天数**：  7天\n🔄 **目前是否已经恢复**：否\n📞 **是否能够与机场方取得联系**：否\n💬 **机场方是否有回应**：部分回应  \n📝 **机场方给出的原因或说明**：无\n📡 **所使用的运营商**：联通\n💻 **所使用的客户端**：  win11\n📌 **其他细节补充**：无",
-    "commentCount": 18,
-    "reactionCount": 1,
-    "latestComments": [
-      {
-        "author": "weber0x0",
-        "text": "已经跑路了白交学费了啊",
-        "createdAt": "2026-12-22T15:51:37Z"
-      },
-      {
-        "author": "helloworldXL",
-        "text": "> 19\\. > 18. 这个机场我4月份试用的时候还行，刚买包年不到一个月就开始卡卡卡，9月开始圈钱 ，现在晚上基本使用不了。\n>      \n>      \n>      买机场，几次月付后觉得还是不错再季付，最多半年付这样最好。\n\n是呀，这不小白嘛，瞎买了几个机场，结果好用的不多，纯纯交学费呢！",
-        "createdAt": "2026-10-15T16:11:00Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "> 18\\. 这个机场我4月份试用的时候还行，刚买包年不到一个月就开始卡卡卡，9月开始圈钱 ，现在晚上基本使用不了。\n\n买机场，几次月付后觉得还是不错再季付，最多半年付这样最好。",
-        "createdAt": "2026-10-15T12:50:45Z"
-      },
-      {
-        "author": "helloworldXL",
-        "text": "这个机场我4月份试用的时候还行，刚买包年不到一个月就开始卡卡卡，9月开始圈钱 ，现在晚上基本使用不了。",
-        "createdAt": "2026-10-15T12:16:39Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "> > 真的跑了？！\n> \n> 我感觉像，因为最开始只回复让我重新下载，后面就不管了，然后节点全超时，然后我换到作者你推荐的那个ykkk去了，希望好用，因为我才购买三天这个tnt就跑路了😂\n\n<img width=\"585\" height=\"1266\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/c105a06a-f2ff-41a0-877a-2af72d81c5bd\" />\n\n最近各类 issue 反馈又多起来了… 眼下的形势，月付就好，保持好心态。",
-        "createdAt": "2026-09-23T15:55:43Z"
-      },
-      {
-        "author": "CHN-zlt-666",
-        "text": "> 真的跑了？！\n\n我感觉像，因为最开始只回复让我重新下载，后面就不管了，然后节点全超时，然后我换到作者你推荐的那个ykkk去了，希望好用，因为我才购买三天这个tnt就跑路了😂<!-- 上传 Screenshot_20260923_233730.jpg 时出错 -->",
-        "createdAt": "2026-09-23T15:39:27Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "真的跑了？！",
-        "createdAt": "2026-09-23T15:27:16Z"
-      },
-      {
-        "author": "CHN-zlt-666",
-        "text": "我刚买三天，从昨天到现在就一直超时，而且客服只让我重新下载，但是也没恢复，现在就一直不回复了，只能重新找机场了😂",
-        "createdAt": "2026-09-23T14:25:51Z"
-      },
-      {
-        "author": "283493516-lang",
-        "text": "TNTCLOUD以前ip相对比较纯净，稳定性也不错，没想到也跑路了",
-        "createdAt": "2026-09-15T08:52:56Z"
-      },
-      {
-        "author": "283493516-lang",
-        "text": "> 发中秋活动圈米了，我还以为怎么都修好了，结果还是用不了。\n\n是的，应该确认是跑路了",
-        "createdAt": "2026-09-15T08:52:19Z"
-      },
-      {
-        "author": "283493516-lang",
-        "text": "> > <img alt=\"Image\" width=\"1900\" height=\"1000\" src=\"https://private-user-images.githubusercontent.com/251615285/647618407-2f7e99e0-380d-416f-b4a1-57aefcbaca93.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODg4NTA5MjIsIm5iZiI6MTc4ODg1MDYyMiwicGF0aCI6Ii8yNTE2MTUyODUvNjQ3NjE4NDA3LTJmN2U5OWUwLTM4MGQtNDE2Zi1iNGExLTU3YWVmY2JhY2E5My5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwOTA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDkwOFQwNjU3MDJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jYTM3ZjVhY2VhYTk0MWY1MzM3MTA2NTRmM2U3OTIxMDhlNTAwM2JjYjMyMjY1MzY3MDEwMGFmMDNmMGM4Y2I3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.ryPobVhnw8COcWvxKRpWvBxIH5J0LUbidBeNgCzP-ws\"> 已基本确认，大概率跑路了。\n> \n> 是否有更新几点？移动端app如何？\n\n移动端没有尝试，目前无法联系客服，无法正常使用。",
-        "createdAt": "2026-09-15T08:51:55Z"
-      },
-      {
-        "author": "1287888420",
-        "text": "发中秋活动圈米了，我还以为怎么都修好了，结果还是用不了。",
-        "createdAt": "2026-09-15T01:26:33Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "> <img alt=\"Image\" width=\"1900\" height=\"1000\" src=\"https://private-user-images.githubusercontent.com/251615285/647618407-2f7e99e0-380d-416f-b4a1-57aefcbaca93.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODg4NTA5MjIsIm5iZiI6MTc4ODg1MDYyMiwicGF0aCI6Ii8yNTE2MTUyODUvNjQ3NjE4NDA3LTJmN2U5OWUwLTM4MGQtNDE2Zi1iNGExLTU3YWVmY2JhY2E5My5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwOTA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDkwOFQwNjU3MDJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jYTM3ZjVhY2VhYTk0MWY1MzM3MTA2NTRmM2U3OTIxMDhlNTAwM2JjYjMyMjY1MzY3MDEwMGFmMDNmMGM4Y2I3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.ryPobVhnw8COcWvxKRpWvBxIH5J0LUbidBeNgCzP-ws\"> 已基本确认，大概率跑路了。\n\n是否有更新几点？移动端app如何？",
-        "createdAt": "2026-09-08T06:59:35Z"
-      },
-      {
-        "author": "Eacolt",
-        "text": "<img width=\"1302\" height=\"1080\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/887edca9-062d-48bd-afe9-81fefada0b2b\" />\n我的好像还能用？但是官网访问不了，这个机场挺好用的，买了3个月，难道这样靠谱的机场也要跑路了？",
-        "createdAt": "2026-09-08T06:51:53Z"
-      },
-      {
-        "author": "283493516-lang",
-        "text": "<img width=\"1900\" height=\"1000\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/2f7e99e0-380d-416f-b4a1-57aefcbaca93\" />\n已基本确认，大概率跑路了。",
-        "createdAt": "2026-09-08T04:28:48Z"
-      },
-      {
-        "author": "1287888420",
-        "text": "我是上周五开始连接质量非常差，工单和在线都得不到回复。",
-        "createdAt": "2026-09-07T06:34:03Z"
-      },
-      {
-        "author": "283493516-lang",
-        "text": "<img width=\"1908\" height=\"978\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/22644083-bbbf-4aec-8754-d8cb536e0982\" />",
-        "createdAt": "2026-09-07T01:12:00Z"
-      },
-      {
-        "author": "283493516-lang",
-        "text": "<img width=\"1912\" height=\"1012\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/c22c6339-e46f-4449-8c94-b4b32544f633\" />",
-        "createdAt": "2026-09-07T01:10:09Z"
-      }
-    ]
-  },
-  {
     "id": 270,
     "issueNumber": 270,
     "source": "upstream",
@@ -122,7 +8,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/270",
     "createdAt": "2026-06-21T16:43:40Z",
-    "updatedAt": "2026-12-22T13:38:02Z",
+    "updatedAt": "2026-12-23T16:52:43Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -132,9 +18,19 @@
     ],
     "summary": "【机场】一元机场 · 【现状】无法使用 · 【不可用】4天天 - ： 一元机场 ： https://xn--4gq62f52gdss.com/#/login ：7天（如：1年） ：两年（如：1年） 一般 ： 无法使用 ：否 ： 6月17日 4天",
     "body": "**机场名称**：  一元机场\n**机场网址**：  https://xn--4gq62f52gdss.com/#/login\n**已使用时长**：7天（如：1年）  \n**近期续费套餐时长**：两年（如：1年）  \n**机场此前使用体验：**   一般\n**机场当前使用体验**：  无法使用\n**机场当前能否与机场方取的联系**：否\n**近期不可用情况起止时间**：  6月17日\n**1周内的不可用天数** 4天",
-    "commentCount": 68,
+    "commentCount": 70,
     "reactionCount": 1,
     "latestComments": [
+      {
+        "author": "limbopro",
+        "text": "<img width=\"1170\" height=\"673\" alt=\"IMG_6124\" src=\"https://github.com/user-attachments/assets/78f9affa-3a2b-4529-8b6d-6988e202bfc6\" />",
+        "createdAt": "2026-12-23T16:52:19Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "<img width=\"1170\" height=\"736\" alt=\"IMG_6122\" src=\"https://github.com/user-attachments/assets/c3498052-7f76-4655-909a-ff1654e6a494\" />\n\n@z123-cloud  https://xn--4gq62f52gdss.com/#/login",
+        "createdAt": "2026-12-23T16:36:43Z"
+      },
       {
         "author": "superlemoncandy",
         "text": "连流量能用，连wifi就用不了😢",
@@ -142,7 +38,7 @@
       },
       {
         "author": "tonyget",
-        "text": "> > 能正常使用\n> > <img alt=\"2026-12-16_080333\" width=\"2000\" height=\"1068\" src=\"https://private-user-images.githubusercontent.com/13181339/743836641-2aba882b-3170-43c6-9185-634321ecf4af.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTczODA0OTQsIm5iZiI6MTc5NzM4MDE5NCwicGF0aCI6Ii8xMzE4MTMzOS83NDM4MzY2NDEtMmFiYTg4MmItMzE3MC00M2M2LTkxODUtNjM0MzIxZWNmNGFmLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjEyMTYlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMjE2VDAwMTYzNFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTZlYWExNGM5ODc5NDA0NGNlMzcxMWY2OTQwODljMGEzYTZjYjkwNzMzMWE4NzllODA2NWFjMWYwNzMzMDFmMGUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.73L__r2iNj6_-DXs1BNFOJA2_Tv47wgcfVbqK5ZqFkE\">\n> \n> 现在也只有你能用，大多人都用不了，能大致说下哪个省份哪个网络吗？\n>\n\n上海",
+        "text": "> > 能正常使用\n\n> 现在也只有你能用，大多人都用不了，能大致说下哪个省份哪个网络吗？\n>\n\n上海",
         "createdAt": "2026-12-16T01:13:27Z"
       },
       {
@@ -212,7 +108,7 @@
       },
       {
         "author": "SenyFish",
-        "text": "![Screenshot_2026-11-08-14-07-20-669_org.telegram.messenger.jpg](https://github.com/user-attachments/assets/23808cf3-6867-4c98-969a-a7339332307f)\n\n\n应该是要跑路了，群里的很多人账号都被停用了",
+        "text": "![Screenshot_2026-11-08-14-07-20-669_org.telegram.messenger.jpg](https://github.com/user-attachments/assets/23808cf3-6867-4c98-969a-a7339332307f)\n\n\n群里的很多人账号都被停用了",
         "createdAt": "2026-11-08T06:07:33Z"
       },
       {
@@ -478,6 +374,255 @@
     ]
   },
   {
+    "id": 317,
+    "issueNumber": 317,
+    "source": "upstream",
+    "repository": "limbopro/Paolujichang",
+    "title": "[机场异常/风险反馈]：flyingbird飞鸟机场",
+    "state": "OPEN",
+    "url": "https://github.com/limbopro/Paolujichang/issues/317",
+    "createdAt": "2026-09-03T02:42:23Z",
+    "updatedAt": "2026-12-23T13:18:18Z",
+    "riskLevel": "warning",
+    "labels": [
+      {
+        "name": "观察中 👀",
+        "color": "5750e0"
+      }
+    ],
+    "summary": "【机场】flyingbird · 【现状】完全无法使用 · 【不可用】全天 · 【补充】1.第一日是节点全挂,偶发几秒正常情况 2.第二日是节点显示正常但是没网,谷歌搜索,gpt均无法打开 两天的情况均测试热点/wifi/网线情况",
+    "body": "🏷️ **机场名称**：  flyingbird\n🔗 **机场网址**：  https://flyingbird.cc/\n⏳ **已使用时长**：2天\n💰 **近期续费套餐时长**：1月\n📖 **机场此前使用体验**：  首次体验就无法使用\n📊 **机场当前使用体验**：  完全无法使用\n🕐 **异常开始时间**：9月1日购买当天\n⏱️ **近期不可用情况起止时间**：  9月1日购买当天\n📅 **1周内的不可用天数**：  全\n🔄 **目前是否已经恢复**：否 \n📞 **是否能够与机场方取得联系**：否\n💬 **机场方是否有回应**：无\n📝 **机场方给出的原因或说明**：无\n📡 **所使用的运营商**：电信/移动  \n💻 **所使用的客户端**：  fbapp-lite(PC/安卓)\n📌 **其他细节补充**：1.第一日是节点全挂,偶发几秒正常情况 2.第二日是节点显示正常但是没网,谷歌搜索,gpt均无法打开 两天的情况均测试热点/wifi/网线情况\n\n<img width=\"1484\" height=\"1190\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/7a6b31e4-6d7d-4c39-be8a-f711b381b2c6\" />",
+    "commentCount": 45,
+    "reactionCount": 0,
+    "latestComments": [
+      {
+        "author": "leonard-2568",
+        "text": "在同一个网络条件下，windows端正常，但是安卓端的线路优化特别慢，而且经常所有节点超时",
+        "createdAt": "2026-12-23T13:18:18Z"
+      },
+      {
+        "author": "LuoXiaoQiua",
+        "text": "win端也一样，昨天晚上不是很稳定，并且除了极个别节点，其它都用不了Gemini了。",
+        "createdAt": "2026-10-29T05:31:27Z"
+      },
+      {
+        "author": "SummerQXY",
+        "text": "ios端这两天又不行了（10.28号晚上开始），最近可能严打",
+        "createdAt": "2026-10-29T02:23:44Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "<img width=\"3510\" height=\"2532\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/2ec91013-2a3b-4808-8c8c-22a77d715f7f\" />\n\n运营商:电信。\n测速结果: 本地 vs 全局代理:Hong Kong-10。\n\nios Nextin 使用上倒没什么大变化…\nPC/Mac/Android 需要下载更新到最新客户端，较此前 timeout 情况少很多。",
+        "createdAt": "2026-10-03T09:51:13Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "> > > <img alt=\"Image\" width=\"1846\" height=\"1434\" src=\"https://private-user-images.githubusercontent.com/87935282/656351386-73c2e32b-8708-45c4-82c4-404700af4534.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTAwNzYxMzcsIm5iZiI6MTc5MDA3NTgzNywicGF0aCI6Ii84NzkzNTI4Mi82NTYzNTEzODYtNzNjMmUzMmItODcwOC00NWM0LTgyYzQtNDA0NzAwYWY0NTM0LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA5MjIlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwOTIyVDExMTcxN1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTVlZDYxYWQ1Mjc4MGMzZjQwNTk0YWUxMzA5ZWZjYWYzYzg2NWExYjI1Yjg5MzRiYmFiZDAxMGQyZjAzZjMzMTcmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.TCjohUJmPCW1Bt4dkyRXMb9umU4wwNWE8cxWxyS0VcY\"> 同样的，我也遇到了这样的情况。这个机场在 4 月份的拔线潮之后，就一直都是断断续续的，老是连不上。而且信号质量不好，特别是它面向 chatGPT 等 AI 项目解锁的时候，老是会出现重连。应该是换了以后，导致 IP 质量下降和线路质量下降导致的。而且他用的那个 F-CLASH 专用客户端的话，测速出来的结果和你用 clash Verge 后端测速出来的结果是不一致的，虚假测速。当初看着说青铜套餐一年也才 100 多，就买了，结果没有想到。这个项目是如此的差。\n> > \n> > \n> > 你说的应该是延迟测试，不是测速，测速你可以用Speedtest和Cloudflare speedtest。\n\n>  我也测试过测速，结果就是测速的结果依然是不理想的。我是湖南长沙联通 2000 兆用户，走香港出口的话，只能跑到7~8MB 每秒，走新加坡的话，跑到 6MB。每秒，日本基本上就连不通了。反正延迟不行，速度也不达标。\n\n7 8Mbps?   那确实不大行",
+        "createdAt": "2026-10-03T05:52:08Z"
+      },
+      {
+        "author": "nekocatso",
+        "text": "> > <img alt=\"Image\" width=\"1846\" height=\"1434\" src=\"https://private-user-images.githubusercontent.com/87935282/656351386-73c2e32b-8708-45c4-82c4-404700af4534.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTAwNzYxMzcsIm5iZiI6MTc5MDA3NTgzNywicGF0aCI6Ii84NzkzNTI4Mi82NTYzNTEzODYtNzNjMmUzMmItODcwOC00NWM0LTgyYzQtNDA0NzAwYWY0NTM0LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA5MjIlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwOTIyVDExMTcxN1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTVlZDYxYWQ1Mjc4MGMzZjQwNTk0YWUxMzA5ZWZjYWYzYzg2NWExYjI1Yjg5MzRiYmFiZDAxMGQyZjAzZjMzMTcmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.TCjohUJmPCW1Bt4dkyRXMb9umU4wwNWE8cxWxyS0VcY\"> 同样的，我也遇到了这样的情况。这个机场在 4 月份的拔线潮之后，就一直都是断断续续的，老是连不上。而且信号质量不好，特别是它面向 chatGPT 等 AI 项目解锁的时候，老是会出现重连。应该是换了以后，导致 IP 质量下降和线路质量下降导致的。而且他用的那个 F-CLASH 专用客户端的话，测速出来的结果和你用 clash Verge 后端测速出来的结果是不一致的，虚假测速。当初看着说青铜套餐一年也才 100 多，就买了，结果没有想到。这个项目是如此的差。\n> \n> 你说的应该是延迟测试，不是测速，测速你可以用Speedtest和Cloudflare speedtest。\n\n我也测试过测速，结果就是测速的结果依然是不理想的。我是湖南长沙联通 2000 兆用户，走香港出口的话，只能跑到7~8MB 每秒，走新加坡的话，跑到 6MB。每秒，日本基本上就连不通了。反正延迟不行，速度也不达标。",
+        "createdAt": "2026-10-03T05:24:32Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "> <img alt=\"Image\" width=\"585\" height=\"1266\" src=\"https://private-user-images.githubusercontent.com/53378607/657759317-46af9bd1-8c2a-4787-837e-8fbf3b2970d8.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTAyNDI3NDQsIm5iZiI6MTc5MDI0MjQ0NCwicGF0aCI6Ii81MzM3ODYwNy82NTc3NTkzMTctNDZhZjliZDEtOGMyYS00Nzg3LTgzN2UtOGZiZjNiMjk3MGQ4LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA5MjQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwOTI0VDA5MzQwNFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTkyNDI0N2I1MTNjYTczMDA0NzJlMThkMWM5Zjk5YmJhODg3ZTczOWQyNjYzNzVhNjJkYWE0OWYxMTE5MGU3MDImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.RhSyobo5aspg7IVdK7Gs-yR4oPObvzyfl4wd7N58qSQ\">\n> 今天炸了🤡\n\n<img width=\"585\" height=\"1266\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/8a096774-5af4-4ab9-bdcc-fc05ca2713e5\" />\n\n又开始了😓",
+        "createdAt": "2026-09-24T09:36:52Z"
+      },
+      {
+        "author": "xboxdevcat",
+        "text": "> > > 近2-3天在同一个WiFi下，MacOS客户端全是超时，iOS客户端多数节点还能连上\n> > \n> > \n> > 我以为是我电脑的问题 弄了好几个小时还是不行 macos 都不好使啊\n> \n> 我换了2台Mac设备，在2个不同的网络环境试过，都是MacOS客户端全部超时，iOS客户端能用\n\n一样，Mac和windows经常超时断线连不上，就iOS能用，反正过几天年付到期了，试试别的机场，我是不敢再买年付了，被这不稳定折磨了两个月了。",
+        "createdAt": "2026-09-24T09:12:20Z"
+      },
+      {
+        "author": "xboxdevcat",
+        "text": "我的飞鸟机场是去年9月份买的年付，在最近三个月开始非常不稳定，经常断线连不上，使用体验奇差，但奇怪的是只有windows才会经常断线连不上，手机上的虽然延迟高，但能连上，不过我大部分时间都是在windows使用，所以过几天到期后我就不续了。之前用的是HKSS的机场，用了几年了，在去年开始经常连不上后我才换的飞鸟，没想到飞鸟也一样出现这种极度不稳定的情况，鉴于目前的网络环境，真的不建议买年付套餐，必须按月付套餐购买。",
+        "createdAt": "2026-09-24T09:07:30Z"
+      },
+      {
+        "author": "LuoXiaoQiua",
+        "text": "最近是有些不稳定，是不是因为国庆快到了",
+        "createdAt": "2026-09-24T06:29:14Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "<img width=\"585\" height=\"1266\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/46af9bd1-8c2a-4787-837e-8fbf3b2970d8\" />\n\n今天炸了🤡",
+        "createdAt": "2026-09-24T04:18:25Z"
+      },
+      {
+        "author": "zhaovanessa",
+        "text": "> > > > 近2-3天在同一个WiFi下，MacOS客户端全是超时，iOS客户端多数节点还能连上\n> > > \n> > > \n> > > 我以为是我电脑的问题 弄了好几个小时还是不行 macos 都不好使啊\n> > \n> > \n> > 我换了2台Mac设备，在2个不同的网络环境试过，都是MacOS客户端全部超时，iOS客户端能用\n> \n> ios现在还能正常用？\n\n部分节点还能连上\n\n<img width=\"660\" height=\"1434\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/5c188363-43a3-4bcf-a614-5f7192555a43\" /> \n\n<img width=\"828\" height=\"1476\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/9bd9c9f7-5b04-4624-81ff-cd4d21f33061\" />",
+        "createdAt": "2026-09-24T02:10:28Z"
+      },
+      {
+        "author": "Chulanhaku",
+        "text": "> > > 近2-3天在同一个WiFi下，MacOS客户端全是超时，iOS客户端多数节点还能连上\n> > \n> > \n> > 我以为是我电脑的问题 弄了好几个小时还是不行 macos 都不好使啊\n> \n> 我换了2台Mac设备，在2个不同的网络环境试过，都是MacOS客户端全部超时，iOS客户端能用\n\nios现在还能正常用？",
+        "createdAt": "2026-09-24T02:02:31Z"
+      },
+      {
+        "author": "Chulanhaku",
+        "text": "安卓和window全部断连一天多了，感觉确定跑路了",
+        "createdAt": "2026-09-24T02:02:09Z"
+      },
+      {
+        "author": "zhaovanessa",
+        "text": "> > 近2-3天在同一个WiFi下，MacOS客户端全是超时，iOS客户端多数节点还能连上\n> \n> 我以为是我电脑的问题 弄了好几个小时还是不行 macos 都不好使啊\n\n我换了2台Mac设备，在2个不同的网络环境试过，都是MacOS客户端全部超时，iOS客户端能用",
+        "createdAt": "2026-09-24T01:13:46Z"
+      },
+      {
+        "author": "Jayyuer",
+        "text": "> 近2-3天在同一个WiFi下，MacOS客户端全是超时，iOS客户端多数节点还能连上\n\n我以为是我电脑的问题 弄了好几个小时还是不行 macos 都不好使啊",
+        "createdAt": "2026-09-23T19:14:56Z"
+      },
+      {
+        "author": "zhaovanessa",
+        "text": "近2-3天在同一个WiFi下，MacOS客户端全是超时，iOS客户端多数节点还能连上",
+        "createdAt": "2026-09-23T15:15:02Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "> <img alt=\"Image\" width=\"1846\" height=\"1434\" src=\"https://private-user-images.githubusercontent.com/87935282/656351386-73c2e32b-8708-45c4-82c4-404700af4534.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTAwNzYxMzcsIm5iZiI6MTc5MDA3NTgzNywicGF0aCI6Ii84NzkzNTI4Mi82NTYzNTEzODYtNzNjMmUzMmItODcwOC00NWM0LTgyYzQtNDA0NzAwYWY0NTM0LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA5MjIlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwOTIyVDExMTcxN1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTVlZDYxYWQ1Mjc4MGMzZjQwNTk0YWUxMzA5ZWZjYWYzYzg2NWExYjI1Yjg5MzRiYmFiZDAxMGQyZjAzZjMzMTcmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.TCjohUJmPCW1Bt4dkyRXMb9umU4wwNWE8cxWxyS0VcY\"> 同样的，我也遇到了这样的情况。这个机场在 4 月份的拔线潮之后，就一直都是断断续续的，老是连不上。而且信号质量不好，特别是它面向 chatGPT 等 AI 项目解锁的时候，老是会出现重连。应该是换了以后，导致 IP 质量下降和线路质量下降导致的。而且他用的那个 F-CLASH 专用客户端的话，测速出来的结果和你用 clash Verge 后端测速出来的结果是不一致的，虚假测速。当初看着说青铜套餐一年也才 100 多，就买了，结果没有想到。这个项目是如此的差。\n\n你说的应该是延迟测试，不是测速，测速你可以用Speedtest和Cloudflare speedtest。",
+        "createdAt": "2026-09-22T11:51:11Z"
+      },
+      {
+        "author": "nekocatso",
+        "text": "<img width=\"1846\" height=\"1434\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/73c2e32b-8708-45c4-82c4-404700af4534\" />\n同样的，我也遇到了这样的情况。这个机场在 4 月份的拔线潮之后，就一直都是断断续续的，老是连不上。而且信号质量不好，特别是它面向 chatGPT 等 AI 项目解锁的时候，老是会出现重连。应该是换了以后，导致 IP 质量下降和线路质量下降导致的。而且他用的那个 F-CLASH 专用客户端的话，测速出来的结果和你用 clash Verge 后端测速出来的结果是不一致的，虚假测速。当初看着说青铜套餐一年也才 100 多，就买了，结果没有想到。这个项目是如此的差。",
+        "createdAt": "2026-09-22T09:36:59Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "> 已经登不上了，明天刚好是最后一天。使用飞鸟 2 年，过去网路通畅稳定，价格实惠，一直是季付。现在登录不上，ChatGPT 节点也不稳定，放弃了，要换其他平台了。再见了，飞鸟![Screenshot_2026-09-22-12-39-26-329_com.fbclient.app.jpg](https://github.com/user-attachments/assets/41542c7c-453b-44dd-a296-5dadc283c7ef)\n\n时光飞逝…",
+        "createdAt": "2026-09-22T05:32:55Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "<img width=\"2340\" height=\"2532\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/45cc9b2c-725d-4125-abbd-6b336c34b747\" />\n\n更新了下节点 现在我这边倒还是正常的 运营商电信",
+        "createdAt": "2026-09-22T05:29:19Z"
+      },
+      {
+        "author": "HauUhang",
+        "text": "已经登不上了，明天刚好是最后一天。使用飞鸟 2 年，过去网路通畅稳定，价格实惠，一直是季付。现在登录不上，ChatGPT 节点也不稳定，放弃了，要换其他平台了。再见了，飞鸟![Screenshot_2026-09-22-12-39-26-329_com.fbclient.app.jpg](https://github.com/user-attachments/assets/41542c7c-453b-44dd-a296-5dadc283c7ef)",
+        "createdAt": "2026-09-22T04:40:30Z"
+      },
+      {
+        "author": "DNC-7",
+        "text": "最近两天又频繁断网",
+        "createdAt": "2026-09-22T01:24:57Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "> > > > “不能使用的用户，请到官网下载最新版本！” cr 机场最新公告 mac/win/android 更新到 v3.1.8了 🥲 苹果iOS用户无影响 继续用nextin\n> > > \n> > > \n> > > 飞鸟用了两年多了，之前都很稳定也很快，今年换了自己的app之后就不行了。我本来是在arm64架构上用的订阅，取消第三方订阅之后没有适配的app用不了了也就算了，结果安卓和电脑端最近都很卡，要么就是显示延迟正常但是连不进去\n> > \n> > \n> > <img alt=\"Image\" width=\"1170\" height=\"1075\" src=\"https://private-user-images.githubusercontent.com/53378607/652293788-50e03de9-b791-4c87-8709-26294f252d6d.jpeg?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODk0ODQ4MTgsIm5iZiI6MTc4OTQ4NDUxOCwicGF0aCI6Ii81MzM3ODYwNy82NTIyOTM3ODgtNTBlMDNkZTktYjc5MS00Yzg3LTg3MDktMjYyOTRmMjUyZDZkLmpwZWc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwOTE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDkxNVQxNTAxNThaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1kNTY5MTFiMGJjMTc2NDQ4MzAxYzA3OGZlYWVlNTAzYWExNzczZDNiYWFmOTRjNWY2MTJkNWY3YzYzNTBiYmFlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZqcGVnIn0.ymnzxZ1FXGDTbJaJVuWum9n81TrzWo30MmbmQBqCA7A\">\n> > 时间过得真快啊！！！\n> > 我这边，iOS Nextin ，安卓 lite V3.1.8 目前可以正常使用。你的情况有点像另外一个老哥，应该不是普遍情况，卸载，清空缓存，升升级，重新登录看看。自己排查下，我可能没办法帮你操作核查。实在不行，或许该再备个机场了。\n> \n> 飞鸟目前就算能正常链接，速度也比以往慢了一下，高峰期不稳定性也比以前高。这些办法我都试过了但影响不大，已经有了新的机场。感谢维护这些issue！\n\n曾经也是我的心头好... \n\nhttps://github.com/limbopro/Paolujichang 这个仓库自 Rixcloud 机场跑路之后（2020年）就创建了，每年业界遇到点大波折，都会新增各类机场的issue，**今年4月至今新增 100+，可以大概想到4月全网中转拔线有多狠**。\n\n博主深知使用机场面临客观存在的不可预测性，类似 **同行ddos，上游跑路，拔线...**  亦常常建议大家月付yyds，体验好用后再季付不迟，最多半年付==。\n\nwhatever **建立合理预期，保持好心态，好心情**。\n\n以上。",
+        "createdAt": "2026-09-15T15:33:34Z"
+      },
+      {
+        "author": "Kraylll",
+        "text": "> > > “不能使用的用户，请到官网下载最新版本！” cr 机场最新公告 mac/win/android 更新到 v3.1.8了 🥲 苹果iOS用户无影响 继续用nextin\n> > \n> > \n> > 飞鸟用了两年多了，之前都很稳定也很快，今年换了自己的app之后就不行了。我本来是在arm64架构上用的订阅，取消第三方订阅之后没有适配的app用不了了也就算了，结果安卓和电脑端最近都很卡，要么就是显示延迟正常但是连不进去\n> \n> <img alt=\"Image\" width=\"1170\" height=\"1075\" src=\"https://private-user-images.githubusercontent.com/53378607/652293788-50e03de9-b791-4c87-8709-26294f252d6d.jpeg?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODk0ODQ4MTgsIm5iZiI6MTc4OTQ4NDUxOCwicGF0aCI6Ii81MzM3ODYwNy82NTIyOTM3ODgtNTBlMDNkZTktYjc5MS00Yzg3LTg3MDktMjYyOTRmMjUyZDZkLmpwZWc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwOTE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDkxNVQxNTAxNThaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1kNTY5MTFiMGJjMTc2NDQ4MzAxYzA3OGZlYWVlNTAzYWExNzczZDNiYWFmOTRjNWY2MTJkNWY3YzYzNTBiYmFlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZqcGVnIn0.ymnzxZ1FXGDTbJaJVuWum9n81TrzWo30MmbmQBqCA7A\">\n> 时间过得真快啊！！！\n> \n> 我这边，iOS Nextin ，安卓 lite V3.1.8 目前可以正常使用。你的情况有点像另外一个老哥，应该不是普遍情况，卸载，清空缓存，升升级，重新登录看看。自己排查下，我可能没办法帮你操作核查。实在不行，或许该再备个机场了。\n\n飞鸟目前就算能正常链接，速度也比以往慢了一下，高峰期不稳定性也比以前高。这些办法我都试过了但影响不大，已经有了新的机场。感谢维护这些issue！",
+        "createdAt": "2026-09-15T15:03:24Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "> > “不能使用的用户，请到官网下载最新版本！” cr 机场最新公告 mac/win/android 更新到 v3.1.8了 🥲 苹果iOS用户无影响 继续用nextin\n> \n> 飞鸟用了两年多了，之前都很稳定也很快，今年换了自己的app之后就不行了。我本来是在arm64架构上用的订阅，取消第三方订阅之后没有适配的app用不了了也就算了，结果安卓和电脑端最近都很卡，要么就是显示延迟正常但是连不进去\n\n<img width=\"1170\" height=\"1075\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/50e03de9-b791-4c87-8709-26294f252d6d\" />\n\n时间过得真快啊！！！\n\n我这边，iOS Nextin ，安卓 lite V3.1.8 目前可以正常使用。你的情况有点像另外一个老哥，应该不是普遍情况，卸载，清空缓存，升升级，重新登录看看。自己排查下，我可能没办法帮你操作核查。实在不行，或许该再备个机场了。",
+        "createdAt": "2026-09-15T14:48:44Z"
+      },
+      {
+        "author": "Kraylll",
+        "text": "> “不能使用的用户，请到官网下载最新版本！” cr 机场最新公告 mac/win/android 更新到 v3.1.8了 🥲 苹果iOS用户无影响 继续用nextin\n\n飞鸟用了两年多了，之前都很稳定也很快，今年换了自己的app之后就不行了。我本来是在arm64架构上用的订阅，取消第三方订阅之后没有适配的app用不了了也就算了，结果安卓和电脑端最近都很卡，要么就是显示延迟正常但是连不进去",
+        "createdAt": "2026-09-15T13:37:44Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "“不能使用的用户，请到官网下载最新版本！” cr 机场最新公告 mac/win/android 更新到 v3.1.8了 🥲 苹果iOS用户无影响 继续用nextin",
+        "createdAt": "2026-09-14T11:09:59Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "> 奇怪了，我用了3个月，7 8 9 没有全断过的，但是确实存在某个地区节点全挂掉的情况 最近又出了优惠活动，看了这个害我犹豫到底要不要续期-=-\n\n如果自己没什么判断能力 最好月付",
+        "createdAt": "2026-09-14T10:00:45Z"
+      },
+      {
+        "author": "LuoXiaoQiua",
+        "text": "奇怪了，我用了3个月，7 8 9 没有全断过的，但是确实存在某个地区节点全挂掉的情况\n最近又出了优惠活动，看了这个害我犹豫到底要不要续期-=-",
+        "createdAt": "2026-09-14T09:17:22Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "> 我也买了这个飞鸟机场 感觉效果不好 而且没有订阅链接 只有定制套壳flclash客户端\n\n确实。今年4月开始封端，转用定制客户端，不比以前了…。\n\n虽然客户端版本有在更新(v3了)，但还远未达到预期…，ios 的Nextin是第三方开发，我个人感觉还行，可以自己写分流与策略组模板。另外，加上还存在线路被通报拔线的可能，timeout 的情况还是很多，要经常更新。\n\n今年4月全网中转拔线，很多中转机场质量都下降了，也是差不多到7 8月才缓过劲来。大家应该买了也不止一个机场，应该有所感受。\n\n尽量保持月付，多备个机场，保持好心态，好心情。\n\n🥲",
+        "createdAt": "2026-09-09T04:10:57Z"
+      },
+      {
+        "author": "2DoVe2c",
+        "text": "我也买了这个飞鸟机场 感觉效果不好 而且没有订阅链接 只有定制套壳flclash客户端",
+        "createdAt": "2026-09-09T03:26:15Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "> > > 还是不行，安卓和windows都连不上\n> > \n> > \n> > <img alt=\"Image\" width=\"923\" height=\"2000\" src=\"https://private-user-images.githubusercontent.com/53378607/647751154-57e05e80-eba4-4fb5-ba7f-d3bae56530a8.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODg4NTk3NzEsIm5iZiI6MTc4ODg1OTQ3MSwicGF0aCI6Ii81MzM3ODYwNy82NDc3NTExNTQtNTdlMDVlODAtZWJhNC00ZmI1LWJhN2YtZDNiYWU1NjUzMGE4LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA5MDglMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwOTA4VDA5MjQzMVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWMxYTg4N2U1ZWQxZWNiMTY3MTQxOTE1Y2MwZDI2OWZkYzBmZThiMWQzZWMwNzk2NDYwYzEzOWQwM2I0OTNjOGMmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.ZkSwOCQZhVqQwbiD2iy4ZQm4iLw3uET9LmAvifhF-Jc\">\n> > “不能使用的用户，请到官网下载最新版本！”\n> \n> 断网了登不上飞鸟官网呜呜呜\n\nhttps://www.flyingbird.pro/auth/login",
+        "createdAt": "2026-09-08T09:48:04Z"
+      },
+      {
+        "author": "sprog-xhy",
+        "text": "> > 还是不行，安卓和windows都连不上\n> \n> <img alt=\"Image\" width=\"923\" height=\"2000\" src=\"https://private-user-images.githubusercontent.com/53378607/647751154-57e05e80-eba4-4fb5-ba7f-d3bae56530a8.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODg4NTk4NDgsIm5iZiI6MTc4ODg1OTU0OCwicGF0aCI6Ii81MzM3ODYwNy82NDc3NTExNTQtNTdlMDVlODAtZWJhNC00ZmI1LWJhN2YtZDNiYWU1NjUzMGE4LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA5MDglMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwOTA4VDA5MjU0OFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWVmZjgyYWYzMDA1MTliZTY4NmUyOWVjOGFlMThlYzliMzJmYzczYTQwMzVlY2QxNjQ1YjJlZGE2OTFhMGYxMWYmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.rvSghMScqBYvgLm6gsEgzr1cz06ZHZR_D_la6K342dk\">\n> “不能使用的用户，请到官网下载最新版本！”\n\n大佬能不能发个飞鸟的windows11安装包到我邮箱：sprog_xhy@163.com   【玫瑰】",
+        "createdAt": "2026-09-08T09:27:31Z"
+      },
+      {
+        "author": "sprog-xhy",
+        "text": "> > 还是不行，安卓和windows都连不上\n> \n> <img alt=\"Image\" width=\"923\" height=\"2000\" src=\"https://private-user-images.githubusercontent.com/53378607/647751154-57e05e80-eba4-4fb5-ba7f-d3bae56530a8.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODg4NTk3NzEsIm5iZiI6MTc4ODg1OTQ3MSwicGF0aCI6Ii81MzM3ODYwNy82NDc3NTExNTQtNTdlMDVlODAtZWJhNC00ZmI1LWJhN2YtZDNiYWU1NjUzMGE4LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA5MDglMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwOTA4VDA5MjQzMVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWMxYTg4N2U1ZWQxZWNiMTY3MTQxOTE1Y2MwZDI2OWZkYzBmZThiMWQzZWMwNzk2NDYwYzEzOWQwM2I0OTNjOGMmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.ZkSwOCQZhVqQwbiD2iy4ZQm4iLw3uET9LmAvifhF-Jc\">\n> “不能使用的用户，请到官网下载最新版本！”\n\n断网了登不上飞鸟官网呜呜呜",
+        "createdAt": "2026-09-08T09:25:45Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "> 还是不行，安卓和windows都连不上\n\n<img width=\"1440\" height=\"3120\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/57e05e80-eba4-4fb5-ba7f-d3bae56530a8\" />\n\n“不能使用的用户，请到官网下载最新版本！”",
+        "createdAt": "2026-09-08T08:51:31Z"
+      },
+      {
+        "author": "sprog-xhy",
+        "text": "还是不行，安卓和windows都连不上",
+        "createdAt": "2026-09-08T08:25:47Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "<img width=\"1170\" height=\"2532\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/2f303aaf-68a4-4022-be8f-5d5fe7f3924c\" />\n\n更新下节点，iOS Nextin，电信5G。",
+        "createdAt": "2026-09-06T15:20:00Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "> 飞鸟我用了几年了，这几天用不了了，所有节点全部timeout，官网也登不上了，应该是要跑路了吧\n\n时间过的真快啊 🥲",
+        "createdAt": "2026-09-06T15:16:04Z"
+      },
+      {
+        "author": "sprog-xhy",
+        "text": "飞鸟我用了几年了，这几天用不了了，所有节点全部timeout，官网也登不上了，应该是要跑路了吧",
+        "createdAt": "2026-09-06T11:54:47Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "> 之前已经发过了，但是看还有人买，忍不了再来发一次，看图，一个手机电信一个电脑联通。\n> \n> 这种现象是 长时间！！！！！！！大面积！！！！！！！！！每天发生的现象。\n> \n> 买了这个机场，那就相当于要忍受只有他心情好的时候你才能连上。\n> \n> 我从3月份买了它一年的，每天（记住是每天！）想要联网就是不停的手动点更新节点-测试延迟，等他心情好了，才能连！！！\n> \n> 备注：为了发这个信息，我登陆github连了半个多小时才把图片信息发出来。\n> \n> <img alt=\"Image\" width=\"734\" height=\"591\" src=\"https://private-user-images.githubusercontent.com/48112180/646696467-ed42e008-4e4f-42c6-a2a0-1ed873f49692.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODg1OTE5NTgsIm5iZiI6MTc4ODU5MTY1OCwicGF0aCI6Ii80ODExMjE4MC82NDY2OTY0NjctZWQ0MmUwMDgtNGU0Zi00MmM2LWEyYTAtMWVkODczZjQ5NjkyLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA5MDUlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwOTA1VDA3MDA1OFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTA5MTM2NWUyZTU2NmI4YmI3ODg3ZWRhNzJlODRmZGM0OTk0ZmJiYzAwYzJmNTNkZDc2ZDcwNmY1MDZiN2U5MTkmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.3sFA6HHfpwRUvbraZL_IM2Rh4FxxAg_AN90Zm2YUS4s\"> <img alt=\"Image\" width=\"910\" height=\"2000\" src=\"https://private-user-images.githubusercontent.com/48112180/646696532-301fc0da-0aec-443f-9085-461a818cabcc.jpg?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODg1OTE5NTgsIm5iZiI6MTc4ODU5MTY1OCwicGF0aCI6Ii80ODExMjE4MC82NDY2OTY1MzItMzAxZmMwZGEtMGFlYy00NDNmLTkwODUtNDYxYTgxOGNhYmNjLmpwZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA5MDUlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwOTA1VDA3MDA1OFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTdhY2YzMGZkYTc0ZWYwZWNkM2IwZjliYTY3Yzc0NDRkNjUzYzhkNWY4OWNjOGQ3NzAwMTlhYmViNWZjZDM0ZTgmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRmpwZWcifQ.uj1QRvtDcbCuNxYP7bhPEn_W4dctTVI-JT98CWC13mA\">\n\n买机场还是建议月付，觉得适合自己再季付不迟，最多半年付，**一定一定要视自己风险承受能力而定**。\n\n机场会遇到各种问题，不可抗力，如上游跑路，如全网中转拔线，如ddos，机场可能会改变，会调整，可能会不再适合你，甚者还**会跑路**(是的，**所有机场都有跑路的可能**)。务必务必在购买较长的机场套餐前，先问问自己，自己能接受这些变数吗？\n\n备好备用机场，保持月付，保持好心情。",
+        "createdAt": "2026-09-05T07:10:43Z"
+      },
+      {
+        "author": "Super-YYQ",
+        "text": "之前已经发过了，但是看还有人买，忍不了再来发一次，看图，一个手机电信一个电脑联通。\n\n这种现象是 长时间！！！！！！！大面积！！！！！！！！！每天发生的现象。\n\n买了这个机场，那就相当于要忍受只有他心情好的时候你才能连上。\n\n我从3月份买了它一年的，每天（记住是每天！）想要联网就是不停的手动点更新节点-测试延迟，等他心情好了，才能连！！！\n\n备注：为了发这个信息，我登陆github连了半个多小时才把图片信息发出来。\n\n<img width=\"734\" height=\"591\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/ed42e008-4e4f-42c6-a2a0-1ed873f49692\" />\n\n<img width=\"1256\" height=\"2760\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/301fc0da-0aec-443f-9085-461a818cabcc\" />",
+        "createdAt": "2026-09-05T06:34:10Z"
+      },
+      {
+        "author": "jsys5027",
+        "text": "我也是这个情况，更新节点也不行\n\n<img width=\"1080\" height=\"2400\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/a9260461-8192-4504-b505-a0293e9f52bb\" />",
+        "createdAt": "2026-09-04T14:09:17Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "<img width=\"2880\" height=\"1800\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/1bf35c96-e3cb-4e51-ba0b-ebeba19aadaa\" />\n\nMac lite 端基本正常。可以试试**先断开连接**，然后**再更新节点**；（Nextin 是第三方开发，机场选择接入，稳定得多。）",
+        "createdAt": "2026-09-03T03:30:42Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "<img width=\"1170\" height=\"2532\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/0c511cf3-03fe-419d-a574-cd851c475d49\" />\n\n\n电信，ios Nextin ，安卓 lite 目前基本正常。",
+        "createdAt": "2026-09-03T03:22:53Z"
+      }
+    ]
+  },
+  {
     "id": 394,
     "issueNumber": 394,
     "source": "upstream",
@@ -486,7 +631,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/394",
     "createdAt": "2026-11-19T20:55:36Z",
-    "updatedAt": "2026-12-22T13:10:44Z",
+    "updatedAt": "2026-12-23T11:12:42Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -496,18 +641,13 @@
     ],
     "summary": "【机场】LinkCube · 【现状】非常垃圾 · 【不可用】2天 - 🏷️ ： LinkCube 🔗 ： https://www.linkcube.org/ 🔄 ：服务暂不可用，谷歌都用不了，时不时断线，拖慢我工作进度一整天。 💰 ：（1年） 📖 ： 非常垃圾 📊 ： 非常垃圾 🕐 ：（2026",
     "body": "🏷️ **机场名称**：  LinkCube\n🔗 **机场网址**：  https://www.linkcube.org/\n🔄 **机场状态**：服务暂不可用，谷歌都用不了，时不时断线，拖慢我工作进度一整天。\n💰 **近期续费套餐时长**：（1年）  \n📖 **机场此前使用体验**：  非常垃圾\n📊 **机场当前使用体验**：  非常垃圾\n🕐 **异常开始时间**：（2026-11-18到19号 全天）  \n⏱️ **近期不可用情况起止时间**：  1\n📅 **1周内的不可用天数**：  2\n📡 **所使用的运营商**：（移动）  \n💻 **所使用的客户端**：clash",
-    "commentCount": 5,
+    "commentCount": 4,
     "reactionCount": 0,
     "latestComments": [
       {
-        "author": "furret2333",
-        "text": "找不到人管理啊",
-        "createdAt": "2026-12-19T15:13:44Z"
-      },
-      {
-        "author": "furret2333",
-        "text": "又断了。。。",
-        "createdAt": "2026-12-19T15:13:29Z"
+        "author": "Wideseali",
+        "text": "2026.12.23，很多节点timeout",
+        "createdAt": "2026-12-23T05:44:21Z"
       },
       {
         "author": "Mghaoge",
@@ -527,258 +667,470 @@
     ]
   },
   {
-    "id": 409,
-    "issueNumber": 409,
+    "id": 207,
+    "issueNumber": 207,
     "source": "upstream",
     "repository": "limbopro/Paolujichang",
-    "title": "[机场跑路/风险反馈]：魔法喵疑似跑路",
-    "state": "CLOSED",
-    "url": "https://github.com/limbopro/Paolujichang/issues/409",
-    "createdAt": "2026-11-29T00:55:55Z",
-    "updatedAt": "2026-12-22T12:43:48Z",
-    "riskLevel": "resolved",
+    "title": "[机场跑路/预警] SoCloud（已恢复）",
+    "state": "OPEN",
+    "url": "https://github.com/limbopro/Paolujichang/issues/207",
+    "createdAt": "2026-04-11T10:10:23Z",
+    "updatedAt": "2026-12-23T10:10:08Z",
+    "riskLevel": "high",
     "labels": [
       {
-        "name": "已恢复",
-        "color": "0e8a16"
+        "name": "预警",
+        "color": "d93f0b"
       }
     ],
-    "summary": "【机场】魔法喵 · 【现状】无法使用 · 【不可用】4天 - 🏷️ ： 魔法喵 🔗 ： mofacga.com 🔄 ：服务暂不可用 ⏳ ： 2个月 💰 ： 1月 📖 ： 经常节点全红,连接失败 📊 ： 无法使用 🕐 ：2026-11-26 12:00左右后就无法使用了 ⏱️ ： 4天 \ud83d",
-    "body": "🏷️ **机场名称**：  魔法喵\n🔗 **机场网址**：  mofacga.com\n🔄 **机场状态**：服务暂不可用  \n⏳ **已使用时长**： 2个月 \n💰 **近期续费套餐时长**： 1月\n📖 **机场此前使用体验**：  经常节点全红,连接失败\n📊 **机场当前使用体验**：  无法使用\n🕐 **异常开始时间**：2026-11-26 12:00左右后就无法使用了 \n⏱️ **近期不可用情况起止时间**：  4天\n📅 **1周内的不可用天数**：  4\n📞 **是否能够与机场方取得联系**：不确定\n💬 **机场方是否有回应**： \n📝 **机场方给出的原因或说明**：说是网站维护中,两天前就是维护中界面  \n📡 **所使用的运营商**： \n💻 **所使用的客户端**：  FlClash",
-    "commentCount": 18,
-    "reactionCount": 1,
+    "summary": "【机场】SoCloud · 【不可用】4天 - ：SoCloud ：永久网址 socloud.me 备用网址 getgoso.net ：服务暂不可用 ：4 年 ：半年 ：否 ：04.09.2026 - 04.12.2026 ：4 ： 04.09.2026 发现服务不可用，但是官网公告显示",
+    "body": "**机场名称**：SoCloud\n**机场网址**：永久网址 socloud.me  备用网址 getgoso.net\n**机场状态**：服务暂不可用\n**已使用时长**：4 年\n**近期续费套餐时长**：半年\n**能否与机场方取的联系**：否\n**不可用情况起止时间**：04.09.2026 - 04.12.2026\n**1周内的不可用天数**：4\n\n**其他补充**：\n04.09.2026 发现服务不可用，但是官网公告显示正在努力恢复；\n04.10.2026 - ~~至今~~ 04.12.2026 官网直接打不开。\n04.13.2026 官网和节点恢复\n\n~~该机场联系方式只有官网工单系统。自官网无法访问开始，性质从服务不可用变成了失联。\n访问永久网址，浏览器显示 ERR_CONNECTION_TIMED_OUT（连接超时）；\n访问备用网址，浏览器显示 403 Forbidden（拒绝访问）。~~",
+    "commentCount": 29,
+    "reactionCount": 0,
     "latestComments": [
       {
-        "author": "tjsky",
-        "text": "> 今天上线发现给我续了15天,不知道是bug还是什么\n\n公告说是维护补偿，统一给了15天时长和30%的流量额度。",
-        "createdAt": "2026-12-22T12:43:48Z"
+        "author": "xmsley614",
+        "text": "恢复正常个jb，用完绝对不续了，推荐的我朋友工单一个多月没人回复，想升级套餐也不行",
+        "createdAt": "2026-12-23T10:10:08Z"
       },
       {
-        "author": "yokoeson",
-        "text": "官网修复了，节点种类也恢复了，完结。话说为什么给了我30天的补偿",
-        "createdAt": "2026-12-06T01:49:00Z"
+        "author": "mekayui",
+        "text": "确实烂，开的一年五百多的，V2节点跟V1没球区别一样慢，流量给的也少，今年炸了几次一点补偿没有，用了三四年一直懒得换，等到期了换掉",
+        "createdAt": "2026-12-01T11:15:43Z"
       },
       {
-        "author": "yokoeson",
-        "text": "> 今天上线发现给我续了15天,不知道是bug还是什么\n\n我也是，重置时间也跟着改了",
-        "createdAt": "2026-12-04T06:14:12Z"
+        "author": "bestwnh",
+        "text": "、\n\n> > [@limbopro](https://github.com/limbopro) 我当初何尝不是希望可以妥善解决，但你我皆是被动的一方，而拥有主动权的那一方不解决问题，又有什么办法呢？\n> \n> 这个 issue 有8个月了快 状态无论open或close都是可以继续反馈的可以被搜索到的。你的情况其实很清晰又非常特别 6月开了套餐 没有一个节点能用 退到余额 11月用余额重新购买套餐 还是没有一个节点能用…\n\n情况可能是特别的，我前面都说了，不能用不是问题，多少机场都会有不能用的情况，6月份的时候我也没什么意见，我当时退款的时候还跟他们说等他们修好了稳定了我再用。这次最大的问题时官方的处理态度，你说一个渠道反馈看不见嘛，首先我第一个工单时被人为关闭的，但从头到尾没解决就直接关闭，他们不知道实际情况，没有问也算了，至少可以看到我使用没使用流量啊，我一直有更新订阅，流量始终为0的怎么就判断我的恢复正常了？然后我还尝试通过邮件和页面的客服模块去反馈，所有渠道都石沉大海，这是一句没看到就完事的吗？这是收费服务，商业行为，不是小朋友过家家，这么基本的情况都处理不好，还开什么站呢，其他客人的服务能做好？即使说做不好，那退费总会吧？干嘛不退呢？就是坑钱啊。而且排除我这个情况，前面已经有人反映补偿不给的情况，这些也是明着摆烂，耍无赖。你想想你都问到他脸上了，除了推卸，做了什么实际的事情吗？即使你说他当时觉得自己真的解决了，那一个一整个月的套餐，在最后几天客人才能使用，他们也不觉得自己有责任做出进一步的补偿的吗？所以压根就没真正理会过。",
+        "createdAt": "2026-12-01T00:21:05Z"
       },
       {
-        "author": "eryang524",
-        "text": "今天上线发现给我续了15天,不知道是bug还是什么",
-        "createdAt": "2026-12-04T04:42:57Z"
+        "author": "limbopro",
+        "text": "> [@limbopro](https://github.com/limbopro) 我当初何尝不是希望可以妥善解决，但你我皆是被动的一方，而拥有主动权的那一方不解决问题，又有什么办法呢？\n\n这个 issue 有8个月了快 状态无论open或close都是可以继续反馈的可以被搜索到的。你的情况其实很清晰又非常特别 6月开了套餐 没有一个节点能用 退到余额 11月用余额重新购买套餐 还是没有一个节点能用…",
+        "createdAt": "2026-11-30T18:02:22Z"
       },
       {
-        "author": "BetaStudio2",
-        "text": "还是至少准备一个备选比较好了……",
-        "createdAt": "2026-12-01T06:01:34Z"
+        "author": "bestwnh",
+        "text": "@limbopro 我当初何尝不是希望可以妥善解决，但你我皆是被动的一方，而拥有主动权的那一方不解决问题，又有什么办法呢？",
+        "createdAt": "2026-11-30T16:47:22Z"
       },
       {
-        "author": "yli6hz",
-        "text": "> 难受了，本来还冲了个年费明年六月才到期，没想到跑路了\n\n我也是类似情况。以后都一月月买了，太容易跑路了。",
-        "createdAt": "2026-11-30T16:08:52Z"
+        "author": "limbopro",
+        "text": "> [@limbopro](https://github.com/limbopro) 本来单纯是机场烂的问题，你没有义务帮我去反馈，首先我谢谢你的帮忙。我只希望你保持中立，别跟着烂就行。少一个机场少问题，这点钱我当喂狗，但既然这个repo是记录跑路预警的，那我把我真实体验发上来，很合理吧，也可以给别人参考吧，这才是这个repo的意义吧。即使我是小概率，但我肯定不是唯一，只是我找到了这个渠道去吐槽，而且发上来了，其他人没有而已。我们花费的是真金白银，这是合同违约，我追究不了这些无赖，吐槽一下让别人避雷总可以吧。\n\n@bestwnh 我删掉了那条“朝中… 我个人自始至终都是希望可以妥善解决的 请务必理解",
+        "createdAt": "2026-11-30T16:14:01Z"
       },
       {
-        "author": "yli6hz",
-        "text": "> 听说已经实锤了，刚冲了年费😠\n\n我也差不多。。。",
-        "createdAt": "2026-11-30T16:07:52Z"
+        "author": "bestwnh",
+        "text": "@limbopro 本来单纯是机场烂的问题，你没有义务帮我去反馈，首先我谢谢你的帮忙。我只希望你保持中立，别跟着烂就行。少一个机场少问题，这点钱我当喂狗，但既然这个repo是记录跑路预警的，那我把我真实体验发上来，很合理吧，也可以给别人参考吧，这才是这个repo的意义吧。即使我是小概率，但我肯定不是唯一，只是我找到了这个渠道去吐槽，而且发上来了，其他人没有而已。我们花费的是真金白银，这是合同违约，我追究不了这些无赖，吐槽一下让别人避雷总可以吧。",
+        "createdAt": "2026-11-30T15:02:58Z"
       },
       {
-        "author": "zhugekongming858",
-        "text": "节点是恢复了但是网速很慢，只有100kb秒",
-        "createdAt": "2026-11-30T15:14:28Z"
+        "author": "bestwnh",
+        "text": "我24号才回复过，你觉得恢复正常的话我会回来说这段话？然后今天到期了，我从头到尾，没有成功使用过1次，1次都没有，这就是他们说的基本恢复正常，我就被排除在基本之外。工单不看的话，邮件也不看？邮件也多？那反馈渠道都不看的话，是安慰剂？\n\n> [@limbopro](https://github.com/limbopro) 5天过去了，半点变化都没有。你都直接把issue给负责人了吧，依然没任何处理和回应，你说这不算跑路那算什么。。唯一完好的功能就是今天刚收到我套餐还剩5天就到期的提醒邮件，而我却连5秒钟都没正常使用过，真是讽刺。\n> \n> 我觉得这个issue可以重开了吧，或者我发个新的也可以，总得让人知道，这才是这个repo的意义不是么。。",
+        "createdAt": "2026-11-30T14:55:33Z"
       },
       {
-        "author": "eryang524",
-        "text": "mofacga.top  可以登录上去,目前暂时恢复了,此贴完结,不过建议对魔法喵保留警惕",
-        "createdAt": "2026-11-30T02:15:44Z"
+        "author": "limbopro",
+        "text": "<img width=\"1170\" height=\"350\" alt=\"IMG_2709\" src=\"https://github.com/user-attachments/assets/c72885c2-a6b5-47aa-8751-054e402d0e06\" />\n\n@bestwnh",
+        "createdAt": "2026-11-30T14:55:11Z"
       },
       {
-        "author": "yokoeson",
-        "text": "还真是恢复了，但是节点很少，大部分还是红的，另外订阅链接似乎要更新一下，去翻翻别的网址有一个能进",
-        "createdAt": "2026-11-30T01:59:27Z"
+        "author": "limbopro",
+        "text": "<img width=\"1170\" height=\"1820\" alt=\"IMG_2708\" src=\"https://github.com/user-attachments/assets/6becc270-a0e7-4d3b-9e38-b59304a39b20\" />\n\n哎…",
+        "createdAt": "2026-11-30T14:49:36Z"
       },
       {
-        "author": "yuunl",
-        "text": "好像恢复了",
-        "createdAt": "2026-11-30T00:59:39Z"
+        "author": "bestwnh",
+        "text": "今天套餐正式到期，依旧是没人管的装死状态，钱是花进去了，只能吃哑巴亏了，大伙拉黑吧。 \n\n@limbopro 标题改一下吧，“已恢复”改成“装死中”差不多了。",
+        "createdAt": "2026-11-30T09:28:28Z"
       },
       {
-        "author": "BetaStudio2",
-        "text": "周四中午偏晚上的时候所有节点全部不可用，先前多次节点全红\n<img width=\"986\" height=\"871\" alt=\"image\" src=\"https://github.com/user-attachments/assets/d253a7db-c977-4c67-81d2-7be285ef44fe\" />",
-        "createdAt": "2026-11-30T00:51:44Z"
+        "author": "bestwnh",
+        "text": "@limbopro 5天过去了，半点变化都没有。你都直接把issue给负责人了吧，依然没任何处理和回应，你说这不算跑路那算什么。。唯一完好的功能就是今天刚收到我套餐还剩5天就到期的提醒邮件，而我却连5秒钟都没正常使用过，真是讽刺。\n\n我觉得这个issue可以重开了吧，或者我发个新的也可以，总得让人知道，这才是这个repo的意义不是么。。",
+        "createdAt": "2026-11-24T07:11:44Z"
       },
       {
-        "author": "BeatOrange-IceFree",
-        "text": "难受了，本来还冲了个年费明年六月才到期，没想到跑路了",
-        "createdAt": "2026-11-29T17:26:06Z"
+        "author": "limbopro",
+        "text": "@bestwnh 不懂为什么工单也不回… 老群今天又还在回复↩️… ，官网也有出遇到的问题公告… 老群私密了 我把issue 推给他看看…",
+        "createdAt": "2026-11-19T17:37:31Z"
       },
       {
-        "author": "yokoeson",
-        "text": "听说已经实锤了，刚冲了年费😠",
-        "createdAt": "2026-11-29T10:21:38Z"
+        "author": "bestwnh",
+        "text": "你觉得“一上来就说跑路”，有没有想过前面的时间我尝试了多少种方式去联系网站方。。。这个帖子我6月份就搜到，一直没在这边发是因为我懒得发，不代表就不存在问题。。而这次发出来是因为我觉得是真跑路了，帮其他人避雷。。",
+        "createdAt": "2026-11-19T17:19:54Z"
       },
       {
-        "author": "eryang524",
-        "text": "其实是26号官网就打不开了,真就直接跑路啊",
-        "createdAt": "2026-11-29T07:40:16Z"
+        "author": "bestwnh",
+        "text": "> > 补充一点，我以前也用了很久，也觉得挺好的。上一次用就是无法使用，找客户退到余额了，然后过了很久，最近有需要再开回来，然后依然不能用，而且这次是没人管的状态。\n> \n> <img alt=\"截屏2026-11-20 00 43 51\" width=\"1816\" height=\"1498\" src=\"https://private-user-images.githubusercontent.com/53378607/712382167-d22a00ad-32e0-4882-8627-8c6a11974afa.jpg?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTUxMDgzNjQsIm5iZiI6MTc5NTEwODA2NCwicGF0aCI6Ii81MzM3ODYwNy83MTIzODIxNjctZDIyYTAwYWQtMzJlMC00ODgyLTg2MjctOGM2YTExOTc0YWZhLmpwZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjExMTklMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMTE5VDE3MDc0NFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTdjMmI3Nzc4YmY0ZDk0NDVmMzVlY2M4YTgwMzdhOWRlZWNlZmEwYzAzNzY5NDEzY2QxMjgwODI2NjVhNDA5NjAmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRmpwZWcifQ.Q5rk3lStY1oBJEQvztEZBpxyjaikjmgdnqAid0nXkRo\">\n> 是吧 因为过去风评一直都还不错的 这个我不会乱说 也没收到更多负面评价。这个 issue 4月开的，恢复后用户自己就关了。时隔半年后就是你的反馈了，**，一上来就说跑路，一个月都完全没法用**？？ 我刷了下自己的订阅，绿的... ，也用了100来GB，APEC期间部分节点timeout，但你说**1个月完全没法用的情况，我这里真没出现过**。所以一定程度上，我也感到诧异。\n\n<img width=\"2380\" height=\"1948\" alt=\"CleanShot 2026-11-20 at 01 09 07@2x\" src=\"https://github.com/user-attachments/assets/a2745d99-9b7a-4989-b36f-32244e3f3f7c\" />\n\n<img width=\"602\" height=\"412\" alt=\"CleanShot 2026-11-20 at 01 09 43@2x\" src=\"https://github.com/user-attachments/assets/1d19f105-2290-4666-b01d-6328d6bb050b\" />\n\n<img width=\"2138\" height=\"752\" alt=\"CleanShot 2026-11-20 at 01 10 13@2x\" src=\"https://github.com/user-attachments/assets/f9eacfd4-d4ba-4966-8120-544073088254\" />\n\n你可以看我这一个月来的使用量，就是0，因为完全没有连通过，套餐剩10天了。地方网络会有差异，有些地方可以有些地方不可以其实也正常，这都不是问题，好好说明一下原因，能处理就处理，暂时处理不了像之前那样先退了后面再开也问题不大，问题是工单没人回复，邮件没人回复，网站客服询问没人回复。这些就不是网络因素能解释得通的，不是跑路也至少是摆烂了。",
+        "createdAt": "2026-11-19T17:16:17Z"
       },
       {
-        "author": "yokoeson",
-        "text": "26号年度优惠的最后一天，27号就用不了了",
-        "createdAt": "2026-11-29T04:58:20Z"
+        "author": "limbopro",
+        "text": "> 补充一点，我以前也用了很久，也觉得挺好的。上一次用就是无法使用，找客户退到余额了，然后过了很久，最近有需要再开回来，然后依然不能用，而且这次是没人管的状态。\n\n<img width=\"1816\" height=\"1498\" alt=\"截屏2026-11-20 00 43 51\" src=\"https://github.com/user-attachments/assets/d22a00ad-32e0-4882-8627-8c6a11974afa\" />\n\n是吧 因为过去风评一直都还不错的 这个我不会乱说 也没收到更多负面评价。这个 issue 4月开的，恢复后用户自己就关了。时隔半年后就是你的反馈了，**，一上来就说跑路，一个月都完全没法用**？？ 我刷了下自己的订阅，绿的... ，也用了100来GB，APEC期间部分节点timeout，但你说**1个月完全没法用的情况，我这里真没出现过**。所以一定程度上，我也感到诧异。",
+        "createdAt": "2026-11-19T16:55:43Z"
       },
       {
-        "author": "errqww",
-        "text": "魔法喵官方telegram频道已经无法访问，可能真的要跑了",
-        "createdAt": "2026-11-29T03:05:48Z"
+        "author": "bestwnh",
+        "text": "补充一点，我以前也用了很久，也觉得挺好的。上一次用就是无法使用，找客户退到余额了，然后过了很久，最近有需要再开回来，然后依然不能用，而且这次是没人管的状态。",
+        "createdAt": "2026-11-19T16:28:18Z"
       },
       {
-        "author": "eryang524",
-        "text": "<img width=\"2441\" height=\"1253\" alt=\"屏幕截图 2026-11-29 084814\" src=\"https://github.com/user-attachments/assets/045160a8-fbeb-4d39-a055-10ce2d0f80d9\" />两天前就这个界面,两天后一点都没改过,很难不怀疑",
-        "createdAt": "2026-11-29T00:56:48Z"
+        "author": "bestwnh",
+        "text": "@limbopro 同样电信，南方，快一个月了，一个都连不上，全部fail，无论是官方的客户端还是自己的quanX和clash。链接重置过，客服问过，半点用都没有，工单一直挂着没人管没人回，在线客户只有机器人，邮件也没人回。这告诉我正常运营？",
+        "createdAt": "2026-11-19T16:26:03Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "补充下，我这边是电信，南方。\n\n> [@jasonfish568](https://github.com/jasonfish568) 别说补偿，我最后开的一个月完全不能用都没人管，第一次的工单还有人关掉（但没解决就关掉了），后面的工单完全不管了。邮件咨询也不回了，付费入口还开着，就是想着多骗一点。\n\n我算是老用户 很久很久以前也推荐过，好用。 1 2年前机场说是关闭新用户注册了，记不大清了，也就没推了。**今年4月全网中转拔线，影响很大，然后就有了这个issue。** \n\n\n目前应该也都是些老用户 老用户转介绍 按理说用的这么久了什么波折都遇到过了应该对彼此有些了解 不至于气性这么大 😑 \n\n感慨",
+        "createdAt": "2026-11-19T15:55:12Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "<img width=\"1170\" height=\"2151\" alt=\"IMG_0752\" src=\"https://github.com/user-attachments/assets/597c9372-e4e1-4b9c-85b7-8916639de48d\" />\n\n最近大半个月(重置周期)我用了120Gb这样，不是主力机场用的少一点。挂着，没太注意。\n\n老用户群说是**完全恢复要等APEC结束后，机房封了，目前缝缝补补先用着**。\n\n以上，是博主个人的使用情况和了解到的信息。",
+        "createdAt": "2026-11-19T15:32:09Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "> [@jasonfish568](https://github.com/jasonfish568) 别说补偿，我最后开的一个月完全不能用都没人管，第一次的工单还有人关掉（但没解决就关掉了），后面的工单完全不管了。邮件咨询也不回了，付费入口还开着，就是想着多骗一点。\n\n<img width=\"1168\" height=\"1272\" alt=\"IMG_0711\" src=\"https://github.com/user-attachments/assets/0bb6b991-e8c2-4583-9017-5305ae4fd2a4\" />\n\n@Jackietiger0320 知道是什么情况吗😳 ，这里有1个用户说他一个多月用不了了，说是跑路了  你这边有在使用吗？",
+        "createdAt": "2026-11-19T15:13:33Z"
+      },
+      {
+        "author": "bestwnh",
+        "text": "@jasonfish568 别说补偿，我最后开的一个月完全不能用都没人管，第一次的工单还有人关掉（但没解决就关掉了），后面的工单完全不管了。邮件咨询也不回了，付费入口还开着，就是想着多骗一点。",
+        "createdAt": "2026-11-19T14:42:18Z"
+      },
+      {
+        "author": "jasonfish568",
+        "text": "到最后都没给补偿，垃圾",
+        "createdAt": "2026-11-19T09:52:02Z"
+      },
+      {
+        "author": "bestwnh",
+        "text": "彻底跑路了。差不多一个月用不了，也没人回复。",
+        "createdAt": "2026-11-19T05:28:35Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "> 半个月前开始就非常慢 后来发现用他自己家的客户端就能满速 用v2和clash就慢死 读个网页都得卡 发工单问一个多星期了也没解决 难评 他不跑我都想跑了\n\n用客户端的话可以恢复到以前的速度。",
+        "createdAt": "2026-07-31T02:10:16Z"
+      },
+      {
+        "author": "jasonfish568",
+        "text": "> 半个月前开始就非常慢 后来发现用他自己家的客户端就能满速 用v2和clash就慢死 读个网页都得卡 发工单问一个多星期了也没解决 难评 他不跑我都想跑了\n\n我不敢用他家的客户端，不想装莫名其妙的软件啊。真的准备跑了",
+        "createdAt": "2026-07-30T18:57:11Z"
+      },
+      {
+        "author": "weeww1",
+        "text": "半个月前开始就非常慢 \n后来发现用他自己家的客户端就能满速 用v2和clash就慢死 读个网页都得卡 \n发工单问一个多星期了也没解决 难评 他不跑我都想跑了",
+        "createdAt": "2026-07-30T15:53:32Z"
+      },
+      {
+        "author": "jasonfish568",
+        "text": "该机场在此之后承诺的补偿一直没有兑现，去追问就说事情还没结束就一直不给。\n连接速度超级慢，延迟超高。可以拉黑了，垃圾",
+        "createdAt": "2026-07-30T08:09:45Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "![Image](https://github.com/user-attachments/assets/155df33c-d5e7-47db-9cee-4ad6220f7fd1)\n\n**一些当前确信的情报：**包括但不限于知名奶昔机场（见图）；目前**几乎全部中转机场**都受上游拔线影响陷入高度不稳定状态，或已无线路可用；暂无法确定通报拔线是否会长期持续乃至“变本加厉”，在一切未完全恢复如初之前，购买任何机场，务必**仅月付**；备好备用机场，避免完全掉线；",
+        "createdAt": "2026-04-11T10:17:07Z"
       }
     ]
   },
   {
-    "id": 420,
-    "issueNumber": 420,
+    "id": 243,
+    "issueNumber": 243,
     "source": "upstream",
     "repository": "limbopro/Paolujichang",
-    "title": "[机场跑路/风险反馈]：U1S1，Linux客户端完全无法使用",
+    "title": "[机场跑路/预警] ByWave",
     "state": "OPEN",
-    "url": "https://github.com/limbopro/Paolujichang/issues/420",
-    "createdAt": "2026-12-10T04:59:55Z",
-    "updatedAt": "2026-12-22T12:28:37Z",
-    "riskLevel": "warning",
+    "url": "https://github.com/limbopro/Paolujichang/issues/243",
+    "createdAt": "2026-05-22T12:31:16Z",
+    "updatedAt": "2026-12-23T03:49:01Z",
+    "riskLevel": "high",
     "labels": [
       {
-        "name": "观察中 👀",
-        "color": "5750e0"
+        "name": "预警",
+        "color": "d93f0b"
       }
     ],
-    "summary": "【机场】u1s1 · 【现状】无法使用 · 【不可用】全天天 · 【补充】官方不让用clash订阅，必须用他们的客户端，结果他们的linux客户端根本就用不了 - 🏷️ ： u1s1 🔗 ： https://u1s1.fazuttt.co/#/dashboard 🔄 ： 客户端无法使用 ⏳ ：因无法使用未使用 💰 ：一个月 📖 ： 无法使用 📊 ： 无法使用 🕐 ：未知 ⏱️ ： 未知 ",
-    "body": "🏷️ **机场名称**：  u1s1\n🔗 **机场网址**：  https://u1s1.fazuttt.co/#/dashboard\n🔄 **机场状态**：  客户端无法使用\n⏳ **已使用时长**：因无法使用未使用\n💰 **近期续费套餐时长**：一个月\n📖 **机场此前使用体验**：  无法使用\n📊 **机场当前使用体验**：  无法使用\n🕐 **异常开始时间**：未知\n⏱️ **近期不可用情况起止时间**：  未知\n📅 **1周内的不可用天数**：  全天\n📞 **是否能够与机场方取得联系**：能\n💬 **机场方是否有回应**：有\n📝 **机场方给出的原因或说明**：未回应\n📡 **所使用的运营商**：未知\n💻 **所使用的客户端**：  他们给的客户端\n📌 **其他细节补充**：\n\n官方不让用clash订阅，必须用他们的客户端，结果他们的linux客户端根本就用不了\n\n还得我自己手动引用系统库才能使用\n\nkefei@archlinux ~/下载/dist ❯ ./u1s1cloud-2.2.3-linux-amd64.AppImage 13:32 ./u1s1cloud: usr/lib/libstdc++.so.6: version `GLIBCXX_3.4.30&amp;apos; not found (required by /usr/lib/libicuuc.so.78)\nkefei@archlinux ~/下载/dist ❯ strings /usr/lib/libstdc++.so.6 | grep GLIBCXX_3.4.30 13:32 GLIBCXX_3.4.30\nkefei@archlinux ~/下载/dist ❯ LD_PRELOAD=/usr/lib/libstdc++.so.6 ./u1s1cloud-2.2.3-linux-amd64.AppImage 13:33 Gdk-Message: 13:33:26.843: Unable to load from the cursor theme\n\n结果加速根本没效果加速了个滚木\n\n我去问客服，客服每次还没解决我的问题就关闭工单了\n\n<img width=\"1016\" height=\"1021\" alt=\"屏幕截图_20261210_125607\" src=\"https://github.com/user-attachments/assets/489bbbae-ce12-421b-b418-a4bafa96c6ec\" />\n\n<img width=\"948\" height=\"435\" alt=\"屏幕截图_20261210_125616\" src=\"https://github.com/user-attachments/assets/ac059222-baf4-459f-8564-df0a63898cb6\" />\n\n我用支付宝支付的，我在支付宝上找到他们联系方式也不回我，退款完全没地方退",
-    "commentCount": 6,
+    "summary": "【机场】Bywave · 【不可用】7天天 - 机场名称：Bywave 机场网址：https://u.bws.lol 机场状态：节点全部失效超过1个月，大概率已跑路 已使用时长：3年 近期续费套餐时长：1年 能否与机场方取的联系：TG无响应，官网只有机器人回复 不可用情况起止时间：202",
+    "body": "机场名称：Bywave\n机场网址：https://u.bws.lol\n机场状态：节点全部失效超过1个月，大概率已跑路\n已使用时长：3年\n近期续费套餐时长：1年\n能否与机场方取的联系：TG无响应，官网只有机器人回复\n不可用情况起止时间：2026.03.01\n1周内的不可用天数：7天\n\n其他补充：\n\n25年下半年起断连频率逐步增加，26年3月起可用节点逐步减少，4月起机场基本处于不可用状态\nemby站所有资源全挂，官网只剩机器人客服，TG无人响应\n\n**其他补充**：",
+    "commentCount": 55,
     "reactionCount": 0,
     "latestComments": [
       {
-        "author": "shshshanks",
-        "text": "完全无法登录，在官网提工单也没有回复",
-        "createdAt": "2026-12-17T12:16:24Z"
+        "author": "maxfong",
+        "text": "> 官网打不开了\n\n挂代理可以打开的，快到期了，也不续费了",
+        "createdAt": "2026-12-23T03:46:50Z"
       },
       {
-        "author": "kikiyimomo",
-        "text": "> 现在他们的官网都炸了彻底打不开，节点也全部timeout，我都发不了工单现在，如果能够发工单的友友可以工单反馈一下\n\n12月13日开始就开始无法登录客户端了，开了工单问了下说是服务器被攻击了",
-        "createdAt": "2026-12-14T09:24:01Z"
+        "author": "spoon-lz",
+        "text": "官网打不开了",
+        "createdAt": "2026-12-23T03:23:56Z"
       },
       {
-        "author": "TheMatrixSpace",
-        "text": "两周前我这边节点就全部显示timeout了，发工单找客服均回复刷新节点，但是刷新节点后仍然是timeout。且官网无法使用clash，要求使用专门软件Nextin，",
-        "createdAt": "2026-12-13T15:12:45Z"
+        "author": "Neil-2322",
+        "text": "> 30\\. `由于近期开会因素，导致服务器波动，正在现在更换服务器IP，请稍后 为了应对类似问题，我们开启了 订阅时效，现在导入/更新订阅需要先在官网打开订阅开关，开启后订阅时效为 5分钟 ， 5分钟内可导入订阅。 订阅开关关闭后，已经导入的节点不受影响 请更新订阅获取最新节点连接`\n>      用不了，去联系机器人发的这个，问就是不可抗力因素，反正其他机场都能用，就他这一家今年都不稳定\n\n我试过按照他的要求导入了更新的订阅，也看到五分钟时效了，但是新导入的订阅，还是不行。我真是服了",
+        "createdAt": "2026-11-02T08:13:35Z"
       },
       {
-        "author": "Karisgrahh123",
-        "text": "现在他们的官网都炸了彻底打不开，节点也全部timeout，我都发不了工单现在，如果能够发工单的友友可以工单反馈一下",
-        "createdAt": "2026-12-13T14:35:04Z"
+        "author": "shall1we",
+        "text": "草了，我真特么服，用校园网就不行，其他网络就还能看看延迟也大，其他vpn在校园网下就可以，都耽误看黄推了，到期就换别的，不过bywave之前是又便宜又好用，有个100多200G一年的套餐",
+        "createdAt": "2026-11-02T08:06:49Z"
       },
       {
-        "author": "TATyKeFei",
-        "text": "> 买的时候有说不支持订阅吗\n\n他们公告有写但没写时间日期，但下面推荐客户端又写支持clash，我还以为这当时严打时期的公告忘改了\n\n<img width=\"1438\" height=\"749\" alt=\"图片\" src=\"https://github.com/user-attachments/assets/bd356b12-2570-43a0-9bbb-9c9bdeec78ed\" />\n\n但是他们客户端卵用没有，啥网站都上不了，客服也不帮忙\n\n<img width=\"1785\" height=\"1181\" alt=\"屏幕截图_20261210_143433\" src=\"https://github.com/user-attachments/assets/170643b4-30c7-4fc6-8d82-e63522edd699\" />",
-        "createdAt": "2026-12-10T06:40:04Z"
+        "author": "maxfong",
+        "text": "`由于近期开会因素，导致服务器波动，正在现在更换服务器IP，请稍后\n为了应对类似问题，我们开启了 订阅时效，现在导入/更新订阅需要先在官网打开订阅开关，开启后订阅时效为 5分钟 ， 5分钟内可导入订阅。\n订阅开关关闭后，已经导入的节点不受影响\n请更新订阅获取最新节点连接`\n\n用不了，去联系机器人发的这个，问就是不可抗力因素，反正其他机场都能用，就他这一家今年都不稳定",
+        "createdAt": "2026-11-02T03:27:51Z"
       },
       {
-        "author": "limbopro",
-        "text": "买的时候有说不支持订阅吗",
-        "createdAt": "2026-12-10T06:17:10Z"
-      }
-    ]
-  },
-  {
-    "id": 376,
-    "issueNumber": 376,
-    "source": "upstream",
-    "repository": "limbopro/Paolujichang",
-    "title": "[机场跑路/风险反馈]：狗狗加速，待观察",
-    "state": "OPEN",
-    "url": "https://github.com/limbopro/Paolujichang/issues/376",
-    "createdAt": "2026-11-03T05:53:29Z",
-    "updatedAt": "2026-12-22T12:01:16Z",
-    "riskLevel": "warning",
-    "labels": [
-      {
-        "name": "观察中 👀",
-        "color": "5750e0"
-      }
-    ],
-    "summary": "【机场】狗狗加速。 · 【补充】“clash-verge-rev”推荐的机场，原以为会比较稳定，目前看要慎重。 - - ：狗狗加速。 - ：`2026-10-27` 左右。 - ：节点大量超时不可用、不稳定，流量计算模式不透明，感觉偏高，待继续测试。 - ：持续到2026.11.3仍旧每天大量节点超时不可用。 - ：联系过客服，客服表示开会导致，但是会早",
-    "body": "- **机场名称**：狗狗加速。\n- **什么时候开始出现问题**：`2026-10-27` 左右。\n- **具体遇到了什么问题**：节点大量超时不可用、不稳定，流量计算模式不透明，感觉偏高，待继续测试。\n- **持续了多久**：持续到2026.11.3仍旧每天大量节点超时不可用。\n- **是否联系过机场方**：联系过客服，客服表示开会导致，但是会早已开完，仍旧每天大量节点超时。\n- **目前是否已经恢复**：截至2026.11.3尚未恢复。\n- **如果只是个人体验**：“个人体验”。\n- **其他细节补充**：“clash-verge-rev”推荐的机场，原以为会比较稳定，目前看要慎重。",
-    "commentCount": 6,
-    "reactionCount": 0,
-    "latestComments": [
-      {
-        "author": "what0o0",
-        "text": "覆写DNS的时候要把狗狗加速的DNS加上去，不然就会大量了节点超时，我之前也以为是机场是不是跑路了。还特定买了个备用的机场。",
-        "createdAt": "2026-12-22T12:01:16Z"
+        "author": "Neil-2322",
+        "text": "大家还能用吗？我的也不行了",
+        "createdAt": "2026-11-02T03:16:17Z"
       },
       {
-        "author": "yundaxu",
-        "text": "哦豁，我也充了一年的，一个月就连不上了，下载官方app，也连不上，其它机场都没事，刚连不上时还能进官网，找客服显示是红岸云的客服，现在官网不知道扔哪去了，找不到网址了，不知死活，也是看clash-verge-rev推荐买的",
-        "createdAt": "2026-12-14T16:22:23Z"
+        "author": "taogashi",
+        "text": "全挂\n\n<img width=\"731\" height=\"592\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/20ca6345-ffd7-4de6-9bf3-1591b4d0f999\" />",
+        "createdAt": "2026-10-29T07:15:37Z"
       },
       {
-        "author": "antipro",
-        "text": "我现在用着是正常的",
-        "createdAt": "2026-11-13T08:21:44Z"
+        "author": "2601940602",
+        "text": "真拉胯，动不动就连不上",
+        "createdAt": "2026-08-13T11:44:45Z"
       },
       {
-        "author": "moranno",
-        "text": "一切正常",
-        "createdAt": "2026-11-12T09:01:45Z"
+        "author": "maxfong",
+        "text": "> <img alt=\"Image\" width=\"440\" height=\"246\" src=\"https://private-user-images.githubusercontent.com/31914597/630306294-07a1effb-d974-4051-9d45-97d6e63257f9.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU3MjEzNzMsIm5iZiI6MTc4NTcyMTA3MywicGF0aCI6Ii8zMTkxNDU5Ny82MzAzMDYyOTQtMDdhMWVmZmItZDk3NC00MDUxLTlkNDUtOTdkNmU2MzI1N2Y5LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODAzVDAxMzc1M1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTA3NmQwMGZiZjExNzE2ZTdhZTVjZjE1MDFlMjNkYTFiMDBjYzVlMTVhNWYwMzNiZDk4ZGQzNWY5NDQ1OTk2NzAmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.IHB8Xi0MsVKl-0mthUM--MRj99TGnFoHHBgCNL2Lvr0\"> 停摆了一个多月就给一个流量重置，表示以后不会续订了\n\n优惠码 续费还没有用，只有新买套餐才有用。。。",
+        "createdAt": "2026-08-03T01:40:03Z"
       },
       {
-        "author": "square61",
-        "text": "我也是，还冲了一年的",
-        "createdAt": "2026-11-03T13:17:43Z"
+        "author": "Neil-2322",
+        "text": "> <img alt=\"Image\" width=\"440\" height=\"246\" src=\"https://private-user-images.githubusercontent.com/31914597/630306294-07a1effb-d974-4051-9d45-97d6e63257f9.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU3MjAzNzAsIm5iZiI6MTc4NTcyMDA3MCwicGF0aCI6Ii8zMTkxNDU5Ny82MzAzMDYyOTQtMDdhMWVmZmItZDk3NC00MDUxLTlkNDUtOTdkNmU2MzI1N2Y5LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODAzVDAxMjExMFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWIyMzRlMjFlMTIwMDQ4YTIyZGU3MDA2ZWFlMWNjNjg2ZTZjZWJhMjAwMWZmMjEwNDBjZGJkYTAxZTM5M2RjMjImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.3gge41TeoGdh0P8OaPvbzlTf1Z8agEs_t30rSUomF1A\"> 停摆了一个多月就给一个流量重置，表示以后不会续订了\n\n省吃俭用，不舍得用，最后被一把磨平，重新开始。。。太过日子了，真的很不好T.T",
+        "createdAt": "2026-08-03T01:25:19Z"
       },
       {
-        "author": "limbopro",
-        "text": "建议至 https://github.com/clash-verge-rev/clash-verge-rev/issues 提issue ，问问怎么回事",
-        "createdAt": "2026-11-03T06:21:25Z"
-      }
-    ]
-  },
-  {
-    "id": 428,
-    "issueNumber": 428,
-    "source": "upstream",
-    "repository": "limbopro/Paolujichang",
-    "title": "[机场跑路/风险反馈]：闪电鼠机场疑似跑路（12月17日左右官网恢复访问 但是还是存在timeout情况）",
-    "state": "OPEN",
-    "url": "https://github.com/limbopro/Paolujichang/issues/428",
-    "createdAt": "2026-12-15T02:02:03Z",
-    "updatedAt": "2026-12-22T11:38:35Z",
-    "riskLevel": "warning",
-    "labels": [
-      {
-        "name": "观察中 👀",
-        "color": "5750e0"
-      }
-    ],
-    "summary": "【机场】闪电鼠 · 【现状】所有接口包括官网接口502（12月17日左右官网恢复访问 但是还是存在timeout情况） · 【补充】14号开始无法使用客户端，然后官网所有接口502，找官网网页客服也没人回复（官网恢复后有回复）",
-    "body": "🏷️ **机场名称**：  闪电鼠\n🔗 **机场网址**：  https://vip.shandianshu.net/\n🔄 **机场状态**：服务暂不可用\n⏳ **已使用时长**：2月\n💰 **近期续费套餐时长**：1年\n📖 **机场此前使用体验**：  频繁timeout \n📊 **机场当前使用体验**：  所有接口包括官网接口502（12月17日左右官网恢复访问 但是还是存在timeout情况）\n🕐 **异常开始时间**：2026-12-14\n⏱️ **近期不可用情况起止时间**：2026-12-14  \n📅 **1周内的不可用天数**：  \n📞 **是否能够与机场方取得联系**：联系上了\n💬 **机场方是否有回应**：无\n📝 **机场方给出的原因或说明**：无\n📡 **所使用的运营商**：电信\n💻 **所使用的客户端**： 闪电鼠自研\n📌 **其他细节补充**：14号开始无法使用客户端，然后官网所有接口502，找官网网页客服也没人回复（官网恢复后有回复）",
-    "commentCount": 2,
-    "reactionCount": 0,
-    "latestComments": [
-      {
-        "author": "Bigbeardz",
-        "text": "> 现在如何了？\n\n恢复了 但是不稳定 时断时联",
-        "createdAt": "2026-12-22T11:35:41Z"
+        "author": "2601940602",
+        "text": "<img width=\"440\" height=\"246\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/07a1effb-d974-4051-9d45-97d6e63257f9\" />\n停摆了一个多月就给一个流量重置，表示以后不会续订了",
+        "createdAt": "2026-08-03T01:18:40Z"
       },
       {
-        "author": "limbopro",
-        "text": "现在如何了？",
-        "createdAt": "2026-12-21T16:21:49Z"
+        "author": "aswdxfr",
+        "text": "跑路了吧，把我余额清零，工单也删掉，客服没人回",
+        "createdAt": "2026-07-09T09:17:40Z"
+      },
+      {
+        "author": "CommanderXL",
+        "text": "@shall1we really？  是不是这几天打击的力度小了？  我用的其他的梯子这几天还是比较稳的。",
+        "createdAt": "2026-07-07T12:52:02Z"
+      },
+      {
+        "author": "shall1we",
+        "text": "可以了，今晚节点陆续交付，已经能刷新出延迟了",
+        "createdAt": "2026-07-07T12:45:12Z"
+      },
+      {
+        "author": "biansjie",
+        "text": "没完全跑路，机器人还在汇报进展\n\n<img width=\"578\" height=\"242\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/aac133e3-118a-4bf1-aad6-5fccc076a0d6\" />",
+        "createdAt": "2026-07-07T09:06:01Z"
+      },
+      {
+        "author": "GuoZhibin",
+        "text": "官网打不开了，节点也全部不可用了",
+        "createdAt": "2026-07-06T17:44:18Z"
+      },
+      {
+        "author": "maxfong",
+        "text": "这次是真的跑路了，电报机器人用不了了，以前不管什么情况至少机器人是可以签到的",
+        "createdAt": "2026-07-05T10:21:26Z"
+      },
+      {
+        "author": "Neil-2322",
+        "text": "官网能打开了，但是订阅还是不行",
+        "createdAt": "2026-06-29T01:26:22Z"
+      },
+      {
+        "author": "whk6688",
+        "text": "还是不行 怎么办呢",
+        "createdAt": "2026-06-29T01:17:57Z"
+      },
+      {
+        "author": "trinight",
+        "text": "一直上不去",
+        "createdAt": "2026-06-28T01:01:36Z"
+      },
+      {
+        "author": "asphodelus092",
+        "text": "目前奶昔可以稳定使用，已测试将近一个月，缺点是价格贵",
+        "createdAt": "2026-06-27T18:23:40Z"
+      },
+      {
+        "author": "juedobbihoo-dotcom",
+        "text": "官网突然又能打开了……",
+        "createdAt": "2026-06-27T01:52:56Z"
+      },
+      {
+        "author": "EdaDuan",
+        "text": "官网打不开，目前找不到更好用的了",
+        "createdAt": "2026-06-26T08:21:59Z"
+      },
+      {
+        "author": "1900494242",
+        "text": "彻底跑路了GG",
+        "createdAt": "2026-06-26T05:59:07Z"
+      },
+      {
+        "author": "momizao",
+        "text": "> 怎么又不能用了🙁\n\n官网也进不去",
+        "createdAt": "2026-06-25T12:26:11Z"
+      },
+      {
+        "author": "momizao",
+        "text": "怎么又不能用了🙁",
+        "createdAt": "2026-06-25T12:23:49Z"
+      },
+      {
+        "author": "Neil-2322",
+        "text": "> 又宕机了，上游故障，寻找新服务器。。。。真的服了\n\n最近其他家好像炸的也比较多，我看其他家也不好使了 T.T",
+        "createdAt": "2026-06-25T07:46:51Z"
+      },
+      {
+        "author": "shall1we",
+        "text": "又宕机了，上游故障，寻找新服务器。。。。真的服了",
+        "createdAt": "2026-06-25T07:40:14Z"
+      },
+      {
+        "author": "Neil-2322",
+        "text": "> [@Neil-2322](https://github.com/Neil-2322) 目前是不是不能用 ClashX 客户端，只能用 FIClash？\n\n很奇怪的是fl clash 我用不了，换成clash meta for Android可以了",
+        "createdAt": "2026-06-17T10:09:42Z"
+      },
+      {
+        "author": "Neil-2322",
+        "text": "> [@Neil-2322](https://github.com/Neil-2322) 目前是不是不能用 ClashX 客户端，只能用 FIClash？\n\n我现在用的是clash meta for Android，目前可用…",
+        "createdAt": "2026-06-17T10:08:31Z"
+      },
+      {
+        "author": "shall1we",
+        "text": "> [@Neil-2322](https://github.com/Neil-2322) 目前是不是不能用 ClashX 客户端，只能用 FIClash？\n\nclashX已经不支持了，得换Fclash或者它自己的app",
+        "createdAt": "2026-06-17T07:42:31Z"
+      },
+      {
+        "author": "shall1we",
+        "text": "你们有没有突然出现节点不可用，chatgpt显示需要关闭VPN，但谷歌都可以打开，我不知道是不是校园网的问题",
+        "createdAt": "2026-06-17T07:41:35Z"
+      },
+      {
+        "author": "yuhongwei380",
+        "text": "已测试，clashmi yml正常可以 拉到节点",
+        "createdAt": "2026-06-17T07:01:44Z"
+      },
+      {
+        "author": "CommanderXL",
+        "text": "@Neil-2322 目前是不是不能用 ClashX 客户端，只能用 FIClash？",
+        "createdAt": "2026-06-17T06:56:28Z"
+      },
+      {
+        "author": "Neil-2322",
+        "text": "> 可以了恢复了6.17，不知道这次有没有补偿\n\n感谢提醒，我的也恢复了…一开始客服提示还使用FLCLASH，于是我就换了，但是使用FLCLASH打不开谷歌。\n现在我又换回了Clash Meta，又可以使用了…😂",
+        "createdAt": "2026-06-17T03:45:20Z"
+      },
+      {
+        "author": "shall1we",
+        "text": "可以了恢复了6.17，不知道这次有没有补偿",
+        "createdAt": "2026-06-17T03:11:47Z"
+      },
+      {
+        "author": "maxfong",
+        "text": "> 更新最新状态，6月8号下午开始，所有节点全挂，官方说法是等上游回复，目前是失联状态，且订阅地址的域名疑似过期，极大概率跑路。近期不管买哪家的梯子，建议都只买一个月，没有哪家是保证稳定的，随时都有跑路的风险\n\n看订阅域名续了一年，客服回复每天都带上新日期，但是工单没人处理了",
+        "createdAt": "2026-06-14T09:19:52Z"
+      },
+      {
+        "author": "asphodelus092",
+        "text": "更新最新状态，6月8号下午开始，所有节点全挂，官方说法是等上游回复，目前是失联状态，且订阅地址的域名疑似过期，极大概率跑路。近期不管买哪家的梯子，建议都只买一个月，没有哪家是保证稳定的，随时都有跑路的风险",
+        "createdAt": "2026-06-13T18:04:10Z"
+      },
+      {
+        "author": "asphodelus092",
+        "text": "> > > > tg群我看全是广告 我是不是加错了\n> > > > 获取 Outlook for iOShttps://aka.ms/o0ukef\n> > > > […](#)\n> > > \n> > > \n> > > 那你肯定是加错了，https://t.me/bywavego\n> > \n> > \n> > hello, 为什么我官网复制的订阅链接在 clash verge 中无法导入订阅，显示超时\n> > <img alt=\"Image\" width=\"347\" height=\"313\" src=\"https://private-user-images.githubusercontent.com/44232619/605228051-ed17dab1-fc71-4bf7-a7b8-d604dc84f06b.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODEzNzM4MzEsIm5iZiI6MTc4MTM3MzUzMSwicGF0aCI6Ii80NDIzMjYxOS82MDUyMjgwNTEtZWQxN2RhYjEtZmM3MS00YmY3LWE3YjgtZDYwNGRjODRmMDZiLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA2MTMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwNjEzVDE3NTg1MVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTNmY2RjMjdmYmUxNDY5NWNlYTE0M2YzYWJmNzlkN2U0MTFiYTYxY2JlNGZiMDQ5MzAwYjhjZTNmODNmNzlkMmQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.D15yRx7wfwBs-6cyva6y3j9_FthPwV81SfpVvTOqUOI\">\n> \n> 一样的，节点加载不出来\n\n刚更新完可以导入的，但是要开着别的梯子才能把节点信息都拉下来，本周一8号下午开始，所有节点全挂，说是等上游回复，目前是失联状态",
+        "createdAt": "2026-06-13T18:01:17Z"
+      },
+      {
+        "author": "asphodelus092",
+        "text": "> > > tg群我看全是广告 我是不是加错了\n> > > 获取 Outlook for iOShttps://aka.ms/o0ukef\n> > > […](#)\n> > \n> > \n> > 那你肯定是加错了，https://t.me/bywavego\n> \n> hello, 为什么我官网复制的订阅链接在 clash verge 中无法导入订阅，显示超时\n> \n> <img alt=\"Image\" width=\"347\" height=\"313\" src=\"https://private-user-images.githubusercontent.com/44232619/605228051-ed17dab1-fc71-4bf7-a7b8-d604dc84f06b.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODEzNzM4MzEsIm5iZiI6MTc4MTM3MzUzMSwicGF0aCI6Ii80NDIzMjYxOS82MDUyMjgwNTEtZWQxN2RhYjEtZmM3MS00YmY3LWE3YjgtZDYwNGRjODRmMDZiLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA2MTMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwNjEzVDE3NTg1MVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTNmY2RjMjdmYmUxNDY5NWNlYTE0M2YzYWJmNzlkN2U0MTFiYTYxY2JlNGZiMDQ5MzAwYjhjZTNmODNmNzlkMmQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.D15yRx7wfwBs-6cyva6y3j9_FthPwV81SfpVvTOqUOI\">\n\n刚更新完可以导入的，但是要开着别的梯子才能把节点信息都拉下来，本周一8号下午开始，所有节点全挂，说是等上游回复，目前是失联状态",
+        "createdAt": "2026-06-13T18:01:09Z"
+      },
+      {
+        "author": "SheldonNico",
+        "text": "> > > tg群我看全是广告 我是不是加错了\n> > > 获取 Outlook for iOShttps://aka.ms/o0ukef\n> > > […](#)\n> > \n> > \n> > 那你肯定是加错了，https://t.me/bywavego\n> \n> hello, 为什么我官网复制的订阅链接在 clash verge 中无法导入订阅，显示超时\n> <img alt=\"Image\" width=\"347\" height=\"313\" src=\"https://private-user-images.githubusercontent.com/44232619/605228051-ed17dab1-fc71-4bf7-a7b8-d604dc84f06b.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODEzMDczMTcsIm5iZiI6MTc4MTMwNzAxNywicGF0aCI6Ii80NDIzMjYxOS82MDUyMjgwNTEtZWQxN2RhYjEtZmM3MS00YmY3LWE3YjgtZDYwNGRjODRmMDZiLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA2MTIlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwNjEyVDIzMzAxN1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWFjYWRlMzA3NzY1NDgyOGVhYzE0NjQ4ZjlhZGZiZTNhYjY0NWUwYmExMTRjNzAyNTIxYTRjZGQ5Mjk4YTMxYWUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.53MllqUoSlr5-yTDtPJN7nDeLHmMqP1TwzE7q0NjhWU\">\n\n可能是因为更新的时候不能走代理，不过没用，现在所有节点都是挂的\n<img width=\"1461\" height=\"1466\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/8ea709e5-c1e2-4347-88b8-2821d72cea2a\" />",
+        "createdAt": "2026-06-12T23:34:09Z"
+      },
+      {
+        "author": "Neil-2322",
+        "text": "> > > 不掉线的时候真的快，掉线的时间真的久\n> > \n> > \n> > 他家是不是去年也掉过，不会要跑路吧，我充了一年啊。。。哭死\n> \n> 去年确实有大概一个月时间掉过，然后又能用了，所以当时冲了半年，今年已经转便宜机场+vps分流 ai了\n\n我就比较毁了，我四月一号买了一年的，之前用了三个月月付，感觉很不错，省心，网速也快。\n但是连着三个月，每个月月付30太贵了，感觉没啥问题，就整了一个200G包一年的套餐。我才用了3个G。\n我朋友更惨，后面看我用着不错，也买同样的套餐。他的才用了500M。。。。",
+        "createdAt": "2026-06-11T07:03:11Z"
+      },
+      {
+        "author": "yuhongwei380",
+        "text": "> > 不掉线的时候真的快，掉线的时间真的久\n> \n> 他家是不是去年也掉过，不会要跑路吧，我充了一年啊。。。哭死\n\n去年确实有大概一个月时间掉过，然后又能用了，所以当时冲了半年，今年已经转便宜机场+vps分流 ai了",
+        "createdAt": "2026-06-11T06:56:47Z"
+      },
+      {
+        "author": "yuhongwei380",
+        "text": "这两周持续不可用状态，上次发公告说是切anytls，切之前还勉强能用，切之后就几乎不可用，工单无人回，网页客服说上游回复，然后不再支持V2RAYN等客户端，按照给的链接下载[FlClash](https://github.com/chen08209/FlClash) 也是无法导入的；更换订阅链接，故障依旧，还好只剩3个月了....",
+        "createdAt": "2026-06-11T06:55:58Z"
+      },
+      {
+        "author": "Neil-2322",
+        "text": "> 不掉线的时候真的快，掉线的时间真的久\n\n他家是不是去年也掉过，不会要跑路吧，我充了一年啊。。。哭死",
+        "createdAt": "2026-06-11T00:33:57Z"
+      },
+      {
+        "author": "ForeverSkys",
+        "text": "我也是，说是8号开始什么上游维护，真的烦",
+        "createdAt": "2026-06-10T15:17:23Z"
+      },
+      {
+        "author": "Erimya",
+        "text": "> > > > tg群我看全是广告 我是不是加错了\n> > > > 获取 Outlook for iOShttps://aka.ms/o0ukef\n> > > > […](#)\n> > > \n> > > \n> > > 那你肯定是加错了，https://t.me/bywavego\n> > \n> > \n> > hello, 为什么我官网复制的订阅链接在 clash verge 中无法导入订阅，显示超时\n> > <img alt=\"Image\" width=\"347\" height=\"313\" src=\"https://private-user-images.githubusercontent.com/44232619/605228051-ed17dab1-fc71-4bf7-a7b8-d604dc84f06b.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODEwODQxOTUsIm5iZiI6MTc4MTA4Mzg5NSwicGF0aCI6Ii80NDIzMjYxOS82MDUyMjgwNTEtZWQxN2RhYjEtZmM3MS00YmY3LWE3YjgtZDYwNGRjODRmMDZiLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA2MTAlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwNjEwVDA5MzEzNVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWM3Y2IwMmM4NzgxMmYwYWFkNjlkZWM5N2I0NDU4NWUyNzM2ZWQ2ZjM2ODdhZWU1YWY0NmUyMTE0YWQ2ZGFlNWQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.9zrEEf4iTYQrnJbiksiEpd-wHxTyx75EqREBVkiQ-LM\">\n> \n> 一样的，节点加载不出来\n\n两天了，问客服也只有机器人回复",
+        "createdAt": "2026-06-10T10:48:37Z"
+      },
+      {
+        "author": "oypl0603",
+        "text": "> > > tg群我看全是广告 我是不是加错了\n> > > 获取 Outlook for iOShttps://aka.ms/o0ukef\n> > > […](#)\n> > \n> > 那你肯定是加错了，https://t.me/bywavego\n> \n> hello, 为什么我官网复制的订阅链接在 clash verge 中无法导入订阅，显示超时\n> \n> <img width=\"347\" height=\"313\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/ed17dab1-fc71-4bf7-a7b8-d604dc84f06b\" />\n\n一样的，节点加载不出来",
+        "createdAt": "2026-06-10T00:31:21Z"
+      },
+      {
+        "author": "modaye",
+        "text": "> > tg群我看全是广告 我是不是加错了\n> > 获取 Outlook for iOShttps://aka.ms/o0ukef\n> > […](#)\n> \n> 那你肯定是加错了，https://t.me/bywavego\n\nhello, 为什么我官网复制的订阅链接在 clash verge 中无法导入订阅，显示超时\n\n<img width=\"347\" height=\"313\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/ed17dab1-fc71-4bf7-a7b8-d604dc84f06b\" />",
+        "createdAt": "2026-06-09T16:02:45Z"
+      },
+      {
+        "author": "asphodelus092",
+        "text": "> tg群我看全是广告 我是不是加错了\n> \n> 获取 Outlook for iOS<https://aka.ms/o0ukef>\n> […](#)\n\n那你肯定是加错了，https://t.me/bywavego",
+        "createdAt": "2026-06-08T17:40:43Z"
+      },
+      {
+        "author": "ckfrank",
+        "text": "tg群我看全是广告 我是不是加错了\n\n获取 Outlook for iOS<https://aka.ms/o0ukef>\n________________________________\n发件人: asphodelus092 ***@***.***>\n发送时间: Saturday, June 6, 2026 11:25:43 PM\n收件人: limbopro/Paolujichang ***@***.***>\n抄送: Frank ***@***.***>; Comment ***@***.***>\n主题: Re: [limbopro/Paolujichang] [机场跑路/预警] ByWave (Issue #243)\n\n[https://avatars.githubusercontent.com/u/45352461?s=20&v=4]asphodelus092 left a comment (limbopro/Paolujichang#243)<https://github.com/limbopro/Paolujichang/issues/243#issuecomment-4639418312>\n\n目前TG群通知协议由ss转anytls，大部分节点恢复到可用状态，但速度依然没有完全恢复\n老的clash客户端已不支持，需要换成Clash Verge\n\n―\nReply to this email directly, view it on GitHub<https://github.com/limbopro/Paolujichang/issues/243?email_source=notifications&email_token=AET2LNRCUJJSBZTO57VTLMD46QZXPA5CNFSNUABFM5UWIORPF5TWS5BNNB2WEL2JONZXKZKDN5WW2ZLOOQXTINRTHE2DCOBTGEZKM4TFMFZW63VHMNXW23LFNZ2KKZLWMVXHJLDGN5XXIZLSL5RWY2LDNM#issuecomment-4639418312>, or unsubscribe<https://github.com/notifications/unsubscribe-auth/AET2LNTYEQR447AIEAFSVX346QZXPAVCNFSM6AAAAACZJGHXR2VHI2DSMVQWIX3LMV43OSLTON2WKQ3PNVWWK3TUHM2DMMZZGQYTQMZRGI>.\nTriage notifications, keep track of coding agent tasks and review pull requests on the go with GitHub Mobile for iOS<https://github.com/notifications/mobile/ios/AET2LNQHGJPPHBCAPQT6KUL46QZXPA5CNFSNUABFM5UWIORPF5TWS5BNNB2WEL2JONZXKZKDN5WW2ZLOOQXTINRTHE2DCOBTGEZKM4TFMFZW63VHMNXW23LFNZ2KKZLWMVXHJKTGN5XXIZLSL5UW64Y> and Android<https://github.com/notifications/mobile/android/AET2LNUQJI6WIOKTENHLZ6L46QZXPA5CNFSNUABFM5UWIORPF5TWS5BNNB2WEL2JONZXKZKDN5WW2ZLOOQXTINRTHE2DCOBTGEZKM4TFMFZW63VHMNXW23LFNZ2KKZLWMVXHJLTGN5XXIZLSL5QW4ZDSN5UWI>. Download it today!\nYou are receiving this because you commented.Message ID: ***@***.***>",
+        "createdAt": "2026-06-07T05:29:53Z"
+      },
+      {
+        "author": "asphodelus092",
+        "text": "目前TG群通知协议由ss转anytls，需要重新配置订阅地址\n大部分节点恢复到可用状态，但速度依然没有完全恢复\n老的clash客户端已不支持，需要换成Clash Verge",
+        "createdAt": "2026-06-06T15:25:22Z"
+      },
+      {
+        "author": "HAL-42",
+        "text": "不掉线的时候真的快，掉线的时间真的久",
+        "createdAt": "2026-06-05T08:59:37Z"
+      },
+      {
+        "author": "ckfrank",
+        "text": "前几天炸了，今天又好了，官网一直能上，但是前几天连配置都下载不了，全部掉线；就没有一个更稳定的替代么，他家好的时候延迟又低又快，用过好几家其他的临时替代，能用但是速度不敢恭维",
+        "createdAt": "2026-06-03T16:07:49Z"
+      },
+      {
+        "author": "limuyang2",
+        "text": "亏我这机场我用了好几年",
+        "createdAt": "2026-06-01T07:20:41Z"
       }
     ]
   },
@@ -791,14 +1143,9 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/200",
     "createdAt": "2026-04-08T02:46:17Z",
-    "updatedAt": "2026-12-22T08:45:27Z",
+    "updatedAt": "2026-12-23T03:16:09Z",
     "riskLevel": "high",
-    "labels": [
-      {
-        "name": "预警",
-        "color": "d93f0b"
-      }
-    ],
+    "labels": [],
     "summary": "【机场】FAST-LINK · 【不可用】4天天 - ：FAST-LINK ：https://flaff9_cc.fastlink.pro/user## ：服务暂不可用 ：2年 ：1季度 ：否（已经有2天未有人回复） ：03.25.2026-04.08.2026（如08.15-08.29.20",
     "body": "**机场名称**：FAST-LINK\n**机场网址**：https://flaff9_cc.fastlink.pro/user##\n**机场状态**：服务暂不可用\n**已使用时长**：2年\n**近期续费套餐时长**：1季度\n**能否与机场方取的联系**：否（已经有2天未有人回复）\n**不可用情况起止时间**：03.25.2026-04.08.2026（如08.15-08.29.2024）\n**1周内的不可用天数**：4天\n\n**其他补充**：\n\n我是一个使用Fastlink接近2年的老用户，最近一次的套餐是买的半年套餐。1年前，我觉得机场非常稳定，而且速度很快，我也向我周围的同学推荐，目前至少5个人都是我推荐过来买的fastlink机场，我很感谢他们的信任，我的佣金已经超过20。\n然而，近1个月以来，我们使用FASTLINK机场遇到了很多问题：\n1.在2026年4月7日，机场勉强还能使用，经常爆红；\n2.在2026年4月8日，机场订阅链接已经失效，已经无法进入youtube和github等网站，反复刷新没有用；\n3.找客服退款，解决问题已经有2天没人回复。\n到此为止，从我的判断来看，FAST-LINK机场有很高的跑路风险，大家无须相信所谓的“FastLink将在4月2号晚上11点59分 至 4月9号晚上 11点59分，进行维护”，这是在给他们跑路争取时间，请大家尽快找FAST-LINK客服协商退款，准备买FAST-LINK的同学，大家切勿入坑。\n这是我们的聊天记录：\n\n1.描述问题\n<img width=\"735\" height=\"901\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/d42de738-81e4-4914-828d-44bb892fc65c\" />\n\n2.开始扯皮\n\n<img width=\"701\" height=\"591\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/0e8bab3b-9a4e-44ff-b6be-cbc4cc53590d\" />\n\n3.已经不看消息了，客服装死消失\n\n<img width=\"760\" height=\"934\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/04eb8d32-9ecd-4094-b1c5-7b2841e2ab21\" />\n\n<img width=\"710\" height=\"559\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/2d743e0c-6b29-4b10-870a-b06158546c21\" />",
     "commentCount": 142,
@@ -811,7 +1158,7 @@
       },
       {
         "author": "Wonderland6627",
-        "text": "<img width=\"536\" height=\"872\" alt=\"image\" src=\"https://github.com/user-attachments/assets/75218acf-426e-48de-b641-bd9e8309063f\" />\n我用这家机场第三年了 这次刚续费1年 续费生效后就拉不到节点了 问客服就是人机回答 一直让你卸载、重登、换网络环境",
+        "text": "<img width=\"536\" height=\"872\" alt=\"image\" src=\"https://github.com/user-attachments/assets/75218acf-426e-48de-b641-bd9e8309063f\" />\n\n<img width=\"536\" height=\"871\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1ebd597a-ac90-42cf-a962-d6ef02e1db0c\" />\n\n我用这家机场第三年了 这次刚续费1年 续费生效后就拉不到节点了 问客服就是人机回答 一直让你卸载、重登、换网络环境",
         "createdAt": "2026-12-22T06:44:51Z"
       },
       {
@@ -1303,6 +1650,435 @@
         "author": "gezzdn",
         "text": "年费100g的套餐，结果现在只有50g每个月，找客服几天都看不到人回复。tg邮箱各项渠道都没办法联系到人。",
         "createdAt": "2026-04-19T12:57:30Z"
+      }
+    ]
+  },
+  {
+    "id": 296,
+    "issueNumber": 296,
+    "source": "upstream",
+    "repository": "limbopro/Paolujichang",
+    "title": "[机场跑路/预警]极速云机场",
+    "state": "OPEN",
+    "url": "https://github.com/limbopro/Paolujichang/issues/296",
+    "createdAt": "2026-07-21T03:35:02Z",
+    "updatedAt": "2026-12-23T02:26:27Z",
+    "riskLevel": "high",
+    "labels": [
+      {
+        "name": "预警",
+        "color": "d93f0b"
+      }
+    ],
+    "summary": "【机场】极速云 · 【现状】差 · 【不可用】6天天 · 【补充】无法联系客服，且尝试在支付宝申请退款后，商家直接关闭了我的账号，剩余使用时间归0！ - ： 极速云 ： https://905.jsy902.xyz/ ： 20天 ：1年 差，节点大部分不可用，即使连接几乎无法使用 ： 差 ：否 ： ： 6天 ： 联通 ： windows ： 无法联系客服，且尝试在支付宝申请退款后，商家直接关",
+    "body": "**机场名称**：  极速云\n**机场网址**：  https://905.jsy902.xyz/\n**已使用时长**：  20天\n**近期续费套餐时长**：1年\n**机场此前使用体验：**   差，节点大部分不可用，即使连接几乎无法使用\n**机场当前使用体验**：  差\n**机场当前能否与机场方取的联系**：否\n**近期不可用情况起止时间**：  \n**1周内的不可用天数**：  6天\n**所使用的运营商**：  联通\n**所使用的客户端**：   windows\n**其他细节补充**：  无法联系客服，且尝试在支付宝申请退款后，商家直接关闭了我的账号，剩余使用时间归0！\n\n**客服不回复**\n<img width=\"942\" height=\"623\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/df598b94-ace1-491e-97c5-5373644fe63f\" />\n\n**可以看到我申请工单的时候：\n注册时间：2026/06/26\n套餐名称：【端午特惠】年付-1000G\n到期时间：2027/06/26**\n<img width=\"1210\" height=\"575\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/f562b00d-0f93-4526-99f0-ddcf7279d5d9\" />\n\n**申请退款后，商家直接给我关停账号，剩余天数归0**\n<img width=\"1066\" height=\"452\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/0ad899d7-f30f-452f-a7aa-71e4e450c466\" />",
+    "commentCount": 7,
+    "reactionCount": 0,
+    "latestComments": [
+      {
+        "author": "no2ooo",
+        "text": "确实 基本用不了了。",
+        "createdAt": "2026-12-23T02:26:27Z"
+      },
+      {
+        "author": "Lmce",
+        "text": "> 2026.11.16 全红，不能用，tg群禁言，客服不回复\n\n妈的 我买错了 我以为以前是其他的机场 这机场跑路了钱又退不了",
+        "createdAt": "2026-11-19T14:14:36Z"
+      },
+      {
+        "author": "axh2008",
+        "text": "我也是，极速云节点全红，不是延时高是Error，1000G才用了15.8G",
+        "createdAt": "2026-11-17T06:41:58Z"
+      },
+      {
+        "author": "13348874211-boop",
+        "text": "2026.11.16\n全红，不能用，tg群禁言，客服不回复",
+        "createdAt": "2026-11-16T02:17:25Z"
+      },
+      {
+        "author": "Mitchellkobe",
+        "text": "4月份买到现在，中间有不能用的，但是贵在便宜啊，现在还在用",
+        "createdAt": "2026-11-15T17:33:44Z"
+      },
+      {
+        "author": "welcomeH",
+        "text": "重点关注极速云，是不是要跑路，摆烂了，节点真的是一言难尽啊，不断更新订阅和刷新，一点用也没有，后来者注意避坑",
+        "createdAt": "2026-09-09T03:58:17Z"
+      },
+      {
+        "author": "xugaocai847-a11y",
+        "text": "我也是用的这个垃圾，几个月了，完全无法正常使用。反馈问题就是让更新客户端，更新节点，完全无用。电报群直接全部禁言，没人能发言了，让退费也是不退的",
+        "createdAt": "2026-08-09T05:07:27Z"
+      }
+    ]
+  },
+  {
+    "id": 325,
+    "issueNumber": 325,
+    "source": "upstream",
+    "repository": "limbopro/Paolujichang",
+    "title": "[机场异常/风险反馈]：TNTCLOUD疑似跑路",
+    "state": "OPEN",
+    "url": "https://github.com/limbopro/Paolujichang/issues/325",
+    "createdAt": "2026-09-07T01:00:14Z",
+    "updatedAt": "2026-12-22T15:51:37Z",
+    "riskLevel": "high",
+    "labels": [
+      {
+        "name": "预警",
+        "color": "d93f0b"
+      }
+    ],
+    "summary": "【机场】TNTCLOUD · 【现状】无法使用 · 【不可用】7天天 · 【补充】无 - 🏷️ ： TNTCLOUD 🔗 ： ### https://w02.tntyunb01.cc/ 💰 ： 📖 ： 中等偏上 📊 ： 无法使用 🕐 ： ⏱️ ： 2026-08-31 至今 📅 ： 7天 🔄 ：否 📞 ：否 \ud83d",
+    "body": "🏷️ **机场名称**：  TNTCLOUD\n🔗 **机场网址**：  ### https://w02.tntyunb01.cc/\n💰 **近期续费套餐时长**： \n📖 **机场此前使用体验**：  中等偏上\n📊 **机场当前使用体验**：  无法使用\n🕐 **异常开始时间**： \n⏱️ **近期不可用情况起止时间**：  2026-08-31 至今\n📅 **1周内的不可用天数**：  7天\n🔄 **目前是否已经恢复**：否\n📞 **是否能够与机场方取得联系**：否\n💬 **机场方是否有回应**：部分回应  \n📝 **机场方给出的原因或说明**：无\n📡 **所使用的运营商**：联通\n💻 **所使用的客户端**：  win11\n📌 **其他细节补充**：无",
+    "commentCount": 18,
+    "reactionCount": 1,
+    "latestComments": [
+      {
+        "author": "weber0x0",
+        "text": "已经跑路了白交学费了啊",
+        "createdAt": "2026-12-22T15:51:37Z"
+      },
+      {
+        "author": "helloworldXL",
+        "text": "> 19\\. > 18. 这个机场我4月份试用的时候还行，刚买包年不到一个月就开始卡卡卡，9月开始圈钱 ，现在晚上基本使用不了。\n>      \n>      \n>      买机场，几次月付后觉得还是不错再季付，最多半年付这样最好。\n\n是呀，这不小白嘛，瞎买了几个机场，结果好用的不多，纯纯交学费呢！",
+        "createdAt": "2026-10-15T16:11:00Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "> 18\\. 这个机场我4月份试用的时候还行，刚买包年不到一个月就开始卡卡卡，9月开始圈钱 ，现在晚上基本使用不了。\n\n买机场，几次月付后觉得还是不错再季付，最多半年付这样最好。",
+        "createdAt": "2026-10-15T12:50:45Z"
+      },
+      {
+        "author": "helloworldXL",
+        "text": "这个机场我4月份试用的时候还行，刚买包年不到一个月就开始卡卡卡，9月开始圈钱 ，现在晚上基本使用不了。",
+        "createdAt": "2026-10-15T12:16:39Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "> > 真的跑了？！\n> \n> 我感觉像，因为最开始只回复让我重新下载，后面就不管了，然后节点全超时，然后我换到作者你推荐的那个ykkk去了，希望好用，因为我才购买三天这个tnt就跑路了😂\n\n<img width=\"585\" height=\"1266\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/c105a06a-f2ff-41a0-877a-2af72d81c5bd\" />\n\n最近各类 issue 反馈又多起来了… 眼下的形势，月付就好，保持好心态。",
+        "createdAt": "2026-09-23T15:55:43Z"
+      },
+      {
+        "author": "CHN-zlt-666",
+        "text": "> 真的跑了？！\n\n我感觉像，因为最开始只回复让我重新下载，后面就不管了，然后节点全超时，然后我换到作者你推荐的那个ykkk去了，希望好用，因为我才购买三天这个tnt就跑路了😂<!-- 上传 Screenshot_20260923_233730.jpg 时出错 -->",
+        "createdAt": "2026-09-23T15:39:27Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "真的跑了？！",
+        "createdAt": "2026-09-23T15:27:16Z"
+      },
+      {
+        "author": "CHN-zlt-666",
+        "text": "我刚买三天，从昨天到现在就一直超时，而且客服只让我重新下载，但是也没恢复，现在就一直不回复了，只能重新找机场了😂",
+        "createdAt": "2026-09-23T14:25:51Z"
+      },
+      {
+        "author": "283493516-lang",
+        "text": "TNTCLOUD以前ip相对比较纯净，稳定性也不错，没想到也跑路了",
+        "createdAt": "2026-09-15T08:52:56Z"
+      },
+      {
+        "author": "283493516-lang",
+        "text": "> 发中秋活动圈米了，我还以为怎么都修好了，结果还是用不了。\n\n是的，应该确认是跑路了",
+        "createdAt": "2026-09-15T08:52:19Z"
+      },
+      {
+        "author": "283493516-lang",
+        "text": "> > <img alt=\"Image\" width=\"1900\" height=\"1000\" src=\"https://private-user-images.githubusercontent.com/251615285/647618407-2f7e99e0-380d-416f-b4a1-57aefcbaca93.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODg4NTA5MjIsIm5iZiI6MTc4ODg1MDYyMiwicGF0aCI6Ii8yNTE2MTUyODUvNjQ3NjE4NDA3LTJmN2U5OWUwLTM4MGQtNDE2Zi1iNGExLTU3YWVmY2JhY2E5My5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwOTA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDkwOFQwNjU3MDJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jYTM3ZjVhY2VhYTk0MWY1MzM3MTA2NTRmM2U3OTIxMDhlNTAwM2JjYjMyMjY1MzY3MDEwMGFmMDNmMGM4Y2I3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.ryPobVhnw8COcWvxKRpWvBxIH5J0LUbidBeNgCzP-ws\"> 已基本确认，大概率跑路了。\n> \n> 是否有更新几点？移动端app如何？\n\n移动端没有尝试，目前无法联系客服，无法正常使用。",
+        "createdAt": "2026-09-15T08:51:55Z"
+      },
+      {
+        "author": "1287888420",
+        "text": "发中秋活动圈米了，我还以为怎么都修好了，结果还是用不了。",
+        "createdAt": "2026-09-15T01:26:33Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "> <img alt=\"Image\" width=\"1900\" height=\"1000\" src=\"https://private-user-images.githubusercontent.com/251615285/647618407-2f7e99e0-380d-416f-b4a1-57aefcbaca93.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODg4NTA5MjIsIm5iZiI6MTc4ODg1MDYyMiwicGF0aCI6Ii8yNTE2MTUyODUvNjQ3NjE4NDA3LTJmN2U5OWUwLTM4MGQtNDE2Zi1iNGExLTU3YWVmY2JhY2E5My5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwOTA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDkwOFQwNjU3MDJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jYTM3ZjVhY2VhYTk0MWY1MzM3MTA2NTRmM2U3OTIxMDhlNTAwM2JjYjMyMjY1MzY3MDEwMGFmMDNmMGM4Y2I3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.ryPobVhnw8COcWvxKRpWvBxIH5J0LUbidBeNgCzP-ws\"> 已基本确认，大概率跑路了。\n\n是否有更新几点？移动端app如何？",
+        "createdAt": "2026-09-08T06:59:35Z"
+      },
+      {
+        "author": "Eacolt",
+        "text": "<img width=\"1302\" height=\"1080\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/887edca9-062d-48bd-afe9-81fefada0b2b\" />\n我的好像还能用？但是官网访问不了，这个机场挺好用的，买了3个月，难道这样靠谱的机场也要跑路了？",
+        "createdAt": "2026-09-08T06:51:53Z"
+      },
+      {
+        "author": "283493516-lang",
+        "text": "<img width=\"1900\" height=\"1000\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/2f7e99e0-380d-416f-b4a1-57aefcbaca93\" />\n已基本确认，大概率跑路了。",
+        "createdAt": "2026-09-08T04:28:48Z"
+      },
+      {
+        "author": "1287888420",
+        "text": "我是上周五开始连接质量非常差，工单和在线都得不到回复。",
+        "createdAt": "2026-09-07T06:34:03Z"
+      },
+      {
+        "author": "283493516-lang",
+        "text": "<img width=\"1908\" height=\"978\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/22644083-bbbf-4aec-8754-d8cb536e0982\" />",
+        "createdAt": "2026-09-07T01:12:00Z"
+      },
+      {
+        "author": "283493516-lang",
+        "text": "<img width=\"1912\" height=\"1012\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/c22c6339-e46f-4449-8c94-b4b32544f633\" />",
+        "createdAt": "2026-09-07T01:10:09Z"
+      }
+    ]
+  },
+  {
+    "id": 409,
+    "issueNumber": 409,
+    "source": "upstream",
+    "repository": "limbopro/Paolujichang",
+    "title": "[机场跑路/风险反馈]：魔法喵疑似跑路",
+    "state": "CLOSED",
+    "url": "https://github.com/limbopro/Paolujichang/issues/409",
+    "createdAt": "2026-11-29T00:55:55Z",
+    "updatedAt": "2026-12-22T12:43:48Z",
+    "riskLevel": "resolved",
+    "labels": [
+      {
+        "name": "已恢复",
+        "color": "0e8a16"
+      }
+    ],
+    "summary": "【机场】魔法喵 · 【现状】无法使用 · 【不可用】4天 - 🏷️ ： 魔法喵 🔗 ： mofacga.com 🔄 ：服务暂不可用 ⏳ ： 2个月 💰 ： 1月 📖 ： 经常节点全红,连接失败 📊 ： 无法使用 🕐 ：2026-11-26 12:00左右后就无法使用了 ⏱️ ： 4天 \ud83d",
+    "body": "🏷️ **机场名称**：  魔法喵\n🔗 **机场网址**：  mofacga.com\n🔄 **机场状态**：服务暂不可用  \n⏳ **已使用时长**： 2个月 \n💰 **近期续费套餐时长**： 1月\n📖 **机场此前使用体验**：  经常节点全红,连接失败\n📊 **机场当前使用体验**：  无法使用\n🕐 **异常开始时间**：2026-11-26 12:00左右后就无法使用了 \n⏱️ **近期不可用情况起止时间**：  4天\n📅 **1周内的不可用天数**：  4\n📞 **是否能够与机场方取得联系**：不确定\n💬 **机场方是否有回应**： \n📝 **机场方给出的原因或说明**：说是网站维护中,两天前就是维护中界面  \n📡 **所使用的运营商**： \n💻 **所使用的客户端**：  FlClash",
+    "commentCount": 18,
+    "reactionCount": 1,
+    "latestComments": [
+      {
+        "author": "tjsky",
+        "text": "> 今天上线发现给我续了15天,不知道是bug还是什么\n\n公告说是维护补偿，统一给了15天时长和30%的流量额度。",
+        "createdAt": "2026-12-22T12:43:48Z"
+      },
+      {
+        "author": "yokoeson",
+        "text": "官网修复了，节点种类也恢复了，完结。话说为什么给了我30天的补偿",
+        "createdAt": "2026-12-06T01:49:00Z"
+      },
+      {
+        "author": "yokoeson",
+        "text": "> 今天上线发现给我续了15天,不知道是bug还是什么\n\n我也是，重置时间也跟着改了",
+        "createdAt": "2026-12-04T06:14:12Z"
+      },
+      {
+        "author": "eryang524",
+        "text": "今天上线发现给我续了15天,不知道是bug还是什么",
+        "createdAt": "2026-12-04T04:42:57Z"
+      },
+      {
+        "author": "BetaStudio2",
+        "text": "还是至少准备一个备选比较好了……",
+        "createdAt": "2026-12-01T06:01:34Z"
+      },
+      {
+        "author": "yli6hz",
+        "text": "> 难受了，本来还冲了个年费明年六月才到期，没想到跑路了\n\n我也是类似情况。以后都一月月买了，太容易跑路了。",
+        "createdAt": "2026-11-30T16:08:52Z"
+      },
+      {
+        "author": "yli6hz",
+        "text": "> 听说已经实锤了，刚冲了年费😠\n\n我也差不多。。。",
+        "createdAt": "2026-11-30T16:07:52Z"
+      },
+      {
+        "author": "zhugekongming858",
+        "text": "节点是恢复了但是网速很慢，只有100kb秒",
+        "createdAt": "2026-11-30T15:14:28Z"
+      },
+      {
+        "author": "eryang524",
+        "text": "mofacga.top  可以登录上去,目前暂时恢复了,此贴完结,不过建议对魔法喵保留警惕",
+        "createdAt": "2026-11-30T02:15:44Z"
+      },
+      {
+        "author": "yokoeson",
+        "text": "还真是恢复了，但是节点很少，大部分还是红的，另外订阅链接似乎要更新一下，去翻翻别的网址有一个能进",
+        "createdAt": "2026-11-30T01:59:27Z"
+      },
+      {
+        "author": "yuunl",
+        "text": "好像恢复了",
+        "createdAt": "2026-11-30T00:59:39Z"
+      },
+      {
+        "author": "BetaStudio2",
+        "text": "周四中午偏晚上的时候所有节点全部不可用，先前多次节点全红\n<img width=\"986\" height=\"871\" alt=\"image\" src=\"https://github.com/user-attachments/assets/d253a7db-c977-4c67-81d2-7be285ef44fe\" />",
+        "createdAt": "2026-11-30T00:51:44Z"
+      },
+      {
+        "author": "BeatOrange-IceFree",
+        "text": "难受了，本来还冲了个年费明年六月才到期，没想到跑路了",
+        "createdAt": "2026-11-29T17:26:06Z"
+      },
+      {
+        "author": "yokoeson",
+        "text": "听说已经实锤了，刚冲了年费😠",
+        "createdAt": "2026-11-29T10:21:38Z"
+      },
+      {
+        "author": "eryang524",
+        "text": "其实是26号官网就打不开了,真就直接跑路啊",
+        "createdAt": "2026-11-29T07:40:16Z"
+      },
+      {
+        "author": "yokoeson",
+        "text": "26号年度优惠的最后一天，27号就用不了了",
+        "createdAt": "2026-11-29T04:58:20Z"
+      },
+      {
+        "author": "errqww",
+        "text": "魔法喵官方telegram频道已经无法访问，可能真的要跑了",
+        "createdAt": "2026-11-29T03:05:48Z"
+      },
+      {
+        "author": "eryang524",
+        "text": "<img width=\"2441\" height=\"1253\" alt=\"屏幕截图 2026-11-29 084814\" src=\"https://github.com/user-attachments/assets/045160a8-fbeb-4d39-a055-10ce2d0f80d9\" />两天前就这个界面,两天后一点都没改过,很难不怀疑",
+        "createdAt": "2026-11-29T00:56:48Z"
+      }
+    ]
+  },
+  {
+    "id": 420,
+    "issueNumber": 420,
+    "source": "upstream",
+    "repository": "limbopro/Paolujichang",
+    "title": "[机场跑路/风险反馈]：U1S1，Linux客户端完全无法使用",
+    "state": "OPEN",
+    "url": "https://github.com/limbopro/Paolujichang/issues/420",
+    "createdAt": "2026-12-10T04:59:55Z",
+    "updatedAt": "2026-12-22T12:28:37Z",
+    "riskLevel": "warning",
+    "labels": [
+      {
+        "name": "观察中 👀",
+        "color": "5750e0"
+      }
+    ],
+    "summary": "【机场】u1s1 · 【现状】无法使用 · 【不可用】全天天 · 【补充】官方不让用clash订阅，必须用他们的客户端，结果他们的linux客户端根本就用不了 - 🏷️ ： u1s1 🔗 ： https://u1s1.fazuttt.co/#/dashboard 🔄 ： 客户端无法使用 ⏳ ：因无法使用未使用 💰 ：一个月 📖 ： 无法使用 📊 ： 无法使用 🕐 ：未知 ⏱️ ： 未知 ",
+    "body": "🏷️ **机场名称**：  u1s1\n🔗 **机场网址**：  https://u1s1.fazuttt.co/#/dashboard\n🔄 **机场状态**：  客户端无法使用\n⏳ **已使用时长**：因无法使用未使用\n💰 **近期续费套餐时长**：一个月\n📖 **机场此前使用体验**：  无法使用\n📊 **机场当前使用体验**：  无法使用\n🕐 **异常开始时间**：未知\n⏱️ **近期不可用情况起止时间**：  未知\n📅 **1周内的不可用天数**：  全天\n📞 **是否能够与机场方取得联系**：能\n💬 **机场方是否有回应**：有\n📝 **机场方给出的原因或说明**：未回应\n📡 **所使用的运营商**：未知\n💻 **所使用的客户端**：  他们给的客户端\n📌 **其他细节补充**：\n\n官方不让用clash订阅，必须用他们的客户端，结果他们的linux客户端根本就用不了\n\n还得我自己手动引用系统库才能使用\n\nkefei@archlinux ~/下载/dist ❯ ./u1s1cloud-2.2.3-linux-amd64.AppImage 13:32 ./u1s1cloud: usr/lib/libstdc++.so.6: version `GLIBCXX_3.4.30&amp;apos; not found (required by /usr/lib/libicuuc.so.78)\nkefei@archlinux ~/下载/dist ❯ strings /usr/lib/libstdc++.so.6 | grep GLIBCXX_3.4.30 13:32 GLIBCXX_3.4.30\nkefei@archlinux ~/下载/dist ❯ LD_PRELOAD=/usr/lib/libstdc++.so.6 ./u1s1cloud-2.2.3-linux-amd64.AppImage 13:33 Gdk-Message: 13:33:26.843: Unable to load from the cursor theme\n\n结果加速根本没效果加速了个滚木\n\n我去问客服，客服每次还没解决我的问题就关闭工单了\n\n<img width=\"1016\" height=\"1021\" alt=\"屏幕截图_20261210_125607\" src=\"https://github.com/user-attachments/assets/489bbbae-ce12-421b-b418-a4bafa96c6ec\" />\n\n<img width=\"948\" height=\"435\" alt=\"屏幕截图_20261210_125616\" src=\"https://github.com/user-attachments/assets/ac059222-baf4-459f-8564-df0a63898cb6\" />\n\n我用支付宝支付的，我在支付宝上找到他们联系方式也不回我，退款完全没地方退",
+    "commentCount": 6,
+    "reactionCount": 0,
+    "latestComments": [
+      {
+        "author": "shshshanks",
+        "text": "完全无法登录，在官网提工单也没有回复",
+        "createdAt": "2026-12-17T12:16:24Z"
+      },
+      {
+        "author": "kikiyimomo",
+        "text": "> 现在他们的官网都炸了彻底打不开，节点也全部timeout，我都发不了工单现在，如果能够发工单的友友可以工单反馈一下\n\n12月13日开始就开始无法登录客户端了，开了工单问了下说是服务器被攻击了",
+        "createdAt": "2026-12-14T09:24:01Z"
+      },
+      {
+        "author": "TheMatrixSpace",
+        "text": "两周前我这边节点就全部显示timeout了，发工单找客服均回复刷新节点，但是刷新节点后仍然是timeout。且官网无法使用clash，要求使用专门软件Nextin，",
+        "createdAt": "2026-12-13T15:12:45Z"
+      },
+      {
+        "author": "Karisgrahh123",
+        "text": "现在他们的官网都炸了彻底打不开，节点也全部timeout，我都发不了工单现在，如果能够发工单的友友可以工单反馈一下",
+        "createdAt": "2026-12-13T14:35:04Z"
+      },
+      {
+        "author": "TATyKeFei",
+        "text": "> 买的时候有说不支持订阅吗\n\n他们公告有写但没写时间日期，但下面推荐客户端又写支持clash，我还以为这当时严打时期的公告忘改了\n\n<img width=\"1438\" height=\"749\" alt=\"图片\" src=\"https://github.com/user-attachments/assets/bd356b12-2570-43a0-9bbb-9c9bdeec78ed\" />\n\n但是他们客户端卵用没有，啥网站都上不了，客服也不帮忙\n\n<img width=\"1785\" height=\"1181\" alt=\"屏幕截图_20261210_143433\" src=\"https://github.com/user-attachments/assets/170643b4-30c7-4fc6-8d82-e63522edd699\" />",
+        "createdAt": "2026-12-10T06:40:04Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "买的时候有说不支持订阅吗",
+        "createdAt": "2026-12-10T06:17:10Z"
+      }
+    ]
+  },
+  {
+    "id": 376,
+    "issueNumber": 376,
+    "source": "upstream",
+    "repository": "limbopro/Paolujichang",
+    "title": "[机场跑路/风险反馈]：狗狗加速，待观察",
+    "state": "OPEN",
+    "url": "https://github.com/limbopro/Paolujichang/issues/376",
+    "createdAt": "2026-11-03T05:53:29Z",
+    "updatedAt": "2026-12-22T12:01:16Z",
+    "riskLevel": "warning",
+    "labels": [
+      {
+        "name": "观察中 👀",
+        "color": "5750e0"
+      }
+    ],
+    "summary": "【机场】狗狗加速。 · 【补充】“clash-verge-rev”推荐的机场，原以为会比较稳定，目前看要慎重。 - - ：狗狗加速。 - ：`2026-10-27` 左右。 - ：节点大量超时不可用、不稳定，流量计算模式不透明，感觉偏高，待继续测试。 - ：持续到2026.11.3仍旧每天大量节点超时不可用。 - ：联系过客服，客服表示开会导致，但是会早",
+    "body": "- **机场名称**：狗狗加速。\n- **什么时候开始出现问题**：`2026-10-27` 左右。\n- **具体遇到了什么问题**：节点大量超时不可用、不稳定，流量计算模式不透明，感觉偏高，待继续测试。\n- **持续了多久**：持续到2026.11.3仍旧每天大量节点超时不可用。\n- **是否联系过机场方**：联系过客服，客服表示开会导致，但是会早已开完，仍旧每天大量节点超时。\n- **目前是否已经恢复**：截至2026.11.3尚未恢复。\n- **如果只是个人体验**：“个人体验”。\n- **其他细节补充**：“clash-verge-rev”推荐的机场，原以为会比较稳定，目前看要慎重。",
+    "commentCount": 6,
+    "reactionCount": 0,
+    "latestComments": [
+      {
+        "author": "what0o0",
+        "text": "覆写DNS的时候要把狗狗加速的DNS加上去，不然就会大量了节点超时，我之前也以为是机场是不是跑路了。还特定买了个备用的机场。",
+        "createdAt": "2026-12-22T12:01:16Z"
+      },
+      {
+        "author": "yundaxu",
+        "text": "哦豁，我也充了一年的，一个月就连不上了，下载官方app，也连不上，其它机场都没事，刚连不上时还能进官网，找客服显示是红岸云的客服，现在官网不知道扔哪去了，找不到网址了，不知死活，也是看clash-verge-rev推荐买的",
+        "createdAt": "2026-12-14T16:22:23Z"
+      },
+      {
+        "author": "antipro",
+        "text": "我现在用着是正常的",
+        "createdAt": "2026-11-13T08:21:44Z"
+      },
+      {
+        "author": "moranno",
+        "text": "一切正常",
+        "createdAt": "2026-11-12T09:01:45Z"
+      },
+      {
+        "author": "square61",
+        "text": "我也是，还冲了一年的",
+        "createdAt": "2026-11-03T13:17:43Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "建议至 https://github.com/clash-verge-rev/clash-verge-rev/issues 提issue ，问问怎么回事",
+        "createdAt": "2026-11-03T06:21:25Z"
+      }
+    ]
+  },
+  {
+    "id": 428,
+    "issueNumber": 428,
+    "source": "upstream",
+    "repository": "limbopro/Paolujichang",
+    "title": "[机场跑路/风险反馈]：闪电鼠机场疑似跑路（12月17日左右官网恢复访问 但是还是存在timeout情况）",
+    "state": "OPEN",
+    "url": "https://github.com/limbopro/Paolujichang/issues/428",
+    "createdAt": "2026-12-15T02:02:03Z",
+    "updatedAt": "2026-12-22T11:38:35Z",
+    "riskLevel": "warning",
+    "labels": [
+      {
+        "name": "观察中 👀",
+        "color": "5750e0"
+      }
+    ],
+    "summary": "【机场】闪电鼠 · 【现状】所有接口包括官网接口502（12月17日左右官网恢复访问 但是还是存在timeout情况） · 【补充】14号开始无法使用客户端，然后官网所有接口502，找官网网页客服也没人回复（官网恢复后有回复）",
+    "body": "🏷️ **机场名称**：  闪电鼠\n🔗 **机场网址**：  https://vip.shandianshu.net/\n🔄 **机场状态**：服务暂不可用\n⏳ **已使用时长**：2月\n💰 **近期续费套餐时长**：1年\n📖 **机场此前使用体验**：  频繁timeout \n📊 **机场当前使用体验**：  所有接口包括官网接口502（12月17日左右官网恢复访问 但是还是存在timeout情况）\n🕐 **异常开始时间**：2026-12-14\n⏱️ **近期不可用情况起止时间**：2026-12-14  \n📅 **1周内的不可用天数**：  \n📞 **是否能够与机场方取得联系**：联系上了\n💬 **机场方是否有回应**：无\n📝 **机场方给出的原因或说明**：无\n📡 **所使用的运营商**：电信\n💻 **所使用的客户端**： 闪电鼠自研\n📌 **其他细节补充**：14号开始无法使用客户端，然后官网所有接口502，找官网网页客服也没人回复（官网恢复后有回复）",
+    "commentCount": 2,
+    "reactionCount": 0,
+    "latestComments": [
+      {
+        "author": "Bigbeardz",
+        "text": "> 现在如何了？\n\n恢复了 但是不稳定 时断时联",
+        "createdAt": "2026-12-22T11:35:41Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "现在如何了？",
+        "createdAt": "2026-12-21T16:21:49Z"
       }
     ]
   },
@@ -9460,165 +10236,6 @@
     ]
   },
   {
-    "id": 207,
-    "issueNumber": 207,
-    "source": "upstream",
-    "repository": "limbopro/Paolujichang",
-    "title": "[机场跑路/预警] SoCloud（已恢复）",
-    "state": "OPEN",
-    "url": "https://github.com/limbopro/Paolujichang/issues/207",
-    "createdAt": "2026-04-11T10:10:23Z",
-    "updatedAt": "2026-12-01T11:15:43Z",
-    "riskLevel": "high",
-    "labels": [],
-    "summary": "【机场】SoCloud · 【不可用】4天 - ：SoCloud ：永久网址 socloud.me 备用网址 getgoso.net ：服务暂不可用 ：4 年 ：半年 ：否 ：04.09.2026 - 04.12.2026 ：4 ： 04.09.2026 发现服务不可用，但是官网公告显示",
-    "body": "**机场名称**：SoCloud\n**机场网址**：永久网址 socloud.me  备用网址 getgoso.net\n**机场状态**：服务暂不可用\n**已使用时长**：4 年\n**近期续费套餐时长**：半年\n**能否与机场方取的联系**：否\n**不可用情况起止时间**：04.09.2026 - 04.12.2026\n**1周内的不可用天数**：4\n\n**其他补充**：\n04.09.2026 发现服务不可用，但是官网公告显示正在努力恢复；\n04.10.2026 - ~~至今~~ 04.12.2026 官网直接打不开。\n04.13.2026 官网和节点恢复\n\n~~该机场联系方式只有官网工单系统。自官网无法访问开始，性质从服务不可用变成了失联。\n访问永久网址，浏览器显示 ERR_CONNECTION_TIMED_OUT（连接超时）；\n访问备用网址，浏览器显示 403 Forbidden（拒绝访问）。~~",
-    "commentCount": 28,
-    "reactionCount": 0,
-    "latestComments": [
-      {
-        "author": "mekayui",
-        "text": "确实烂，开的一年五百多的，V2节点跟V1没球区别一样慢，流量给的也少，今年炸了几次一点补偿没有，用了三四年一直懒得换，等到期了换掉",
-        "createdAt": "2026-12-01T11:15:43Z"
-      },
-      {
-        "author": "bestwnh",
-        "text": "、\n\n> > [@limbopro](https://github.com/limbopro) 我当初何尝不是希望可以妥善解决，但你我皆是被动的一方，而拥有主动权的那一方不解决问题，又有什么办法呢？\n> \n> 这个 issue 有8个月了快 状态无论open或close都是可以继续反馈的可以被搜索到的。你的情况其实很清晰又非常特别 6月开了套餐 没有一个节点能用 退到余额 11月用余额重新购买套餐 还是没有一个节点能用…\n\n情况可能是特别的，我前面都说了，不能用不是问题，多少机场都会有不能用的情况，6月份的时候我也没什么意见，我当时退款的时候还跟他们说等他们修好了稳定了我再用。这次最大的问题时官方的处理态度，你说一个渠道反馈看不见嘛，首先我第一个工单时被人为关闭的，但从头到尾没解决就直接关闭，他们不知道实际情况，没有问也算了，至少可以看到我使用没使用流量啊，我一直有更新订阅，流量始终为0的怎么就判断我的恢复正常了？然后我还尝试通过邮件和页面的客服模块去反馈，所有渠道都石沉大海，这是一句没看到就完事的吗？这是收费服务，商业行为，不是小朋友过家家，这么基本的情况都处理不好，还开什么站呢，其他客人的服务能做好？即使说做不好，那退费总会吧？干嘛不退呢？就是坑钱啊。而且排除我这个情况，前面已经有人反映补偿不给的情况，这些也是明着摆烂，耍无赖。你想想你都问到他脸上了，除了推卸，做了什么实际的事情吗？即使你说他当时觉得自己真的解决了，那一个一整个月的套餐，在最后几天客人才能使用，他们也不觉得自己有责任做出进一步的补偿的吗？所以压根就没真正理会过。",
-        "createdAt": "2026-12-01T00:21:05Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "> [@limbopro](https://github.com/limbopro) 我当初何尝不是希望可以妥善解决，但你我皆是被动的一方，而拥有主动权的那一方不解决问题，又有什么办法呢？\n\n这个 issue 有8个月了快 状态无论open或close都是可以继续反馈的可以被搜索到的。你的情况其实很清晰又非常特别 6月开了套餐 没有一个节点能用 退到余额 11月用余额重新购买套餐 还是没有一个节点能用…",
-        "createdAt": "2026-11-30T18:02:22Z"
-      },
-      {
-        "author": "bestwnh",
-        "text": "@limbopro 我当初何尝不是希望可以妥善解决，但你我皆是被动的一方，而拥有主动权的那一方不解决问题，又有什么办法呢？",
-        "createdAt": "2026-11-30T16:47:22Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "> [@limbopro](https://github.com/limbopro) 本来单纯是机场烂的问题，你没有义务帮我去反馈，首先我谢谢你的帮忙。我只希望你保持中立，别跟着烂就行。少一个机场少问题，这点钱我当喂狗，但既然这个repo是记录跑路预警的，那我把我真实体验发上来，很合理吧，也可以给别人参考吧，这才是这个repo的意义吧。即使我是小概率，但我肯定不是唯一，只是我找到了这个渠道去吐槽，而且发上来了，其他人没有而已。我们花费的是真金白银，这是合同违约，我追究不了这些无赖，吐槽一下让别人避雷总可以吧。\n\n@bestwnh 我删掉了那条“朝中… 我个人自始至终都是希望可以妥善解决的 请务必理解",
-        "createdAt": "2026-11-30T16:14:01Z"
-      },
-      {
-        "author": "bestwnh",
-        "text": "@limbopro 本来单纯是机场烂的问题，你没有义务帮我去反馈，首先我谢谢你的帮忙。我只希望你保持中立，别跟着烂就行。少一个机场少问题，这点钱我当喂狗，但既然这个repo是记录跑路预警的，那我把我真实体验发上来，很合理吧，也可以给别人参考吧，这才是这个repo的意义吧。即使我是小概率，但我肯定不是唯一，只是我找到了这个渠道去吐槽，而且发上来了，其他人没有而已。我们花费的是真金白银，这是合同违约，我追究不了这些无赖，吐槽一下让别人避雷总可以吧。",
-        "createdAt": "2026-11-30T15:02:58Z"
-      },
-      {
-        "author": "bestwnh",
-        "text": "我24号才回复过，你觉得恢复正常的话我会回来说这段话？然后今天到期了，我从头到尾，没有成功使用过1次，1次都没有，这就是他们说的基本恢复正常，我就被排除在基本之外。工单不看的话，邮件也不看？邮件也多？那反馈渠道都不看的话，是安慰剂？\n\n> [@limbopro](https://github.com/limbopro) 5天过去了，半点变化都没有。你都直接把issue给负责人了吧，依然没任何处理和回应，你说这不算跑路那算什么。。唯一完好的功能就是今天刚收到我套餐还剩5天就到期的提醒邮件，而我却连5秒钟都没正常使用过，真是讽刺。\n> \n> 我觉得这个issue可以重开了吧，或者我发个新的也可以，总得让人知道，这才是这个repo的意义不是么。。",
-        "createdAt": "2026-11-30T14:55:33Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "<img width=\"1170\" height=\"350\" alt=\"IMG_2709\" src=\"https://github.com/user-attachments/assets/c72885c2-a6b5-47aa-8751-054e402d0e06\" />\n\n@bestwnh",
-        "createdAt": "2026-11-30T14:55:11Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "<img width=\"1170\" height=\"1820\" alt=\"IMG_2708\" src=\"https://github.com/user-attachments/assets/6becc270-a0e7-4d3b-9e38-b59304a39b20\" />\n\n哎…",
-        "createdAt": "2026-11-30T14:49:36Z"
-      },
-      {
-        "author": "bestwnh",
-        "text": "今天套餐正式到期，依旧是没人管的装死状态，钱是花进去了，只能吃哑巴亏了，大伙拉黑吧。 \n\n@limbopro 标题改一下吧，“已恢复”改成“装死中”差不多了。",
-        "createdAt": "2026-11-30T09:28:28Z"
-      },
-      {
-        "author": "bestwnh",
-        "text": "@limbopro 5天过去了，半点变化都没有。你都直接把issue给负责人了吧，依然没任何处理和回应，你说这不算跑路那算什么。。唯一完好的功能就是今天刚收到我套餐还剩5天就到期的提醒邮件，而我却连5秒钟都没正常使用过，真是讽刺。\n\n我觉得这个issue可以重开了吧，或者我发个新的也可以，总得让人知道，这才是这个repo的意义不是么。。",
-        "createdAt": "2026-11-24T07:11:44Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "@bestwnh 不懂为什么工单也不回… 老群今天又还在回复↩️… ，官网也有出遇到的问题公告… 老群私密了 我把issue 推给他看看…",
-        "createdAt": "2026-11-19T17:37:31Z"
-      },
-      {
-        "author": "bestwnh",
-        "text": "你觉得“一上来就说跑路”，有没有想过前面的时间我尝试了多少种方式去联系网站方。。。这个帖子我6月份就搜到，一直没在这边发是因为我懒得发，不代表就不存在问题。。而这次发出来是因为我觉得是真跑路了，帮其他人避雷。。",
-        "createdAt": "2026-11-19T17:19:54Z"
-      },
-      {
-        "author": "bestwnh",
-        "text": "> > 补充一点，我以前也用了很久，也觉得挺好的。上一次用就是无法使用，找客户退到余额了，然后过了很久，最近有需要再开回来，然后依然不能用，而且这次是没人管的状态。\n> \n> <img alt=\"截屏2026-11-20 00 43 51\" width=\"1816\" height=\"1498\" src=\"https://private-user-images.githubusercontent.com/53378607/712382167-d22a00ad-32e0-4882-8627-8c6a11974afa.jpg?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTUxMDgzNjQsIm5iZiI6MTc5NTEwODA2NCwicGF0aCI6Ii81MzM3ODYwNy83MTIzODIxNjctZDIyYTAwYWQtMzJlMC00ODgyLTg2MjctOGM2YTExOTc0YWZhLmpwZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjExMTklMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMTE5VDE3MDc0NFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTdjMmI3Nzc4YmY0ZDk0NDVmMzVlY2M4YTgwMzdhOWRlZWNlZmEwYzAzNzY5NDEzY2QxMjgwODI2NjVhNDA5NjAmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRmpwZWcifQ.Q5rk3lStY1oBJEQvztEZBpxyjaikjmgdnqAid0nXkRo\">\n> 是吧 因为过去风评一直都还不错的 这个我不会乱说 也没收到更多负面评价。这个 issue 4月开的，恢复后用户自己就关了。时隔半年后就是你的反馈了，**，一上来就说跑路，一个月都完全没法用**？？ 我刷了下自己的订阅，绿的... ，也用了100来GB，APEC期间部分节点timeout，但你说**1个月完全没法用的情况，我这里真没出现过**。所以一定程度上，我也感到诧异。\n\n<img width=\"2380\" height=\"1948\" alt=\"CleanShot 2026-11-20 at 01 09 07@2x\" src=\"https://github.com/user-attachments/assets/a2745d99-9b7a-4989-b36f-32244e3f3f7c\" />\n\n<img width=\"602\" height=\"412\" alt=\"CleanShot 2026-11-20 at 01 09 43@2x\" src=\"https://github.com/user-attachments/assets/1d19f105-2290-4666-b01d-6328d6bb050b\" />\n\n<img width=\"2138\" height=\"752\" alt=\"CleanShot 2026-11-20 at 01 10 13@2x\" src=\"https://github.com/user-attachments/assets/f9eacfd4-d4ba-4966-8120-544073088254\" />\n\n你可以看我这一个月来的使用量，就是0，因为完全没有连通过，套餐剩10天了。地方网络会有差异，有些地方可以有些地方不可以其实也正常，这都不是问题，好好说明一下原因，能处理就处理，暂时处理不了像之前那样先退了后面再开也问题不大，问题是工单没人回复，邮件没人回复，网站客服询问没人回复。这些就不是网络因素能解释得通的，不是跑路也至少是摆烂了。",
-        "createdAt": "2026-11-19T17:16:17Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "> 补充一点，我以前也用了很久，也觉得挺好的。上一次用就是无法使用，找客户退到余额了，然后过了很久，最近有需要再开回来，然后依然不能用，而且这次是没人管的状态。\n\n<img width=\"1816\" height=\"1498\" alt=\"截屏2026-11-20 00 43 51\" src=\"https://github.com/user-attachments/assets/d22a00ad-32e0-4882-8627-8c6a11974afa\" />\n\n是吧 因为过去风评一直都还不错的 这个我不会乱说 也没收到更多负面评价。这个 issue 4月开的，恢复后用户自己就关了。时隔半年后就是你的反馈了，**，一上来就说跑路，一个月都完全没法用**？？ 我刷了下自己的订阅，绿的... ，也用了100来GB，APEC期间部分节点timeout，但你说**1个月完全没法用的情况，我这里真没出现过**。所以一定程度上，我也感到诧异。",
-        "createdAt": "2026-11-19T16:55:43Z"
-      },
-      {
-        "author": "bestwnh",
-        "text": "补充一点，我以前也用了很久，也觉得挺好的。上一次用就是无法使用，找客户退到余额了，然后过了很久，最近有需要再开回来，然后依然不能用，而且这次是没人管的状态。",
-        "createdAt": "2026-11-19T16:28:18Z"
-      },
-      {
-        "author": "bestwnh",
-        "text": "@limbopro 同样电信，南方，快一个月了，一个都连不上，全部fail，无论是官方的客户端还是自己的quanX和clash。链接重置过，客服问过，半点用都没有，工单一直挂着没人管没人回，在线客户只有机器人，邮件也没人回。这告诉我正常运营？",
-        "createdAt": "2026-11-19T16:26:03Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "补充下，我这边是电信，南方。\n\n> [@jasonfish568](https://github.com/jasonfish568) 别说补偿，我最后开的一个月完全不能用都没人管，第一次的工单还有人关掉（但没解决就关掉了），后面的工单完全不管了。邮件咨询也不回了，付费入口还开着，就是想着多骗一点。\n\n我算是老用户 很久很久以前也推荐过，好用。 1 2年前机场说是关闭新用户注册了，记不大清了，也就没推了。**今年4月全网中转拔线，影响很大，然后就有了这个issue。** \n\n\n目前应该也都是些老用户 老用户转介绍 按理说用的这么久了什么波折都遇到过了应该对彼此有些了解 不至于气性这么大 😑 \n\n感慨",
-        "createdAt": "2026-11-19T15:55:12Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "<img width=\"1170\" height=\"2151\" alt=\"IMG_0752\" src=\"https://github.com/user-attachments/assets/597c9372-e4e1-4b9c-85b7-8916639de48d\" />\n\n最近大半个月(重置周期)我用了120Gb这样，不是主力机场用的少一点。挂着，没太注意。\n\n老用户群说是**完全恢复要等APEC结束后，机房封了，目前缝缝补补先用着**。\n\n以上，是博主个人的使用情况和了解到的信息。",
-        "createdAt": "2026-11-19T15:32:09Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "> [@jasonfish568](https://github.com/jasonfish568) 别说补偿，我最后开的一个月完全不能用都没人管，第一次的工单还有人关掉（但没解决就关掉了），后面的工单完全不管了。邮件咨询也不回了，付费入口还开着，就是想着多骗一点。\n\n<img width=\"1168\" height=\"1272\" alt=\"IMG_0711\" src=\"https://github.com/user-attachments/assets/0bb6b991-e8c2-4583-9017-5305ae4fd2a4\" />\n\n@Jackietiger0320 知道是什么情况吗😳 ，这里有1个用户说他一个多月用不了了，说是跑路了  你这边有在使用吗？",
-        "createdAt": "2026-11-19T15:13:33Z"
-      },
-      {
-        "author": "bestwnh",
-        "text": "@jasonfish568 别说补偿，我最后开的一个月完全不能用都没人管，第一次的工单还有人关掉（但没解决就关掉了），后面的工单完全不管了。邮件咨询也不回了，付费入口还开着，就是想着多骗一点。",
-        "createdAt": "2026-11-19T14:42:18Z"
-      },
-      {
-        "author": "jasonfish568",
-        "text": "到最后都没给补偿，垃圾",
-        "createdAt": "2026-11-19T09:52:02Z"
-      },
-      {
-        "author": "bestwnh",
-        "text": "彻底跑路了。差不多一个月用不了，也没人回复。",
-        "createdAt": "2026-11-19T05:28:35Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "> 半个月前开始就非常慢 后来发现用他自己家的客户端就能满速 用v2和clash就慢死 读个网页都得卡 发工单问一个多星期了也没解决 难评 他不跑我都想跑了\n\n用客户端的话可以恢复到以前的速度。",
-        "createdAt": "2026-07-31T02:10:16Z"
-      },
-      {
-        "author": "jasonfish568",
-        "text": "> 半个月前开始就非常慢 后来发现用他自己家的客户端就能满速 用v2和clash就慢死 读个网页都得卡 发工单问一个多星期了也没解决 难评 他不跑我都想跑了\n\n我不敢用他家的客户端，不想装莫名其妙的软件啊。真的准备跑了",
-        "createdAt": "2026-07-30T18:57:11Z"
-      },
-      {
-        "author": "weeww1",
-        "text": "半个月前开始就非常慢 \n后来发现用他自己家的客户端就能满速 用v2和clash就慢死 读个网页都得卡 \n发工单问一个多星期了也没解决 难评 他不跑我都想跑了",
-        "createdAt": "2026-07-30T15:53:32Z"
-      },
-      {
-        "author": "jasonfish568",
-        "text": "该机场在此之后承诺的补偿一直没有兑现，去追问就说事情还没结束就一直不给。\n连接速度超级慢，延迟超高。可以拉黑了，垃圾",
-        "createdAt": "2026-07-30T08:09:45Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "![Image](https://github.com/user-attachments/assets/155df33c-d5e7-47db-9cee-4ad6220f7fd1)\n\n**一些当前确信的情报：**包括但不限于知名奶昔机场（见图）；目前**几乎全部中转机场**都受上游拔线影响陷入高度不稳定状态，或已无线路可用；暂无法确定通报拔线是否会长期持续乃至“变本加厉”，在一切未完全恢复如初之前，购买任何机场，务必**仅月付**；备好备用机场，避免完全掉线；",
-        "createdAt": "2026-04-11T10:17:07Z"
-      }
-    ]
-  },
-  {
     "id": 393,
     "issueNumber": 393,
     "source": "upstream",
@@ -13076,55 +13693,6 @@
     ]
   },
   {
-    "id": 296,
-    "issueNumber": 296,
-    "source": "upstream",
-    "repository": "limbopro/Paolujichang",
-    "title": "[机场跑路/预警]极速云机场",
-    "state": "OPEN",
-    "url": "https://github.com/limbopro/Paolujichang/issues/296",
-    "createdAt": "2026-07-21T03:35:02Z",
-    "updatedAt": "2026-11-19T14:14:36Z",
-    "riskLevel": "high",
-    "labels": [],
-    "summary": "【机场】极速云 · 【现状】差 · 【不可用】6天天 · 【补充】无法联系客服，且尝试在支付宝申请退款后，商家直接关闭了我的账号，剩余使用时间归0！ - ： 极速云 ： https://905.jsy902.xyz/ ： 20天 ：1年 差，节点大部分不可用，即使连接几乎无法使用 ： 差 ：否 ： ： 6天 ： 联通 ： windows ： 无法联系客服，且尝试在支付宝申请退款后，商家直接关",
-    "body": "**机场名称**：  极速云\n**机场网址**：  https://905.jsy902.xyz/\n**已使用时长**：  20天\n**近期续费套餐时长**：1年\n**机场此前使用体验：**   差，节点大部分不可用，即使连接几乎无法使用\n**机场当前使用体验**：  差\n**机场当前能否与机场方取的联系**：否\n**近期不可用情况起止时间**：  \n**1周内的不可用天数**：  6天\n**所使用的运营商**：  联通\n**所使用的客户端**：   windows\n**其他细节补充**：  无法联系客服，且尝试在支付宝申请退款后，商家直接关闭了我的账号，剩余使用时间归0！\n\n**客服不回复**\n<img width=\"942\" height=\"623\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/df598b94-ace1-491e-97c5-5373644fe63f\" />\n\n**可以看到我申请工单的时候：\n注册时间：2026/06/26\n套餐名称：【端午特惠】年付-1000G\n到期时间：2027/06/26**\n<img width=\"1210\" height=\"575\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/f562b00d-0f93-4526-99f0-ddcf7279d5d9\" />\n\n**申请退款后，商家直接给我关停账号，剩余天数归0**\n<img width=\"1066\" height=\"452\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/0ad899d7-f30f-452f-a7aa-71e4e450c466\" />",
-    "commentCount": 6,
-    "reactionCount": 0,
-    "latestComments": [
-      {
-        "author": "Lmce",
-        "text": "> 2026.11.16 全红，不能用，tg群禁言，客服不回复\n\n妈的 我买错了 我以为以前是其他的机场 这机场跑路了钱又退不了",
-        "createdAt": "2026-11-19T14:14:36Z"
-      },
-      {
-        "author": "axh2008",
-        "text": "我也是，极速云节点全红，不是延时高是Error，1000G才用了15.8G",
-        "createdAt": "2026-11-17T06:41:58Z"
-      },
-      {
-        "author": "13348874211-boop",
-        "text": "2026.11.16\n全红，不能用，tg群禁言，客服不回复",
-        "createdAt": "2026-11-16T02:17:25Z"
-      },
-      {
-        "author": "Mitchellkobe",
-        "text": "4月份买到现在，中间有不能用的，但是贵在便宜啊，现在还在用",
-        "createdAt": "2026-11-15T17:33:44Z"
-      },
-      {
-        "author": "welcomeH",
-        "text": "重点关注极速云，是不是要跑路，摆烂了，节点真的是一言难尽啊，不断更新订阅和刷新，一点用也没有，后来者注意避坑",
-        "createdAt": "2026-09-09T03:58:17Z"
-      },
-      {
-        "author": "xugaocai847-a11y",
-        "text": "我也是用的这个垃圾，几个月了，完全无法正常使用。反馈问题就是让更新客户端，更新节点，完全无用。电报群直接全部禁言，没人能发言了，让退费也是不退的",
-        "createdAt": "2026-08-09T05:07:27Z"
-      }
-    ]
-  },
-  {
     "id": 387,
     "issueNumber": 387,
     "source": "upstream",
@@ -15540,290 +16108,6 @@
     ]
   },
   {
-    "id": 243,
-    "issueNumber": 243,
-    "source": "upstream",
-    "repository": "limbopro/Paolujichang",
-    "title": "[机场跑路/预警] ByWave",
-    "state": "OPEN",
-    "url": "https://github.com/limbopro/Paolujichang/issues/243",
-    "createdAt": "2026-05-22T12:31:16Z",
-    "updatedAt": "2026-11-02T08:13:35Z",
-    "riskLevel": "high",
-    "labels": [],
-    "summary": "【机场】Bywave · 【不可用】7天天 - 机场名称：Bywave 机场网址：https://u.bws.lol 机场状态：节点全部失效超过1个月，大概率已跑路 已使用时长：3年 近期续费套餐时长：1年 能否与机场方取的联系：TG无响应，官网只有机器人回复 不可用情况起止时间：202",
-    "body": "机场名称：Bywave\n机场网址：https://u.bws.lol\n机场状态：节点全部失效超过1个月，大概率已跑路\n已使用时长：3年\n近期续费套餐时长：1年\n能否与机场方取的联系：TG无响应，官网只有机器人回复\n不可用情况起止时间：2026.03.01\n1周内的不可用天数：7天\n\n其他补充：\n\n25年下半年起断连频率逐步增加，26年3月起可用节点逐步减少，4月起机场基本处于不可用状态\nemby站所有资源全挂，官网只剩机器人客服，TG无人响应\n\n**其他补充**：",
-    "commentCount": 53,
-    "reactionCount": 0,
-    "latestComments": [
-      {
-        "author": "Neil-2322",
-        "text": "> 30\\. `由于近期开会因素，导致服务器波动，正在现在更换服务器IP，请稍后 为了应对类似问题，我们开启了 订阅时效，现在导入/更新订阅需要先在官网打开订阅开关，开启后订阅时效为 5分钟 ， 5分钟内可导入订阅。 订阅开关关闭后，已经导入的节点不受影响 请更新订阅获取最新节点连接`\n>      用不了，去联系机器人发的这个，问就是不可抗力因素，反正其他机场都能用，就他这一家今年都不稳定\n\n我试过按照他的要求导入了更新的订阅，也看到五分钟时效了，但是新导入的订阅，还是不行。我真是服了",
-        "createdAt": "2026-11-02T08:13:35Z"
-      },
-      {
-        "author": "shall1we",
-        "text": "草了，我真特么服，用校园网就不行，其他网络就还能看看延迟也大，其他vpn在校园网下就可以，都耽误看黄推了，到期就换别的，不过bywave之前是又便宜又好用，有个100多200G一年的套餐",
-        "createdAt": "2026-11-02T08:06:49Z"
-      },
-      {
-        "author": "maxfong",
-        "text": "`由于近期开会因素，导致服务器波动，正在现在更换服务器IP，请稍后\n为了应对类似问题，我们开启了 订阅时效，现在导入/更新订阅需要先在官网打开订阅开关，开启后订阅时效为 5分钟 ， 5分钟内可导入订阅。\n订阅开关关闭后，已经导入的节点不受影响\n请更新订阅获取最新节点连接`\n\n用不了，去联系机器人发的这个，问就是不可抗力因素，反正其他机场都能用，就他这一家今年都不稳定",
-        "createdAt": "2026-11-02T03:27:51Z"
-      },
-      {
-        "author": "Neil-2322",
-        "text": "大家还能用吗？我的也不行了",
-        "createdAt": "2026-11-02T03:16:17Z"
-      },
-      {
-        "author": "taogashi",
-        "text": "全挂\n\n<img width=\"731\" height=\"592\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/20ca6345-ffd7-4de6-9bf3-1591b4d0f999\" />",
-        "createdAt": "2026-10-29T07:15:37Z"
-      },
-      {
-        "author": "2601940602",
-        "text": "真拉胯，动不动就连不上",
-        "createdAt": "2026-08-13T11:44:45Z"
-      },
-      {
-        "author": "maxfong",
-        "text": "> <img alt=\"Image\" width=\"440\" height=\"246\" src=\"https://private-user-images.githubusercontent.com/31914597/630306294-07a1effb-d974-4051-9d45-97d6e63257f9.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU3MjEzNzMsIm5iZiI6MTc4NTcyMTA3MywicGF0aCI6Ii8zMTkxNDU5Ny82MzAzMDYyOTQtMDdhMWVmZmItZDk3NC00MDUxLTlkNDUtOTdkNmU2MzI1N2Y5LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODAzVDAxMzc1M1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTA3NmQwMGZiZjExNzE2ZTdhZTVjZjE1MDFlMjNkYTFiMDBjYzVlMTVhNWYwMzNiZDk4ZGQzNWY5NDQ1OTk2NzAmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.IHB8Xi0MsVKl-0mthUM--MRj99TGnFoHHBgCNL2Lvr0\"> 停摆了一个多月就给一个流量重置，表示以后不会续订了\n\n优惠码 续费还没有用，只有新买套餐才有用。。。",
-        "createdAt": "2026-08-03T01:40:03Z"
-      },
-      {
-        "author": "Neil-2322",
-        "text": "> <img alt=\"Image\" width=\"440\" height=\"246\" src=\"https://private-user-images.githubusercontent.com/31914597/630306294-07a1effb-d974-4051-9d45-97d6e63257f9.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU3MjAzNzAsIm5iZiI6MTc4NTcyMDA3MCwicGF0aCI6Ii8zMTkxNDU5Ny82MzAzMDYyOTQtMDdhMWVmZmItZDk3NC00MDUxLTlkNDUtOTdkNmU2MzI1N2Y5LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODAzVDAxMjExMFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWIyMzRlMjFlMTIwMDQ4YTIyZGU3MDA2ZWFlMWNjNjg2ZTZjZWJhMjAwMWZmMjEwNDBjZGJkYTAxZTM5M2RjMjImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.3gge41TeoGdh0P8OaPvbzlTf1Z8agEs_t30rSUomF1A\"> 停摆了一个多月就给一个流量重置，表示以后不会续订了\n\n省吃俭用，不舍得用，最后被一把磨平，重新开始。。。太过日子了，真的很不好T.T",
-        "createdAt": "2026-08-03T01:25:19Z"
-      },
-      {
-        "author": "2601940602",
-        "text": "<img width=\"440\" height=\"246\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/07a1effb-d974-4051-9d45-97d6e63257f9\" />\n停摆了一个多月就给一个流量重置，表示以后不会续订了",
-        "createdAt": "2026-08-03T01:18:40Z"
-      },
-      {
-        "author": "aswdxfr",
-        "text": "跑路了吧，把我余额清零，工单也删掉，客服没人回",
-        "createdAt": "2026-07-09T09:17:40Z"
-      },
-      {
-        "author": "CommanderXL",
-        "text": "@shall1we really？  是不是这几天打击的力度小了？  我用的其他的梯子这几天还是比较稳的。",
-        "createdAt": "2026-07-07T12:52:02Z"
-      },
-      {
-        "author": "shall1we",
-        "text": "可以了，今晚节点陆续交付，已经能刷新出延迟了",
-        "createdAt": "2026-07-07T12:45:12Z"
-      },
-      {
-        "author": "biansjie",
-        "text": "没完全跑路，机器人还在汇报进展\n\n<img width=\"578\" height=\"242\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/aac133e3-118a-4bf1-aad6-5fccc076a0d6\" />",
-        "createdAt": "2026-07-07T09:06:01Z"
-      },
-      {
-        "author": "GuoZhibin",
-        "text": "官网打不开了，节点也全部不可用了",
-        "createdAt": "2026-07-06T17:44:18Z"
-      },
-      {
-        "author": "maxfong",
-        "text": "这次是真的跑路了，电报机器人用不了了，以前不管什么情况至少机器人是可以签到的",
-        "createdAt": "2026-07-05T10:21:26Z"
-      },
-      {
-        "author": "Neil-2322",
-        "text": "官网能打开了，但是订阅还是不行",
-        "createdAt": "2026-06-29T01:26:22Z"
-      },
-      {
-        "author": "whk6688",
-        "text": "还是不行 怎么办呢",
-        "createdAt": "2026-06-29T01:17:57Z"
-      },
-      {
-        "author": "trinight",
-        "text": "一直上不去",
-        "createdAt": "2026-06-28T01:01:36Z"
-      },
-      {
-        "author": "asphodelus092",
-        "text": "目前奶昔可以稳定使用，已测试将近一个月，缺点是价格贵",
-        "createdAt": "2026-06-27T18:23:40Z"
-      },
-      {
-        "author": "juedobbihoo-dotcom",
-        "text": "官网突然又能打开了……",
-        "createdAt": "2026-06-27T01:52:56Z"
-      },
-      {
-        "author": "EdaDuan",
-        "text": "官网打不开，目前找不到更好用的了",
-        "createdAt": "2026-06-26T08:21:59Z"
-      },
-      {
-        "author": "1900494242",
-        "text": "彻底跑路了GG",
-        "createdAt": "2026-06-26T05:59:07Z"
-      },
-      {
-        "author": "momizao",
-        "text": "> 怎么又不能用了🙁\n\n官网也进不去",
-        "createdAt": "2026-06-25T12:26:11Z"
-      },
-      {
-        "author": "momizao",
-        "text": "怎么又不能用了🙁",
-        "createdAt": "2026-06-25T12:23:49Z"
-      },
-      {
-        "author": "Neil-2322",
-        "text": "> 又宕机了，上游故障，寻找新服务器。。。。真的服了\n\n最近其他家好像炸的也比较多，我看其他家也不好使了 T.T",
-        "createdAt": "2026-06-25T07:46:51Z"
-      },
-      {
-        "author": "shall1we",
-        "text": "又宕机了，上游故障，寻找新服务器。。。。真的服了",
-        "createdAt": "2026-06-25T07:40:14Z"
-      },
-      {
-        "author": "Neil-2322",
-        "text": "> [@Neil-2322](https://github.com/Neil-2322) 目前是不是不能用 ClashX 客户端，只能用 FIClash？\n\n很奇怪的是fl clash 我用不了，换成clash meta for Android可以了",
-        "createdAt": "2026-06-17T10:09:42Z"
-      },
-      {
-        "author": "Neil-2322",
-        "text": "> [@Neil-2322](https://github.com/Neil-2322) 目前是不是不能用 ClashX 客户端，只能用 FIClash？\n\n我现在用的是clash meta for Android，目前可用…",
-        "createdAt": "2026-06-17T10:08:31Z"
-      },
-      {
-        "author": "shall1we",
-        "text": "> [@Neil-2322](https://github.com/Neil-2322) 目前是不是不能用 ClashX 客户端，只能用 FIClash？\n\nclashX已经不支持了，得换Fclash或者它自己的app",
-        "createdAt": "2026-06-17T07:42:31Z"
-      },
-      {
-        "author": "shall1we",
-        "text": "你们有没有突然出现节点不可用，chatgpt显示需要关闭VPN，但谷歌都可以打开，我不知道是不是校园网的问题",
-        "createdAt": "2026-06-17T07:41:35Z"
-      },
-      {
-        "author": "yuhongwei380",
-        "text": "已测试，clashmi yml正常可以 拉到节点",
-        "createdAt": "2026-06-17T07:01:44Z"
-      },
-      {
-        "author": "CommanderXL",
-        "text": "@Neil-2322 目前是不是不能用 ClashX 客户端，只能用 FIClash？",
-        "createdAt": "2026-06-17T06:56:28Z"
-      },
-      {
-        "author": "Neil-2322",
-        "text": "> 可以了恢复了6.17，不知道这次有没有补偿\n\n感谢提醒，我的也恢复了…一开始客服提示还使用FLCLASH，于是我就换了，但是使用FLCLASH打不开谷歌。\n现在我又换回了Clash Meta，又可以使用了…😂",
-        "createdAt": "2026-06-17T03:45:20Z"
-      },
-      {
-        "author": "shall1we",
-        "text": "可以了恢复了6.17，不知道这次有没有补偿",
-        "createdAt": "2026-06-17T03:11:47Z"
-      },
-      {
-        "author": "maxfong",
-        "text": "> 更新最新状态，6月8号下午开始，所有节点全挂，官方说法是等上游回复，目前是失联状态，且订阅地址的域名疑似过期，极大概率跑路。近期不管买哪家的梯子，建议都只买一个月，没有哪家是保证稳定的，随时都有跑路的风险\n\n看订阅域名续了一年，客服回复每天都带上新日期，但是工单没人处理了",
-        "createdAt": "2026-06-14T09:19:52Z"
-      },
-      {
-        "author": "asphodelus092",
-        "text": "更新最新状态，6月8号下午开始，所有节点全挂，官方说法是等上游回复，目前是失联状态，且订阅地址的域名疑似过期，极大概率跑路。近期不管买哪家的梯子，建议都只买一个月，没有哪家是保证稳定的，随时都有跑路的风险",
-        "createdAt": "2026-06-13T18:04:10Z"
-      },
-      {
-        "author": "asphodelus092",
-        "text": "> > > > tg群我看全是广告 我是不是加错了\n> > > > 获取 Outlook for iOShttps://aka.ms/o0ukef\n> > > > […](#)\n> > > \n> > > \n> > > 那你肯定是加错了，https://t.me/bywavego\n> > \n> > \n> > hello, 为什么我官网复制的订阅链接在 clash verge 中无法导入订阅，显示超时\n> > <img alt=\"Image\" width=\"347\" height=\"313\" src=\"https://private-user-images.githubusercontent.com/44232619/605228051-ed17dab1-fc71-4bf7-a7b8-d604dc84f06b.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODEzNzM4MzEsIm5iZiI6MTc4MTM3MzUzMSwicGF0aCI6Ii80NDIzMjYxOS82MDUyMjgwNTEtZWQxN2RhYjEtZmM3MS00YmY3LWE3YjgtZDYwNGRjODRmMDZiLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA2MTMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwNjEzVDE3NTg1MVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTNmY2RjMjdmYmUxNDY5NWNlYTE0M2YzYWJmNzlkN2U0MTFiYTYxY2JlNGZiMDQ5MzAwYjhjZTNmODNmNzlkMmQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.D15yRx7wfwBs-6cyva6y3j9_FthPwV81SfpVvTOqUOI\">\n> \n> 一样的，节点加载不出来\n\n刚更新完可以导入的，但是要开着别的梯子才能把节点信息都拉下来，本周一8号下午开始，所有节点全挂，说是等上游回复，目前是失联状态",
-        "createdAt": "2026-06-13T18:01:17Z"
-      },
-      {
-        "author": "asphodelus092",
-        "text": "> > > tg群我看全是广告 我是不是加错了\n> > > 获取 Outlook for iOShttps://aka.ms/o0ukef\n> > > […](#)\n> > \n> > \n> > 那你肯定是加错了，https://t.me/bywavego\n> \n> hello, 为什么我官网复制的订阅链接在 clash verge 中无法导入订阅，显示超时\n> \n> <img alt=\"Image\" width=\"347\" height=\"313\" src=\"https://private-user-images.githubusercontent.com/44232619/605228051-ed17dab1-fc71-4bf7-a7b8-d604dc84f06b.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODEzNzM4MzEsIm5iZiI6MTc4MTM3MzUzMSwicGF0aCI6Ii80NDIzMjYxOS82MDUyMjgwNTEtZWQxN2RhYjEtZmM3MS00YmY3LWE3YjgtZDYwNGRjODRmMDZiLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA2MTMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwNjEzVDE3NTg1MVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTNmY2RjMjdmYmUxNDY5NWNlYTE0M2YzYWJmNzlkN2U0MTFiYTYxY2JlNGZiMDQ5MzAwYjhjZTNmODNmNzlkMmQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.D15yRx7wfwBs-6cyva6y3j9_FthPwV81SfpVvTOqUOI\">\n\n刚更新完可以导入的，但是要开着别的梯子才能把节点信息都拉下来，本周一8号下午开始，所有节点全挂，说是等上游回复，目前是失联状态",
-        "createdAt": "2026-06-13T18:01:09Z"
-      },
-      {
-        "author": "SheldonNico",
-        "text": "> > > tg群我看全是广告 我是不是加错了\n> > > 获取 Outlook for iOShttps://aka.ms/o0ukef\n> > > […](#)\n> > \n> > \n> > 那你肯定是加错了，https://t.me/bywavego\n> \n> hello, 为什么我官网复制的订阅链接在 clash verge 中无法导入订阅，显示超时\n> <img alt=\"Image\" width=\"347\" height=\"313\" src=\"https://private-user-images.githubusercontent.com/44232619/605228051-ed17dab1-fc71-4bf7-a7b8-d604dc84f06b.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODEzMDczMTcsIm5iZiI6MTc4MTMwNzAxNywicGF0aCI6Ii80NDIzMjYxOS82MDUyMjgwNTEtZWQxN2RhYjEtZmM3MS00YmY3LWE3YjgtZDYwNGRjODRmMDZiLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA2MTIlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwNjEyVDIzMzAxN1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWFjYWRlMzA3NzY1NDgyOGVhYzE0NjQ4ZjlhZGZiZTNhYjY0NWUwYmExMTRjNzAyNTIxYTRjZGQ5Mjk4YTMxYWUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.53MllqUoSlr5-yTDtPJN7nDeLHmMqP1TwzE7q0NjhWU\">\n\n可能是因为更新的时候不能走代理，不过没用，现在所有节点都是挂的\n<img width=\"1461\" height=\"1466\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/8ea709e5-c1e2-4347-88b8-2821d72cea2a\" />",
-        "createdAt": "2026-06-12T23:34:09Z"
-      },
-      {
-        "author": "Neil-2322",
-        "text": "> > > 不掉线的时候真的快，掉线的时间真的久\n> > \n> > \n> > 他家是不是去年也掉过，不会要跑路吧，我充了一年啊。。。哭死\n> \n> 去年确实有大概一个月时间掉过，然后又能用了，所以当时冲了半年，今年已经转便宜机场+vps分流 ai了\n\n我就比较毁了，我四月一号买了一年的，之前用了三个月月付，感觉很不错，省心，网速也快。\n但是连着三个月，每个月月付30太贵了，感觉没啥问题，就整了一个200G包一年的套餐。我才用了3个G。\n我朋友更惨，后面看我用着不错，也买同样的套餐。他的才用了500M。。。。",
-        "createdAt": "2026-06-11T07:03:11Z"
-      },
-      {
-        "author": "yuhongwei380",
-        "text": "> > 不掉线的时候真的快，掉线的时间真的久\n> \n> 他家是不是去年也掉过，不会要跑路吧，我充了一年啊。。。哭死\n\n去年确实有大概一个月时间掉过，然后又能用了，所以当时冲了半年，今年已经转便宜机场+vps分流 ai了",
-        "createdAt": "2026-06-11T06:56:47Z"
-      },
-      {
-        "author": "yuhongwei380",
-        "text": "这两周持续不可用状态，上次发公告说是切anytls，切之前还勉强能用，切之后就几乎不可用，工单无人回，网页客服说上游回复，然后不再支持V2RAYN等客户端，按照给的链接下载[FlClash](https://github.com/chen08209/FlClash) 也是无法导入的；更换订阅链接，故障依旧，还好只剩3个月了....",
-        "createdAt": "2026-06-11T06:55:58Z"
-      },
-      {
-        "author": "Neil-2322",
-        "text": "> 不掉线的时候真的快，掉线的时间真的久\n\n他家是不是去年也掉过，不会要跑路吧，我充了一年啊。。。哭死",
-        "createdAt": "2026-06-11T00:33:57Z"
-      },
-      {
-        "author": "ForeverSkys",
-        "text": "我也是，说是8号开始什么上游维护，真的烦",
-        "createdAt": "2026-06-10T15:17:23Z"
-      },
-      {
-        "author": "Erimya",
-        "text": "> > > > tg群我看全是广告 我是不是加错了\n> > > > 获取 Outlook for iOShttps://aka.ms/o0ukef\n> > > > […](#)\n> > > \n> > > \n> > > 那你肯定是加错了，https://t.me/bywavego\n> > \n> > \n> > hello, 为什么我官网复制的订阅链接在 clash verge 中无法导入订阅，显示超时\n> > <img alt=\"Image\" width=\"347\" height=\"313\" src=\"https://private-user-images.githubusercontent.com/44232619/605228051-ed17dab1-fc71-4bf7-a7b8-d604dc84f06b.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODEwODQxOTUsIm5iZiI6MTc4MTA4Mzg5NSwicGF0aCI6Ii80NDIzMjYxOS82MDUyMjgwNTEtZWQxN2RhYjEtZmM3MS00YmY3LWE3YjgtZDYwNGRjODRmMDZiLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA2MTAlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwNjEwVDA5MzEzNVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWM3Y2IwMmM4NzgxMmYwYWFkNjlkZWM5N2I0NDU4NWUyNzM2ZWQ2ZjM2ODdhZWU1YWY0NmUyMTE0YWQ2ZGFlNWQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.9zrEEf4iTYQrnJbiksiEpd-wHxTyx75EqREBVkiQ-LM\">\n> \n> 一样的，节点加载不出来\n\n两天了，问客服也只有机器人回复",
-        "createdAt": "2026-06-10T10:48:37Z"
-      },
-      {
-        "author": "oypl0603",
-        "text": "> > > tg群我看全是广告 我是不是加错了\n> > > 获取 Outlook for iOShttps://aka.ms/o0ukef\n> > > […](#)\n> > \n> > 那你肯定是加错了，https://t.me/bywavego\n> \n> hello, 为什么我官网复制的订阅链接在 clash verge 中无法导入订阅，显示超时\n> \n> <img width=\"347\" height=\"313\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/ed17dab1-fc71-4bf7-a7b8-d604dc84f06b\" />\n\n一样的，节点加载不出来",
-        "createdAt": "2026-06-10T00:31:21Z"
-      },
-      {
-        "author": "modaye",
-        "text": "> > tg群我看全是广告 我是不是加错了\n> > 获取 Outlook for iOShttps://aka.ms/o0ukef\n> > […](#)\n> \n> 那你肯定是加错了，https://t.me/bywavego\n\nhello, 为什么我官网复制的订阅链接在 clash verge 中无法导入订阅，显示超时\n\n<img width=\"347\" height=\"313\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/ed17dab1-fc71-4bf7-a7b8-d604dc84f06b\" />",
-        "createdAt": "2026-06-09T16:02:45Z"
-      },
-      {
-        "author": "asphodelus092",
-        "text": "> tg群我看全是广告 我是不是加错了\n> \n> 获取 Outlook for iOS<https://aka.ms/o0ukef>\n> […](#)\n\n那你肯定是加错了，https://t.me/bywavego",
-        "createdAt": "2026-06-08T17:40:43Z"
-      },
-      {
-        "author": "ckfrank",
-        "text": "tg群我看全是广告 我是不是加错了\n\n获取 Outlook for iOS<https://aka.ms/o0ukef>\n________________________________\n发件人: asphodelus092 ***@***.***>\n发送时间: Saturday, June 6, 2026 11:25:43 PM\n收件人: limbopro/Paolujichang ***@***.***>\n抄送: Frank ***@***.***>; Comment ***@***.***>\n主题: Re: [limbopro/Paolujichang] [机场跑路/预警] ByWave (Issue #243)\n\n[https://avatars.githubusercontent.com/u/45352461?s=20&v=4]asphodelus092 left a comment (limbopro/Paolujichang#243)<https://github.com/limbopro/Paolujichang/issues/243#issuecomment-4639418312>\n\n目前TG群通知协议由ss转anytls，大部分节点恢复到可用状态，但速度依然没有完全恢复\n老的clash客户端已不支持，需要换成Clash Verge\n\n―\nReply to this email directly, view it on GitHub<https://github.com/limbopro/Paolujichang/issues/243?email_source=notifications&email_token=AET2LNRCUJJSBZTO57VTLMD46QZXPA5CNFSNUABFM5UWIORPF5TWS5BNNB2WEL2JONZXKZKDN5WW2ZLOOQXTINRTHE2DCOBTGEZKM4TFMFZW63VHMNXW23LFNZ2KKZLWMVXHJLDGN5XXIZLSL5RWY2LDNM#issuecomment-4639418312>, or unsubscribe<https://github.com/notifications/unsubscribe-auth/AET2LNTYEQR447AIEAFSVX346QZXPAVCNFSM6AAAAACZJGHXR2VHI2DSMVQWIX3LMV43OSLTON2WKQ3PNVWWK3TUHM2DMMZZGQYTQMZRGI>.\nTriage notifications, keep track of coding agent tasks and review pull requests on the go with GitHub Mobile for iOS<https://github.com/notifications/mobile/ios/AET2LNQHGJPPHBCAPQT6KUL46QZXPA5CNFSNUABFM5UWIORPF5TWS5BNNB2WEL2JONZXKZKDN5WW2ZLOOQXTINRTHE2DCOBTGEZKM4TFMFZW63VHMNXW23LFNZ2KKZLWMVXHJKTGN5XXIZLSL5UW64Y> and Android<https://github.com/notifications/mobile/android/AET2LNUQJI6WIOKTENHLZ6L46QZXPA5CNFSNUABFM5UWIORPF5TWS5BNNB2WEL2JONZXKZKDN5WW2ZLOOQXTINRTHE2DCOBTGEZKM4TFMFZW63VHMNXW23LFNZ2KKZLWMVXHJLTGN5XXIZLSL5QW4ZDSN5UWI>. Download it today!\nYou are receiving this because you commented.Message ID: ***@***.***>",
-        "createdAt": "2026-06-07T05:29:53Z"
-      },
-      {
-        "author": "asphodelus092",
-        "text": "目前TG群通知协议由ss转anytls，需要重新配置订阅地址\n大部分节点恢复到可用状态，但速度依然没有完全恢复\n老的clash客户端已不支持，需要换成Clash Verge",
-        "createdAt": "2026-06-06T15:25:22Z"
-      },
-      {
-        "author": "HAL-42",
-        "text": "不掉线的时候真的快，掉线的时间真的久",
-        "createdAt": "2026-06-05T08:59:37Z"
-      },
-      {
-        "author": "ckfrank",
-        "text": "前几天炸了，今天又好了，官网一直能上，但是前几天连配置都下载不了，全部掉线；就没有一个更稳定的替代么，他家好的时候延迟又低又快，用过好几家其他的临时替代，能用但是速度不敢恭维",
-        "createdAt": "2026-06-03T16:07:49Z"
-      },
-      {
-        "author": "limuyang2",
-        "text": "亏我这机场我用了好几年",
-        "createdAt": "2026-06-01T07:20:41Z"
-      }
-    ]
-  },
-  {
     "id": 331,
     "issueNumber": 331,
     "source": "upstream",
@@ -16293,250 +16577,6 @@
         "author": "Gudao369",
         "text": "已经断了好几天了 谁知道什么时候恢复",
         "createdAt": "2026-06-23T08:19:41Z"
-      }
-    ]
-  },
-  {
-    "id": 317,
-    "issueNumber": 317,
-    "source": "upstream",
-    "repository": "limbopro/Paolujichang",
-    "title": "[机场异常/风险反馈]：flyingbird飞鸟机场",
-    "state": "OPEN",
-    "url": "https://github.com/limbopro/Paolujichang/issues/317",
-    "createdAt": "2026-09-03T02:42:23Z",
-    "updatedAt": "2026-10-29T05:31:27Z",
-    "riskLevel": "warning",
-    "labels": [
-      {
-        "name": "观察中 👀",
-        "color": "5750e0"
-      }
-    ],
-    "summary": "【机场】flyingbird · 【现状】完全无法使用 · 【不可用】全天 · 【补充】1.第一日是节点全挂,偶发几秒正常情况 2.第二日是节点显示正常但是没网,谷歌搜索,gpt均无法打开 两天的情况均测试热点/wifi/网线情况",
-    "body": "🏷️ **机场名称**：  flyingbird\n🔗 **机场网址**：  https://flyingbird.cc/\n⏳ **已使用时长**：2天\n💰 **近期续费套餐时长**：1月\n📖 **机场此前使用体验**：  首次体验就无法使用\n📊 **机场当前使用体验**：  完全无法使用\n🕐 **异常开始时间**：9月1日购买当天\n⏱️ **近期不可用情况起止时间**：  9月1日购买当天\n📅 **1周内的不可用天数**：  全\n🔄 **目前是否已经恢复**：否 \n📞 **是否能够与机场方取得联系**：否\n💬 **机场方是否有回应**：无\n📝 **机场方给出的原因或说明**：无\n📡 **所使用的运营商**：电信/移动  \n💻 **所使用的客户端**：  fbapp-lite(PC/安卓)\n📌 **其他细节补充**：1.第一日是节点全挂,偶发几秒正常情况 2.第二日是节点显示正常但是没网,谷歌搜索,gpt均无法打开 两天的情况均测试热点/wifi/网线情况\n\n<img width=\"1484\" height=\"1190\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/7a6b31e4-6d7d-4c39-be8a-f711b381b2c6\" />",
-    "commentCount": 44,
-    "reactionCount": 0,
-    "latestComments": [
-      {
-        "author": "LuoXiaoQiua",
-        "text": "win端也一样，昨天晚上不是很稳定，并且除了极个别节点，其它都用不了Gemini了。",
-        "createdAt": "2026-10-29T05:31:27Z"
-      },
-      {
-        "author": "SummerQXY",
-        "text": "ios端这两天又不行了（10.28号晚上开始），最近可能严打",
-        "createdAt": "2026-10-29T02:23:44Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "<img width=\"3510\" height=\"2532\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/2ec91013-2a3b-4808-8c8c-22a77d715f7f\" />\n\n运营商:电信。\n测速结果: 本地 vs 全局代理:Hong Kong-10。\n\nios Nextin 使用上倒没什么大变化…\nPC/Mac/Android 需要下载更新到最新客户端，较此前 timeout 情况少很多。",
-        "createdAt": "2026-10-03T09:51:13Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "> > > <img alt=\"Image\" width=\"1846\" height=\"1434\" src=\"https://private-user-images.githubusercontent.com/87935282/656351386-73c2e32b-8708-45c4-82c4-404700af4534.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTAwNzYxMzcsIm5iZiI6MTc5MDA3NTgzNywicGF0aCI6Ii84NzkzNTI4Mi82NTYzNTEzODYtNzNjMmUzMmItODcwOC00NWM0LTgyYzQtNDA0NzAwYWY0NTM0LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA5MjIlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwOTIyVDExMTcxN1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTVlZDYxYWQ1Mjc4MGMzZjQwNTk0YWUxMzA5ZWZjYWYzYzg2NWExYjI1Yjg5MzRiYmFiZDAxMGQyZjAzZjMzMTcmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.TCjohUJmPCW1Bt4dkyRXMb9umU4wwNWE8cxWxyS0VcY\"> 同样的，我也遇到了这样的情况。这个机场在 4 月份的拔线潮之后，就一直都是断断续续的，老是连不上。而且信号质量不好，特别是它面向 chatGPT 等 AI 项目解锁的时候，老是会出现重连。应该是换了以后，导致 IP 质量下降和线路质量下降导致的。而且他用的那个 F-CLASH 专用客户端的话，测速出来的结果和你用 clash Verge 后端测速出来的结果是不一致的，虚假测速。当初看着说青铜套餐一年也才 100 多，就买了，结果没有想到。这个项目是如此的差。\n> > \n> > \n> > 你说的应该是延迟测试，不是测速，测速你可以用Speedtest和Cloudflare speedtest。\n\n>  我也测试过测速，结果就是测速的结果依然是不理想的。我是湖南长沙联通 2000 兆用户，走香港出口的话，只能跑到7~8MB 每秒，走新加坡的话，跑到 6MB。每秒，日本基本上就连不通了。反正延迟不行，速度也不达标。\n\n7 8Mbps?   那确实不大行",
-        "createdAt": "2026-10-03T05:52:08Z"
-      },
-      {
-        "author": "nekocatso",
-        "text": "> > <img alt=\"Image\" width=\"1846\" height=\"1434\" src=\"https://private-user-images.githubusercontent.com/87935282/656351386-73c2e32b-8708-45c4-82c4-404700af4534.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTAwNzYxMzcsIm5iZiI6MTc5MDA3NTgzNywicGF0aCI6Ii84NzkzNTI4Mi82NTYzNTEzODYtNzNjMmUzMmItODcwOC00NWM0LTgyYzQtNDA0NzAwYWY0NTM0LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA5MjIlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwOTIyVDExMTcxN1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTVlZDYxYWQ1Mjc4MGMzZjQwNTk0YWUxMzA5ZWZjYWYzYzg2NWExYjI1Yjg5MzRiYmFiZDAxMGQyZjAzZjMzMTcmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.TCjohUJmPCW1Bt4dkyRXMb9umU4wwNWE8cxWxyS0VcY\"> 同样的，我也遇到了这样的情况。这个机场在 4 月份的拔线潮之后，就一直都是断断续续的，老是连不上。而且信号质量不好，特别是它面向 chatGPT 等 AI 项目解锁的时候，老是会出现重连。应该是换了以后，导致 IP 质量下降和线路质量下降导致的。而且他用的那个 F-CLASH 专用客户端的话，测速出来的结果和你用 clash Verge 后端测速出来的结果是不一致的，虚假测速。当初看着说青铜套餐一年也才 100 多，就买了，结果没有想到。这个项目是如此的差。\n> \n> 你说的应该是延迟测试，不是测速，测速你可以用Speedtest和Cloudflare speedtest。\n\n我也测试过测速，结果就是测速的结果依然是不理想的。我是湖南长沙联通 2000 兆用户，走香港出口的话，只能跑到7~8MB 每秒，走新加坡的话，跑到 6MB。每秒，日本基本上就连不通了。反正延迟不行，速度也不达标。",
-        "createdAt": "2026-10-03T05:24:32Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "> <img alt=\"Image\" width=\"585\" height=\"1266\" src=\"https://private-user-images.githubusercontent.com/53378607/657759317-46af9bd1-8c2a-4787-837e-8fbf3b2970d8.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTAyNDI3NDQsIm5iZiI6MTc5MDI0MjQ0NCwicGF0aCI6Ii81MzM3ODYwNy82NTc3NTkzMTctNDZhZjliZDEtOGMyYS00Nzg3LTgzN2UtOGZiZjNiMjk3MGQ4LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA5MjQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwOTI0VDA5MzQwNFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTkyNDI0N2I1MTNjYTczMDA0NzJlMThkMWM5Zjk5YmJhODg3ZTczOWQyNjYzNzVhNjJkYWE0OWYxMTE5MGU3MDImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.RhSyobo5aspg7IVdK7Gs-yR4oPObvzyfl4wd7N58qSQ\">\n> 今天炸了🤡\n\n<img width=\"585\" height=\"1266\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/8a096774-5af4-4ab9-bdcc-fc05ca2713e5\" />\n\n又开始了😓",
-        "createdAt": "2026-09-24T09:36:52Z"
-      },
-      {
-        "author": "xboxdevcat",
-        "text": "> > > 近2-3天在同一个WiFi下，MacOS客户端全是超时，iOS客户端多数节点还能连上\n> > \n> > \n> > 我以为是我电脑的问题 弄了好几个小时还是不行 macos 都不好使啊\n> \n> 我换了2台Mac设备，在2个不同的网络环境试过，都是MacOS客户端全部超时，iOS客户端能用\n\n一样，Mac和windows经常超时断线连不上，就iOS能用，反正过几天年付到期了，试试别的机场，我是不敢再买年付了，被这不稳定折磨了两个月了。",
-        "createdAt": "2026-09-24T09:12:20Z"
-      },
-      {
-        "author": "xboxdevcat",
-        "text": "我的飞鸟机场是去年9月份买的年付，在最近三个月开始非常不稳定，经常断线连不上，使用体验奇差，但奇怪的是只有windows才会经常断线连不上，手机上的虽然延迟高，但能连上，不过我大部分时间都是在windows使用，所以过几天到期后我就不续了。之前用的是HKSS的机场，用了几年了，在去年开始经常连不上后我才换的飞鸟，没想到飞鸟也一样出现这种极度不稳定的情况，鉴于目前的网络环境，真的不建议买年付套餐，必须按月付套餐购买。",
-        "createdAt": "2026-09-24T09:07:30Z"
-      },
-      {
-        "author": "LuoXiaoQiua",
-        "text": "最近是有些不稳定，是不是因为国庆快到了",
-        "createdAt": "2026-09-24T06:29:14Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "<img width=\"585\" height=\"1266\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/46af9bd1-8c2a-4787-837e-8fbf3b2970d8\" />\n\n今天炸了🤡",
-        "createdAt": "2026-09-24T04:18:25Z"
-      },
-      {
-        "author": "zhaovanessa",
-        "text": "> > > > 近2-3天在同一个WiFi下，MacOS客户端全是超时，iOS客户端多数节点还能连上\n> > > \n> > > \n> > > 我以为是我电脑的问题 弄了好几个小时还是不行 macos 都不好使啊\n> > \n> > \n> > 我换了2台Mac设备，在2个不同的网络环境试过，都是MacOS客户端全部超时，iOS客户端能用\n> \n> ios现在还能正常用？\n\n部分节点还能连上\n\n<img width=\"660\" height=\"1434\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/5c188363-43a3-4bcf-a614-5f7192555a43\" /> \n\n<img width=\"828\" height=\"1476\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/9bd9c9f7-5b04-4624-81ff-cd4d21f33061\" />",
-        "createdAt": "2026-09-24T02:10:28Z"
-      },
-      {
-        "author": "Chulanhaku",
-        "text": "> > > 近2-3天在同一个WiFi下，MacOS客户端全是超时，iOS客户端多数节点还能连上\n> > \n> > \n> > 我以为是我电脑的问题 弄了好几个小时还是不行 macos 都不好使啊\n> \n> 我换了2台Mac设备，在2个不同的网络环境试过，都是MacOS客户端全部超时，iOS客户端能用\n\nios现在还能正常用？",
-        "createdAt": "2026-09-24T02:02:31Z"
-      },
-      {
-        "author": "Chulanhaku",
-        "text": "安卓和window全部断连一天多了，感觉确定跑路了",
-        "createdAt": "2026-09-24T02:02:09Z"
-      },
-      {
-        "author": "zhaovanessa",
-        "text": "> > 近2-3天在同一个WiFi下，MacOS客户端全是超时，iOS客户端多数节点还能连上\n> \n> 我以为是我电脑的问题 弄了好几个小时还是不行 macos 都不好使啊\n\n我换了2台Mac设备，在2个不同的网络环境试过，都是MacOS客户端全部超时，iOS客户端能用",
-        "createdAt": "2026-09-24T01:13:46Z"
-      },
-      {
-        "author": "Jayyuer",
-        "text": "> 近2-3天在同一个WiFi下，MacOS客户端全是超时，iOS客户端多数节点还能连上\n\n我以为是我电脑的问题 弄了好几个小时还是不行 macos 都不好使啊",
-        "createdAt": "2026-09-23T19:14:56Z"
-      },
-      {
-        "author": "zhaovanessa",
-        "text": "近2-3天在同一个WiFi下，MacOS客户端全是超时，iOS客户端多数节点还能连上",
-        "createdAt": "2026-09-23T15:15:02Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "> <img alt=\"Image\" width=\"1846\" height=\"1434\" src=\"https://private-user-images.githubusercontent.com/87935282/656351386-73c2e32b-8708-45c4-82c4-404700af4534.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTAwNzYxMzcsIm5iZiI6MTc5MDA3NTgzNywicGF0aCI6Ii84NzkzNTI4Mi82NTYzNTEzODYtNzNjMmUzMmItODcwOC00NWM0LTgyYzQtNDA0NzAwYWY0NTM0LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA5MjIlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwOTIyVDExMTcxN1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTVlZDYxYWQ1Mjc4MGMzZjQwNTk0YWUxMzA5ZWZjYWYzYzg2NWExYjI1Yjg5MzRiYmFiZDAxMGQyZjAzZjMzMTcmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.TCjohUJmPCW1Bt4dkyRXMb9umU4wwNWE8cxWxyS0VcY\"> 同样的，我也遇到了这样的情况。这个机场在 4 月份的拔线潮之后，就一直都是断断续续的，老是连不上。而且信号质量不好，特别是它面向 chatGPT 等 AI 项目解锁的时候，老是会出现重连。应该是换了以后，导致 IP 质量下降和线路质量下降导致的。而且他用的那个 F-CLASH 专用客户端的话，测速出来的结果和你用 clash Verge 后端测速出来的结果是不一致的，虚假测速。当初看着说青铜套餐一年也才 100 多，就买了，结果没有想到。这个项目是如此的差。\n\n你说的应该是延迟测试，不是测速，测速你可以用Speedtest和Cloudflare speedtest。",
-        "createdAt": "2026-09-22T11:51:11Z"
-      },
-      {
-        "author": "nekocatso",
-        "text": "<img width=\"1846\" height=\"1434\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/73c2e32b-8708-45c4-82c4-404700af4534\" />\n同样的，我也遇到了这样的情况。这个机场在 4 月份的拔线潮之后，就一直都是断断续续的，老是连不上。而且信号质量不好，特别是它面向 chatGPT 等 AI 项目解锁的时候，老是会出现重连。应该是换了以后，导致 IP 质量下降和线路质量下降导致的。而且他用的那个 F-CLASH 专用客户端的话，测速出来的结果和你用 clash Verge 后端测速出来的结果是不一致的，虚假测速。当初看着说青铜套餐一年也才 100 多，就买了，结果没有想到。这个项目是如此的差。",
-        "createdAt": "2026-09-22T09:36:59Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "> 已经登不上了，明天刚好是最后一天。使用飞鸟 2 年，过去网路通畅稳定，价格实惠，一直是季付。现在登录不上，ChatGPT 节点也不稳定，放弃了，要换其他平台了。再见了，飞鸟![Screenshot_2026-09-22-12-39-26-329_com.fbclient.app.jpg](https://github.com/user-attachments/assets/41542c7c-453b-44dd-a296-5dadc283c7ef)\n\n时光飞逝…",
-        "createdAt": "2026-09-22T05:32:55Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "<img width=\"2340\" height=\"2532\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/45cc9b2c-725d-4125-abbd-6b336c34b747\" />\n\n更新了下节点 现在我这边倒还是正常的 运营商电信",
-        "createdAt": "2026-09-22T05:29:19Z"
-      },
-      {
-        "author": "HauUhang",
-        "text": "已经登不上了，明天刚好是最后一天。使用飞鸟 2 年，过去网路通畅稳定，价格实惠，一直是季付。现在登录不上，ChatGPT 节点也不稳定，放弃了，要换其他平台了。再见了，飞鸟![Screenshot_2026-09-22-12-39-26-329_com.fbclient.app.jpg](https://github.com/user-attachments/assets/41542c7c-453b-44dd-a296-5dadc283c7ef)",
-        "createdAt": "2026-09-22T04:40:30Z"
-      },
-      {
-        "author": "DNC-7",
-        "text": "最近两天又频繁断网",
-        "createdAt": "2026-09-22T01:24:57Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "> > > > “不能使用的用户，请到官网下载最新版本！” cr 机场最新公告 mac/win/android 更新到 v3.1.8了 🥲 苹果iOS用户无影响 继续用nextin\n> > > \n> > > \n> > > 飞鸟用了两年多了，之前都很稳定也很快，今年换了自己的app之后就不行了。我本来是在arm64架构上用的订阅，取消第三方订阅之后没有适配的app用不了了也就算了，结果安卓和电脑端最近都很卡，要么就是显示延迟正常但是连不进去\n> > \n> > \n> > <img alt=\"Image\" width=\"1170\" height=\"1075\" src=\"https://private-user-images.githubusercontent.com/53378607/652293788-50e03de9-b791-4c87-8709-26294f252d6d.jpeg?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODk0ODQ4MTgsIm5iZiI6MTc4OTQ4NDUxOCwicGF0aCI6Ii81MzM3ODYwNy82NTIyOTM3ODgtNTBlMDNkZTktYjc5MS00Yzg3LTg3MDktMjYyOTRmMjUyZDZkLmpwZWc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwOTE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDkxNVQxNTAxNThaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1kNTY5MTFiMGJjMTc2NDQ4MzAxYzA3OGZlYWVlNTAzYWExNzczZDNiYWFmOTRjNWY2MTJkNWY3YzYzNTBiYmFlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZqcGVnIn0.ymnzxZ1FXGDTbJaJVuWum9n81TrzWo30MmbmQBqCA7A\">\n> > 时间过得真快啊！！！\n> > 我这边，iOS Nextin ，安卓 lite V3.1.8 目前可以正常使用。你的情况有点像另外一个老哥，应该不是普遍情况，卸载，清空缓存，升升级，重新登录看看。自己排查下，我可能没办法帮你操作核查。实在不行，或许该再备个机场了。\n> \n> 飞鸟目前就算能正常链接，速度也比以往慢了一下，高峰期不稳定性也比以前高。这些办法我都试过了但影响不大，已经有了新的机场。感谢维护这些issue！\n\n曾经也是我的心头好... \n\nhttps://github.com/limbopro/Paolujichang 这个仓库自 Rixcloud 机场跑路之后（2020年）就创建了，每年业界遇到点大波折，都会新增各类机场的issue，**今年4月至今新增 100+，可以大概想到4月全网中转拔线有多狠**。\n\n博主深知使用机场面临客观存在的不可预测性，类似 **同行ddos，上游跑路，拔线...**  亦常常建议大家月付yyds，体验好用后再季付不迟，最多半年付==。\n\nwhatever **建立合理预期，保持好心态，好心情**。\n\n以上。",
-        "createdAt": "2026-09-15T15:33:34Z"
-      },
-      {
-        "author": "Kraylll",
-        "text": "> > > “不能使用的用户，请到官网下载最新版本！” cr 机场最新公告 mac/win/android 更新到 v3.1.8了 🥲 苹果iOS用户无影响 继续用nextin\n> > \n> > \n> > 飞鸟用了两年多了，之前都很稳定也很快，今年换了自己的app之后就不行了。我本来是在arm64架构上用的订阅，取消第三方订阅之后没有适配的app用不了了也就算了，结果安卓和电脑端最近都很卡，要么就是显示延迟正常但是连不进去\n> \n> <img alt=\"Image\" width=\"1170\" height=\"1075\" src=\"https://private-user-images.githubusercontent.com/53378607/652293788-50e03de9-b791-4c87-8709-26294f252d6d.jpeg?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODk0ODQ4MTgsIm5iZiI6MTc4OTQ4NDUxOCwicGF0aCI6Ii81MzM3ODYwNy82NTIyOTM3ODgtNTBlMDNkZTktYjc5MS00Yzg3LTg3MDktMjYyOTRmMjUyZDZkLmpwZWc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwOTE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDkxNVQxNTAxNThaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1kNTY5MTFiMGJjMTc2NDQ4MzAxYzA3OGZlYWVlNTAzYWExNzczZDNiYWFmOTRjNWY2MTJkNWY3YzYzNTBiYmFlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZqcGVnIn0.ymnzxZ1FXGDTbJaJVuWum9n81TrzWo30MmbmQBqCA7A\">\n> 时间过得真快啊！！！\n> \n> 我这边，iOS Nextin ，安卓 lite V3.1.8 目前可以正常使用。你的情况有点像另外一个老哥，应该不是普遍情况，卸载，清空缓存，升升级，重新登录看看。自己排查下，我可能没办法帮你操作核查。实在不行，或许该再备个机场了。\n\n飞鸟目前就算能正常链接，速度也比以往慢了一下，高峰期不稳定性也比以前高。这些办法我都试过了但影响不大，已经有了新的机场。感谢维护这些issue！",
-        "createdAt": "2026-09-15T15:03:24Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "> > “不能使用的用户，请到官网下载最新版本！” cr 机场最新公告 mac/win/android 更新到 v3.1.8了 🥲 苹果iOS用户无影响 继续用nextin\n> \n> 飞鸟用了两年多了，之前都很稳定也很快，今年换了自己的app之后就不行了。我本来是在arm64架构上用的订阅，取消第三方订阅之后没有适配的app用不了了也就算了，结果安卓和电脑端最近都很卡，要么就是显示延迟正常但是连不进去\n\n<img width=\"1170\" height=\"1075\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/50e03de9-b791-4c87-8709-26294f252d6d\" />\n\n时间过得真快啊！！！\n\n我这边，iOS Nextin ，安卓 lite V3.1.8 目前可以正常使用。你的情况有点像另外一个老哥，应该不是普遍情况，卸载，清空缓存，升升级，重新登录看看。自己排查下，我可能没办法帮你操作核查。实在不行，或许该再备个机场了。",
-        "createdAt": "2026-09-15T14:48:44Z"
-      },
-      {
-        "author": "Kraylll",
-        "text": "> “不能使用的用户，请到官网下载最新版本！” cr 机场最新公告 mac/win/android 更新到 v3.1.8了 🥲 苹果iOS用户无影响 继续用nextin\n\n飞鸟用了两年多了，之前都很稳定也很快，今年换了自己的app之后就不行了。我本来是在arm64架构上用的订阅，取消第三方订阅之后没有适配的app用不了了也就算了，结果安卓和电脑端最近都很卡，要么就是显示延迟正常但是连不进去",
-        "createdAt": "2026-09-15T13:37:44Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "“不能使用的用户，请到官网下载最新版本！” cr 机场最新公告 mac/win/android 更新到 v3.1.8了 🥲 苹果iOS用户无影响 继续用nextin",
-        "createdAt": "2026-09-14T11:09:59Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "> 奇怪了，我用了3个月，7 8 9 没有全断过的，但是确实存在某个地区节点全挂掉的情况 最近又出了优惠活动，看了这个害我犹豫到底要不要续期-=-\n\n如果自己没什么判断能力 最好月付",
-        "createdAt": "2026-09-14T10:00:45Z"
-      },
-      {
-        "author": "LuoXiaoQiua",
-        "text": "奇怪了，我用了3个月，7 8 9 没有全断过的，但是确实存在某个地区节点全挂掉的情况\n最近又出了优惠活动，看了这个害我犹豫到底要不要续期-=-",
-        "createdAt": "2026-09-14T09:17:22Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "> 我也买了这个飞鸟机场 感觉效果不好 而且没有订阅链接 只有定制套壳flclash客户端\n\n确实。今年4月开始封端，转用定制客户端，不比以前了…。\n\n虽然客户端版本有在更新(v3了)，但还远未达到预期…，ios 的Nextin是第三方开发，我个人感觉还行，可以自己写分流与策略组模板。另外，加上还存在线路被通报拔线的可能，timeout 的情况还是很多，要经常更新。\n\n今年4月全网中转拔线，很多中转机场质量都下降了，也是差不多到7 8月才缓过劲来。大家应该买了也不止一个机场，应该有所感受。\n\n尽量保持月付，多备个机场，保持好心态，好心情。\n\n🥲",
-        "createdAt": "2026-09-09T04:10:57Z"
-      },
-      {
-        "author": "2DoVe2c",
-        "text": "我也买了这个飞鸟机场 感觉效果不好 而且没有订阅链接 只有定制套壳flclash客户端",
-        "createdAt": "2026-09-09T03:26:15Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "> > > 还是不行，安卓和windows都连不上\n> > \n> > \n> > <img alt=\"Image\" width=\"923\" height=\"2000\" src=\"https://private-user-images.githubusercontent.com/53378607/647751154-57e05e80-eba4-4fb5-ba7f-d3bae56530a8.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODg4NTk3NzEsIm5iZiI6MTc4ODg1OTQ3MSwicGF0aCI6Ii81MzM3ODYwNy82NDc3NTExNTQtNTdlMDVlODAtZWJhNC00ZmI1LWJhN2YtZDNiYWU1NjUzMGE4LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA5MDglMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwOTA4VDA5MjQzMVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWMxYTg4N2U1ZWQxZWNiMTY3MTQxOTE1Y2MwZDI2OWZkYzBmZThiMWQzZWMwNzk2NDYwYzEzOWQwM2I0OTNjOGMmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.ZkSwOCQZhVqQwbiD2iy4ZQm4iLw3uET9LmAvifhF-Jc\">\n> > “不能使用的用户，请到官网下载最新版本！”\n> \n> 断网了登不上飞鸟官网呜呜呜\n\nhttps://www.flyingbird.pro/auth/login",
-        "createdAt": "2026-09-08T09:48:04Z"
-      },
-      {
-        "author": "sprog-xhy",
-        "text": "> > 还是不行，安卓和windows都连不上\n> \n> <img alt=\"Image\" width=\"923\" height=\"2000\" src=\"https://private-user-images.githubusercontent.com/53378607/647751154-57e05e80-eba4-4fb5-ba7f-d3bae56530a8.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODg4NTk4NDgsIm5iZiI6MTc4ODg1OTU0OCwicGF0aCI6Ii81MzM3ODYwNy82NDc3NTExNTQtNTdlMDVlODAtZWJhNC00ZmI1LWJhN2YtZDNiYWU1NjUzMGE4LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA5MDglMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwOTA4VDA5MjU0OFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWVmZjgyYWYzMDA1MTliZTY4NmUyOWVjOGFlMThlYzliMzJmYzczYTQwMzVlY2QxNjQ1YjJlZGE2OTFhMGYxMWYmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.rvSghMScqBYvgLm6gsEgzr1cz06ZHZR_D_la6K342dk\">\n> “不能使用的用户，请到官网下载最新版本！”\n\n大佬能不能发个飞鸟的windows11安装包到我邮箱：sprog_xhy@163.com   【玫瑰】",
-        "createdAt": "2026-09-08T09:27:31Z"
-      },
-      {
-        "author": "sprog-xhy",
-        "text": "> > 还是不行，安卓和windows都连不上\n> \n> <img alt=\"Image\" width=\"923\" height=\"2000\" src=\"https://private-user-images.githubusercontent.com/53378607/647751154-57e05e80-eba4-4fb5-ba7f-d3bae56530a8.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODg4NTk3NzEsIm5iZiI6MTc4ODg1OTQ3MSwicGF0aCI6Ii81MzM3ODYwNy82NDc3NTExNTQtNTdlMDVlODAtZWJhNC00ZmI1LWJhN2YtZDNiYWU1NjUzMGE4LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA5MDglMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwOTA4VDA5MjQzMVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWMxYTg4N2U1ZWQxZWNiMTY3MTQxOTE1Y2MwZDI2OWZkYzBmZThiMWQzZWMwNzk2NDYwYzEzOWQwM2I0OTNjOGMmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.ZkSwOCQZhVqQwbiD2iy4ZQm4iLw3uET9LmAvifhF-Jc\">\n> “不能使用的用户，请到官网下载最新版本！”\n\n断网了登不上飞鸟官网呜呜呜",
-        "createdAt": "2026-09-08T09:25:45Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "> 还是不行，安卓和windows都连不上\n\n<img width=\"1440\" height=\"3120\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/57e05e80-eba4-4fb5-ba7f-d3bae56530a8\" />\n\n“不能使用的用户，请到官网下载最新版本！”",
-        "createdAt": "2026-09-08T08:51:31Z"
-      },
-      {
-        "author": "sprog-xhy",
-        "text": "还是不行，安卓和windows都连不上",
-        "createdAt": "2026-09-08T08:25:47Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "<img width=\"1170\" height=\"2532\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/2f303aaf-68a4-4022-be8f-5d5fe7f3924c\" />\n\n更新下节点，iOS Nextin，电信5G。",
-        "createdAt": "2026-09-06T15:20:00Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "> 飞鸟我用了几年了，这几天用不了了，所有节点全部timeout，官网也登不上了，应该是要跑路了吧\n\n时间过的真快啊 🥲",
-        "createdAt": "2026-09-06T15:16:04Z"
-      },
-      {
-        "author": "sprog-xhy",
-        "text": "飞鸟我用了几年了，这几天用不了了，所有节点全部timeout，官网也登不上了，应该是要跑路了吧",
-        "createdAt": "2026-09-06T11:54:47Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "> 之前已经发过了，但是看还有人买，忍不了再来发一次，看图，一个手机电信一个电脑联通。\n> \n> 这种现象是 长时间！！！！！！！大面积！！！！！！！！！每天发生的现象。\n> \n> 买了这个机场，那就相当于要忍受只有他心情好的时候你才能连上。\n> \n> 我从3月份买了它一年的，每天（记住是每天！）想要联网就是不停的手动点更新节点-测试延迟，等他心情好了，才能连！！！\n> \n> 备注：为了发这个信息，我登陆github连了半个多小时才把图片信息发出来。\n> \n> <img alt=\"Image\" width=\"734\" height=\"591\" src=\"https://private-user-images.githubusercontent.com/48112180/646696467-ed42e008-4e4f-42c6-a2a0-1ed873f49692.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODg1OTE5NTgsIm5iZiI6MTc4ODU5MTY1OCwicGF0aCI6Ii80ODExMjE4MC82NDY2OTY0NjctZWQ0MmUwMDgtNGU0Zi00MmM2LWEyYTAtMWVkODczZjQ5NjkyLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA5MDUlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwOTA1VDA3MDA1OFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTA5MTM2NWUyZTU2NmI4YmI3ODg3ZWRhNzJlODRmZGM0OTk0ZmJiYzAwYzJmNTNkZDc2ZDcwNmY1MDZiN2U5MTkmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.3sFA6HHfpwRUvbraZL_IM2Rh4FxxAg_AN90Zm2YUS4s\"> <img alt=\"Image\" width=\"910\" height=\"2000\" src=\"https://private-user-images.githubusercontent.com/48112180/646696532-301fc0da-0aec-443f-9085-461a818cabcc.jpg?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODg1OTE5NTgsIm5iZiI6MTc4ODU5MTY1OCwicGF0aCI6Ii80ODExMjE4MC82NDY2OTY1MzItMzAxZmMwZGEtMGFlYy00NDNmLTkwODUtNDYxYTgxOGNhYmNjLmpwZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA5MDUlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwOTA1VDA3MDA1OFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTdhY2YzMGZkYTc0ZWYwZWNkM2IwZjliYTY3Yzc0NDRkNjUzYzhkNWY4OWNjOGQ3NzAwMTlhYmViNWZjZDM0ZTgmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRmpwZWcifQ.uj1QRvtDcbCuNxYP7bhPEn_W4dctTVI-JT98CWC13mA\">\n\n买机场还是建议月付，觉得适合自己再季付不迟，最多半年付，**一定一定要视自己风险承受能力而定**。\n\n机场会遇到各种问题，不可抗力，如上游跑路，如全网中转拔线，如ddos，机场可能会改变，会调整，可能会不再适合你，甚者还**会跑路**(是的，**所有机场都有跑路的可能**)。务必务必在购买较长的机场套餐前，先问问自己，自己能接受这些变数吗？\n\n备好备用机场，保持月付，保持好心情。",
-        "createdAt": "2026-09-05T07:10:43Z"
-      },
-      {
-        "author": "Super-YYQ",
-        "text": "之前已经发过了，但是看还有人买，忍不了再来发一次，看图，一个手机电信一个电脑联通。\n\n这种现象是 长时间！！！！！！！大面积！！！！！！！！！每天发生的现象。\n\n买了这个机场，那就相当于要忍受只有他心情好的时候你才能连上。\n\n我从3月份买了它一年的，每天（记住是每天！）想要联网就是不停的手动点更新节点-测试延迟，等他心情好了，才能连！！！\n\n备注：为了发这个信息，我登陆github连了半个多小时才把图片信息发出来。\n\n<img width=\"734\" height=\"591\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/ed42e008-4e4f-42c6-a2a0-1ed873f49692\" />\n\n<img width=\"1256\" height=\"2760\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/301fc0da-0aec-443f-9085-461a818cabcc\" />",
-        "createdAt": "2026-09-05T06:34:10Z"
-      },
-      {
-        "author": "jsys5027",
-        "text": "我也是这个情况，更新节点也不行\n\n<img width=\"1080\" height=\"2400\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/a9260461-8192-4504-b505-a0293e9f52bb\" />",
-        "createdAt": "2026-09-04T14:09:17Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "<img width=\"2880\" height=\"1800\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/1bf35c96-e3cb-4e51-ba0b-ebeba19aadaa\" />\n\nMac lite 端基本正常。可以试试**先断开连接**，然后**再更新节点**；（Nextin 是第三方开发，机场选择接入，稳定得多。）",
-        "createdAt": "2026-09-03T03:30:42Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "<img width=\"1170\" height=\"2532\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/0c511cf3-03fe-419d-a574-cd851c475d49\" />\n\n\n电信，ios Nextin ，安卓 lite 目前基本正常。",
-        "createdAt": "2026-09-03T03:22:53Z"
       }
     ]
   },
@@ -19741,7 +19781,7 @@
     "url": "https://github.com/limbopro/Paolujichang/issues/311",
     "createdAt": "2026-08-22T13:56:16Z",
     "updatedAt": "2026-09-24T09:28:00Z",
-    "riskLevel": "warning",
+    "riskLevel": "archive",
     "labels": [
       {
         "name": "观察中 👀",
@@ -19800,7 +19840,7 @@
     "url": "https://github.com/limbopro/Paolujichang/issues/308",
     "createdAt": "2026-08-18T06:42:06Z",
     "updatedAt": "2026-09-24T08:46:30Z",
-    "riskLevel": "high",
+    "riskLevel": "archive",
     "labels": [],
     "summary": "【机场】呆鹅云 · 【现状】节点全部超时 · 【不可用】7天 · 【补充】Windows端与手机端均无法使用，订阅导入后显示节点超时 - 我是8月16号购买的订阅，从NekoBox首页的机场推荐找到的，购买前未去搜索核实这家机场的靠谱程度，结果购买完订阅发现用不了。。。 我不明白为何已经跑路的机场还会被NekoBox推荐到首页并置顶。 机场名称：呆鹅云 机场网址： https",
     "body": "我是8月16号购买的订阅，从NekoBox首页的机场推荐找到的，购买前未去搜索核实这家机场的靠谱程度，结果购买完订阅发现用不了。。。\n\n<img width=\"1920\" height=\"1009\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/c5de5dde-c885-4318-b9f4-beb099c46ead\" />\n\n我不明白为何已经跑路的机场还会被NekoBox推荐到首页并置顶。\n机场名称：呆鹅云  \n机场网址：  https://ehy.gosillygoose.net/\n已使用时长：0  \n近期续费套餐时长：3个月  \n机场此前使用体验： 无\n机场当前使用体验：  节点全部超时\n机场当前能否与机场方取的联系：否  \n近期不可用情况起止时间：2026年8月16日  \n1周内的不可用天数：7\n所使用的运营商：  中国电信、中国广电\n所使用的客户端：   clash meta、clash verge\n其他细节补充：Windows端与手机端均无法使用，订阅导入后显示节点超时",

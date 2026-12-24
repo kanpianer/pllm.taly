@@ -1,5 +1,430 @@
 [
   {
+    "id": 387,
+    "issueNumber": 387,
+    "source": "upstream",
+    "repository": "limbopro/Paolujichang",
+    "title": "[机场跑路/风险反馈]星岛梦网速极差",
+    "state": "OPEN",
+    "url": "https://github.com/limbopro/Paolujichang/issues/387",
+    "createdAt": "2026-11-15T04:14:44Z",
+    "updatedAt": "2026-12-24T03:51:02Z",
+    "riskLevel": "high",
+    "labels": [],
+    "summary": "反馈：星岛梦 2026-11-14 实测更新 购买：2026-11-13 永久不限时 100GB，¥100。 实测（中国移动宽带，同一条线）： • 2026-11-14 中午，星岛梦 SG02 51ms，但 fast.com 下载 330Kbps，加载延迟 440ms；同线裸连 195.85Mbps，樱花猫新加坡 200Mbps • 2026-11-14 2",
+    "body": "反馈：星岛梦 2026-11-14 实测更新\n购买：2026-11-13 永久不限时 100GB，¥100。\n实测（中国移动宽带，同一条线）：\n•  2026-11-14 中午，星岛梦 SG02 51ms，但 fast.com 下载 330Kbps，加载延迟 440ms；同线裸连 195.85Mbps，樱花猫新加坡 200Mbps\n•  2026-11-14 21:38 晚高峰，星岛梦 SG02 fast.com 230Kbps，加载延迟 487ms，上传 25Mbps；21:40 同线樱花猫新加坡 210Mbps，延迟 149/240ms，上传 29Mbps\n•  换了多个新加坡节点，都是几百 Kbps，延迟好看但带宽崩了\n客服：\n•  2026-11-14 下午客服回复：拒绝提供 Clash 订阅，只能使用他们提供的软件。\n•  后台无订阅按钮，知识库只推官方客户端，永久包提示“当前套餐不允许发起工单”，只能走右下角在线客服\n•  客服让重登换节点排查，本人已换多个节点无效，客服排队后至今未给解决方案、未处理退费",
+    "commentCount": 1,
+    "reactionCount": 0,
+    "latestComments": [
+      {
+        "author": "limbopro",
+        "text": "机场相关活跃 issue https://github.com/limbopro/Paolujichang/issues/354 ，请至该 issue 讨论。",
+        "createdAt": "2026-11-19T04:21:43Z"
+      }
+    ]
+  },
+  {
+    "id": 429,
+    "issueNumber": 429,
+    "source": "upstream",
+    "repository": "limbopro/Paolujichang",
+    "title": "[机场跑路/风险反馈]：墙裂VPN",
+    "state": "OPEN",
+    "url": "https://github.com/limbopro/Paolujichang/issues/429",
+    "createdAt": "2026-12-15T12:56:44Z",
+    "updatedAt": "2026-12-24T03:50:05Z",
+    "riskLevel": "warning",
+    "labels": [
+      {
+        "name": "观察中 👀",
+        "color": "5750e0"
+      }
+    ],
+    "summary": "【机场】墙裂VPN · 【现状】只剩下三个节点，两个台湾节点，一个新加坡节点，经常性整月无法使用，在我使用到5G或者20G的时候就突然掉线再也无法使用 · 【不可用】6天天 · 【补充】无",
+    "body": "🏷️ **机场名称**：  墙裂VPN\n🔗 **机场网址**： https://www.qianglie.com/ \n🔄 **机场状态**：服务暂不可用  \n⏳ **已使用时长**：3年  \n💰 **近期续费套餐时长**：1年  \n📖 **机场此前使用体验**：节点很多，每个月20rmb/100G流量，链接还算稳定  \n📊 **机场当前使用体验**： 只剩下三个节点，两个台湾节点，一个新加坡节点，经常性整月无法使用，在我使用到5G或者20G的时候就突然掉线再也无法使用\n🕐 **异常开始时间**：2026-07-07 21:58  \n⏱️ **近期不可用情况起止时间**：2026-07-07--2026-12-15  \n📅 **1周内的不可用天数**：6天  \n📞 **是否能够与机场方取得联系**：不能，我的工单均无任何回应  \n💬 **机场方是否有回应**：无  \n📝 **机场方给出的原因或说明**：无 \n📡 **所使用的运营商**：其他  \n💻 **所使用的客户端**：安卓/windos  \n📌 **其他细节补充**：无",
+    "commentCount": 1,
+    "reactionCount": 0,
+    "latestComments": [
+      {
+        "author": "limbopro",
+        "text": "还是不行吗？",
+        "createdAt": "2026-12-18T01:47:39Z"
+      }
+    ]
+  },
+  {
+    "id": 433,
+    "issueNumber": 433,
+    "source": "upstream",
+    "repository": "limbopro/Paolujichang",
+    "title": "[机场跑路/风险反馈]：Nfcloud",
+    "state": "OPEN",
+    "url": "https://github.com/limbopro/Paolujichang/issues/433",
+    "createdAt": "2026-12-16T14:13:49Z",
+    "updatedAt": "2026-12-24T03:49:43Z",
+    "riskLevel": "warning",
+    "labels": [
+      {
+        "name": "观察中 👀",
+        "color": "5750e0"
+      }
+    ],
+    "summary": "【机场】NFcloud · 【现状】所有节点非常卡顿，经常断线 · 【不可用】时断时续天 · 【补充】从7.1之后，几乎所有反馈“全部节点掉线/延迟测试均为较慢”，“Chatgpt上不去，报ERR_CONNECTION_CLOSED”等发起的工单支持，客服9月底之前通常只会统一回复“您好，客户端x.x.xx版本已发布，请先更新至后重试”；10月1日之后，发起的工单几乎均不回复。",
+    "body": "🏷️ **机场名称**：  NFcloud  \n🔗 **机场网址**：  https://nfcloud.one/  & https://cn1.nfcloud2025.xyz/#/\n🔄 **机场状态**：疑似摆烂状态 \n⏳ **已使用时长**：1年半  \n💰 **近期续费套餐时长**：1年\n📖 **机场此前使用体验**：  26年6月之前一切正常，6月中旬突然几乎全部节点均不可用/延迟极高。7月初开始主推官方客户端后稍有缓解，但自从12月开始官方客户端也开始经常断。\n📊 **机场当前使用体验**：  所有节点非常卡顿，经常断线\n🕐 **异常开始时间**：2026-12-10\n⏱️ **近期不可用情况起止时间**：  2026-12-10\n📅 **1周内的不可用天数**：  时断时续\n📞 **是否能够与机场方取得联系**：不确定  \n💬 **机场方是否有回应**：无  \n📝 **机场方给出的原因或说明**：12月16日客服回复：近期部分线路波动，影响了大家的使用体验，我们向大家致歉。我们已为北京时间 12 月 7 日上午 8 点仍在期的正常账号自动延长套餐 10 天，无需手动续期。请打开客户端刷新节点列表，再选择节点连接。如到期时间没有变化，请联系客服。\n\n但是仍然只有解释，实际节点仍然经常超时断线。\n\n——NFCLOUD \n📡 **所使用的运营商**：中国广电\n💻 **所使用的客户端**：  官方客户端v1.4.35\n📌 **其他细节补充**：从7.1之后，几乎所有反馈“全部节点掉线/延迟测试均为较慢”，“Chatgpt上不去，报ERR_CONNECTION_CLOSED”等发起的工单支持，客服9月底之前通常只会统一回复“您好，客户端x.x.xx版本已发布，请先更新至后重试”；10月1日之后，发起的工单几乎均不回复。",
+    "commentCount": 1,
+    "reactionCount": 0,
+    "latestComments": [
+      {
+        "author": "MaoKuErRR",
+        "text": "总结：官网能上，只能用其自家客户端。节点速度成谜，无法自动切换节点，且经常断线。创建工单后客服几乎从不回复（回复也是说套话），2026.6.18后已经被某gfw评测网站标记为高风险，个人认为其半跑路。",
+        "createdAt": "2026-12-18T01:08:55Z"
+      }
+    ]
+  },
+  {
+    "id": 207,
+    "issueNumber": 207,
+    "source": "upstream",
+    "repository": "limbopro/Paolujichang",
+    "title": "[机场跑路/预警] SoCloud（已恢复）",
+    "state": "OPEN",
+    "url": "https://github.com/limbopro/Paolujichang/issues/207",
+    "createdAt": "2026-04-11T10:10:23Z",
+    "updatedAt": "2026-12-24T03:00:27Z",
+    "riskLevel": "high",
+    "labels": [],
+    "summary": "【机场】SoCloud · 【不可用】4天 - ：SoCloud ：永久网址 socloud.me 备用网址 getgoso.net ：服务暂不可用 ：4 年 ：半年 ：否 ：04.09.2026 - 04.12.2026 ：4 ： 04.09.2026 发现服务不可用，但是官网公告显示",
+    "body": "**机场名称**：SoCloud\n**机场网址**：永久网址 socloud.me  备用网址 getgoso.net\n**机场状态**：服务暂不可用\n**已使用时长**：4 年\n**近期续费套餐时长**：半年\n**能否与机场方取的联系**：否\n**不可用情况起止时间**：04.09.2026 - 04.12.2026\n**1周内的不可用天数**：4\n\n**其他补充**：\n04.09.2026 发现服务不可用，但是官网公告显示正在努力恢复；\n04.10.2026 - ~~至今~~ 04.12.2026 官网直接打不开。\n04.13.2026 官网和节点恢复\n\n~~该机场联系方式只有官网工单系统。自官网无法访问开始，性质从服务不可用变成了失联。\n访问永久网址，浏览器显示 ERR_CONNECTION_TIMED_OUT（连接超时）；\n访问备用网址，浏览器显示 403 Forbidden（拒绝访问）。~~",
+    "commentCount": 30,
+    "reactionCount": 0,
+    "latestComments": [
+      {
+        "author": "bestwnh",
+        "text": "> 恢复正常个jb，用完绝对不续了，推荐的我朋友工单一个多月没人回复，想升级套餐也不行\n\n没办法，大佬不愿意改标题，估计是留点情面。。",
+        "createdAt": "2026-12-24T03:00:27Z"
+      },
+      {
+        "author": "xmsley614",
+        "text": "恢复正常个jb，用完绝对不续了，推荐的我朋友工单一个多月没人回复，想升级套餐也不行",
+        "createdAt": "2026-12-23T10:10:08Z"
+      },
+      {
+        "author": "mekayui",
+        "text": "确实烂，开的一年五百多的，V2节点跟V1没球区别一样慢，流量给的也少，今年炸了几次一点补偿没有，用了三四年一直懒得换，等到期了换掉",
+        "createdAt": "2026-12-01T11:15:43Z"
+      },
+      {
+        "author": "bestwnh",
+        "text": "、\n\n> > [@limbopro](https://github.com/limbopro) 我当初何尝不是希望可以妥善解决，但你我皆是被动的一方，而拥有主动权的那一方不解决问题，又有什么办法呢？\n> \n> 这个 issue 有8个月了快 状态无论open或close都是可以继续反馈的可以被搜索到的。你的情况其实很清晰又非常特别 6月开了套餐 没有一个节点能用 退到余额 11月用余额重新购买套餐 还是没有一个节点能用…\n\n情况可能是特别的，我前面都说了，不能用不是问题，多少机场都会有不能用的情况，6月份的时候我也没什么意见，我当时退款的时候还跟他们说等他们修好了稳定了我再用。这次最大的问题时官方的处理态度，你说一个渠道反馈看不见嘛，首先我第一个工单时被人为关闭的，但从头到尾没解决就直接关闭，他们不知道实际情况，没有问也算了，至少可以看到我使用没使用流量啊，我一直有更新订阅，流量始终为0的怎么就判断我的恢复正常了？然后我还尝试通过邮件和页面的客服模块去反馈，所有渠道都石沉大海，这是一句没看到就完事的吗？这是收费服务，商业行为，不是小朋友过家家，这么基本的情况都处理不好，还开什么站呢，其他客人的服务能做好？即使说做不好，那退费总会吧？干嘛不退呢？就是坑钱啊。而且排除我这个情况，前面已经有人反映补偿不给的情况，这些也是明着摆烂，耍无赖。你想想你都问到他脸上了，除了推卸，做了什么实际的事情吗？即使你说他当时觉得自己真的解决了，那一个一整个月的套餐，在最后几天客人才能使用，他们也不觉得自己有责任做出进一步的补偿的吗？所以压根就没真正理会过。",
+        "createdAt": "2026-12-01T00:21:05Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "> [@limbopro](https://github.com/limbopro) 我当初何尝不是希望可以妥善解决，但你我皆是被动的一方，而拥有主动权的那一方不解决问题，又有什么办法呢？\n\n这个 issue 有8个月了快 状态无论open或close都是可以继续反馈的可以被搜索到的。你的情况其实很清晰又非常特别 6月开了套餐 没有一个节点能用 退到余额 11月用余额重新购买套餐 还是没有一个节点能用…",
+        "createdAt": "2026-11-30T18:02:22Z"
+      },
+      {
+        "author": "bestwnh",
+        "text": "@limbopro 我当初何尝不是希望可以妥善解决，但你我皆是被动的一方，而拥有主动权的那一方不解决问题，又有什么办法呢？",
+        "createdAt": "2026-11-30T16:47:22Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "> [@limbopro](https://github.com/limbopro) 本来单纯是机场烂的问题，你没有义务帮我去反馈，首先我谢谢你的帮忙。我只希望你保持中立，别跟着烂就行。少一个机场少问题，这点钱我当喂狗，但既然这个repo是记录跑路预警的，那我把我真实体验发上来，很合理吧，也可以给别人参考吧，这才是这个repo的意义吧。即使我是小概率，但我肯定不是唯一，只是我找到了这个渠道去吐槽，而且发上来了，其他人没有而已。我们花费的是真金白银，这是合同违约，我追究不了这些无赖，吐槽一下让别人避雷总可以吧。\n\n@bestwnh 我删掉了那条“朝中… 我个人自始至终都是希望可以妥善解决的 请务必理解",
+        "createdAt": "2026-11-30T16:14:01Z"
+      },
+      {
+        "author": "bestwnh",
+        "text": "@limbopro 本来单纯是机场烂的问题，你没有义务帮我去反馈，首先我谢谢你的帮忙。我只希望你保持中立，别跟着烂就行。少一个机场少问题，这点钱我当喂狗，但既然这个repo是记录跑路预警的，那我把我真实体验发上来，很合理吧，也可以给别人参考吧，这才是这个repo的意义吧。即使我是小概率，但我肯定不是唯一，只是我找到了这个渠道去吐槽，而且发上来了，其他人没有而已。我们花费的是真金白银，这是合同违约，我追究不了这些无赖，吐槽一下让别人避雷总可以吧。",
+        "createdAt": "2026-11-30T15:02:58Z"
+      },
+      {
+        "author": "bestwnh",
+        "text": "我24号才回复过，你觉得恢复正常的话我会回来说这段话？然后今天到期了，我从头到尾，没有成功使用过1次，1次都没有，这就是他们说的基本恢复正常，我就被排除在基本之外。工单不看的话，邮件也不看？邮件也多？那反馈渠道都不看的话，是安慰剂？\n\n> [@limbopro](https://github.com/limbopro) 5天过去了，半点变化都没有。你都直接把issue给负责人了吧，依然没任何处理和回应，你说这不算跑路那算什么。。唯一完好的功能就是今天刚收到我套餐还剩5天就到期的提醒邮件，而我却连5秒钟都没正常使用过，真是讽刺。\n> \n> 我觉得这个issue可以重开了吧，或者我发个新的也可以，总得让人知道，这才是这个repo的意义不是么。。",
+        "createdAt": "2026-11-30T14:55:33Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "<img width=\"1170\" height=\"350\" alt=\"IMG_2709\" src=\"https://github.com/user-attachments/assets/c72885c2-a6b5-47aa-8751-054e402d0e06\" />\n\n@bestwnh",
+        "createdAt": "2026-11-30T14:55:11Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "<img width=\"1170\" height=\"1820\" alt=\"IMG_2708\" src=\"https://github.com/user-attachments/assets/6becc270-a0e7-4d3b-9e38-b59304a39b20\" />\n\n哎…",
+        "createdAt": "2026-11-30T14:49:36Z"
+      },
+      {
+        "author": "bestwnh",
+        "text": "今天套餐正式到期，依旧是没人管的装死状态，钱是花进去了，只能吃哑巴亏了，大伙拉黑吧。 \n\n@limbopro 标题改一下吧，“已恢复”改成“装死中”差不多了。",
+        "createdAt": "2026-11-30T09:28:28Z"
+      },
+      {
+        "author": "bestwnh",
+        "text": "@limbopro 5天过去了，半点变化都没有。你都直接把issue给负责人了吧，依然没任何处理和回应，你说这不算跑路那算什么。。唯一完好的功能就是今天刚收到我套餐还剩5天就到期的提醒邮件，而我却连5秒钟都没正常使用过，真是讽刺。\n\n我觉得这个issue可以重开了吧，或者我发个新的也可以，总得让人知道，这才是这个repo的意义不是么。。",
+        "createdAt": "2026-11-24T07:11:44Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "@bestwnh 不懂为什么工单也不回… 老群今天又还在回复↩️… ，官网也有出遇到的问题公告… 老群私密了 我把issue 推给他看看…",
+        "createdAt": "2026-11-19T17:37:31Z"
+      },
+      {
+        "author": "bestwnh",
+        "text": "你觉得“一上来就说跑路”，有没有想过前面的时间我尝试了多少种方式去联系网站方。。。这个帖子我6月份就搜到，一直没在这边发是因为我懒得发，不代表就不存在问题。。而这次发出来是因为我觉得是真跑路了，帮其他人避雷。。",
+        "createdAt": "2026-11-19T17:19:54Z"
+      },
+      {
+        "author": "bestwnh",
+        "text": "> > 补充一点，我以前也用了很久，也觉得挺好的。上一次用就是无法使用，找客户退到余额了，然后过了很久，最近有需要再开回来，然后依然不能用，而且这次是没人管的状态。\n> \n> <img alt=\"截屏2026-11-20 00 43 51\" width=\"1816\" height=\"1498\" src=\"https://private-user-images.githubusercontent.com/53378607/712382167-d22a00ad-32e0-4882-8627-8c6a11974afa.jpg?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTUxMDgzNjQsIm5iZiI6MTc5NTEwODA2NCwicGF0aCI6Ii81MzM3ODYwNy83MTIzODIxNjctZDIyYTAwYWQtMzJlMC00ODgyLTg2MjctOGM2YTExOTc0YWZhLmpwZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjExMTklMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMTE5VDE3MDc0NFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTdjMmI3Nzc4YmY0ZDk0NDVmMzVlY2M4YTgwMzdhOWRlZWNlZmEwYzAzNzY5NDEzY2QxMjgwODI2NjVhNDA5NjAmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRmpwZWcifQ.Q5rk3lStY1oBJEQvztEZBpxyjaikjmgdnqAid0nXkRo\">\n> 是吧 因为过去风评一直都还不错的 这个我不会乱说 也没收到更多负面评价。这个 issue 4月开的，恢复后用户自己就关了。时隔半年后就是你的反馈了，**，一上来就说跑路，一个月都完全没法用**？？ 我刷了下自己的订阅，绿的... ，也用了100来GB，APEC期间部分节点timeout，但你说**1个月完全没法用的情况，我这里真没出现过**。所以一定程度上，我也感到诧异。\n\n<img width=\"2380\" height=\"1948\" alt=\"CleanShot 2026-11-20 at 01 09 07@2x\" src=\"https://github.com/user-attachments/assets/a2745d99-9b7a-4989-b36f-32244e3f3f7c\" />\n\n<img width=\"602\" height=\"412\" alt=\"CleanShot 2026-11-20 at 01 09 43@2x\" src=\"https://github.com/user-attachments/assets/1d19f105-2290-4666-b01d-6328d6bb050b\" />\n\n<img width=\"2138\" height=\"752\" alt=\"CleanShot 2026-11-20 at 01 10 13@2x\" src=\"https://github.com/user-attachments/assets/f9eacfd4-d4ba-4966-8120-544073088254\" />\n\n你可以看我这一个月来的使用量，就是0，因为完全没有连通过，套餐剩10天了。地方网络会有差异，有些地方可以有些地方不可以其实也正常，这都不是问题，好好说明一下原因，能处理就处理，暂时处理不了像之前那样先退了后面再开也问题不大，问题是工单没人回复，邮件没人回复，网站客服询问没人回复。这些就不是网络因素能解释得通的，不是跑路也至少是摆烂了。",
+        "createdAt": "2026-11-19T17:16:17Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "> 补充一点，我以前也用了很久，也觉得挺好的。上一次用就是无法使用，找客户退到余额了，然后过了很久，最近有需要再开回来，然后依然不能用，而且这次是没人管的状态。\n\n<img width=\"1816\" height=\"1498\" alt=\"截屏2026-11-20 00 43 51\" src=\"https://github.com/user-attachments/assets/d22a00ad-32e0-4882-8627-8c6a11974afa\" />\n\n是吧 因为过去风评一直都还不错的 这个我不会乱说 也没收到更多负面评价。这个 issue 4月开的，恢复后用户自己就关了。时隔半年后就是你的反馈了，**，一上来就说跑路，一个月都完全没法用**？？ 我刷了下自己的订阅，绿的... ，也用了100来GB，APEC期间部分节点timeout，但你说**1个月完全没法用的情况，我这里真没出现过**。所以一定程度上，我也感到诧异。",
+        "createdAt": "2026-11-19T16:55:43Z"
+      },
+      {
+        "author": "bestwnh",
+        "text": "补充一点，我以前也用了很久，也觉得挺好的。上一次用就是无法使用，找客户退到余额了，然后过了很久，最近有需要再开回来，然后依然不能用，而且这次是没人管的状态。",
+        "createdAt": "2026-11-19T16:28:18Z"
+      },
+      {
+        "author": "bestwnh",
+        "text": "@limbopro 同样电信，南方，快一个月了，一个都连不上，全部fail，无论是官方的客户端还是自己的quanX和clash。链接重置过，客服问过，半点用都没有，工单一直挂着没人管没人回，在线客户只有机器人，邮件也没人回。这告诉我正常运营？",
+        "createdAt": "2026-11-19T16:26:03Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "补充下，我这边是电信，南方。\n\n> [@jasonfish568](https://github.com/jasonfish568) 别说补偿，我最后开的一个月完全不能用都没人管，第一次的工单还有人关掉（但没解决就关掉了），后面的工单完全不管了。邮件咨询也不回了，付费入口还开着，就是想着多骗一点。\n\n我算是老用户 很久很久以前也推荐过，好用。 1 2年前机场说是关闭新用户注册了，记不大清了，也就没推了。**今年4月全网中转拔线，影响很大，然后就有了这个issue。** \n\n\n目前应该也都是些老用户 老用户转介绍 按理说用的这么久了什么波折都遇到过了应该对彼此有些了解 不至于气性这么大 😑 \n\n感慨",
+        "createdAt": "2026-11-19T15:55:12Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "<img width=\"1170\" height=\"2151\" alt=\"IMG_0752\" src=\"https://github.com/user-attachments/assets/597c9372-e4e1-4b9c-85b7-8916639de48d\" />\n\n最近大半个月(重置周期)我用了120Gb这样，不是主力机场用的少一点。挂着，没太注意。\n\n老用户群说是**完全恢复要等APEC结束后，机房封了，目前缝缝补补先用着**。\n\n以上，是博主个人的使用情况和了解到的信息。",
+        "createdAt": "2026-11-19T15:32:09Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "> [@jasonfish568](https://github.com/jasonfish568) 别说补偿，我最后开的一个月完全不能用都没人管，第一次的工单还有人关掉（但没解决就关掉了），后面的工单完全不管了。邮件咨询也不回了，付费入口还开着，就是想着多骗一点。\n\n<img width=\"1168\" height=\"1272\" alt=\"IMG_0711\" src=\"https://github.com/user-attachments/assets/0bb6b991-e8c2-4583-9017-5305ae4fd2a4\" />\n\n@Jackietiger0320 知道是什么情况吗😳 ，这里有1个用户说他一个多月用不了了，说是跑路了  你这边有在使用吗？",
+        "createdAt": "2026-11-19T15:13:33Z"
+      },
+      {
+        "author": "bestwnh",
+        "text": "@jasonfish568 别说补偿，我最后开的一个月完全不能用都没人管，第一次的工单还有人关掉（但没解决就关掉了），后面的工单完全不管了。邮件咨询也不回了，付费入口还开着，就是想着多骗一点。",
+        "createdAt": "2026-11-19T14:42:18Z"
+      },
+      {
+        "author": "jasonfish568",
+        "text": "到最后都没给补偿，垃圾",
+        "createdAt": "2026-11-19T09:52:02Z"
+      },
+      {
+        "author": "bestwnh",
+        "text": "彻底跑路了。差不多一个月用不了，也没人回复。",
+        "createdAt": "2026-11-19T05:28:35Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "> 半个月前开始就非常慢 后来发现用他自己家的客户端就能满速 用v2和clash就慢死 读个网页都得卡 发工单问一个多星期了也没解决 难评 他不跑我都想跑了\n\n用客户端的话可以恢复到以前的速度。",
+        "createdAt": "2026-07-31T02:10:16Z"
+      },
+      {
+        "author": "jasonfish568",
+        "text": "> 半个月前开始就非常慢 后来发现用他自己家的客户端就能满速 用v2和clash就慢死 读个网页都得卡 发工单问一个多星期了也没解决 难评 他不跑我都想跑了\n\n我不敢用他家的客户端，不想装莫名其妙的软件啊。真的准备跑了",
+        "createdAt": "2026-07-30T18:57:11Z"
+      },
+      {
+        "author": "weeww1",
+        "text": "半个月前开始就非常慢 \n后来发现用他自己家的客户端就能满速 用v2和clash就慢死 读个网页都得卡 \n发工单问一个多星期了也没解决 难评 他不跑我都想跑了",
+        "createdAt": "2026-07-30T15:53:32Z"
+      },
+      {
+        "author": "jasonfish568",
+        "text": "该机场在此之后承诺的补偿一直没有兑现，去追问就说事情还没结束就一直不给。\n连接速度超级慢，延迟超高。可以拉黑了，垃圾",
+        "createdAt": "2026-07-30T08:09:45Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "![Image](https://github.com/user-attachments/assets/155df33c-d5e7-47db-9cee-4ad6220f7fd1)\n\n**一些当前确信的情报：**包括但不限于知名奶昔机场（见图）；目前**几乎全部中转机场**都受上游拔线影响陷入高度不稳定状态，或已无线路可用；暂无法确定通报拔线是否会长期持续乃至“变本加厉”，在一切未完全恢复如初之前，购买任何机场，务必**仅月付**；备好备用机场，避免完全掉线；",
+        "createdAt": "2026-04-11T10:17:07Z"
+      }
+    ]
+  },
+  {
+    "id": 283,
+    "issueNumber": 283,
+    "source": "upstream",
+    "repository": "limbopro/Paolujichang",
+    "title": "[机场跑路/预警] 光速云",
+    "state": "OPEN",
+    "url": "https://github.com/limbopro/Paolujichang/issues/283",
+    "createdAt": "2026-07-07T09:06:37Z",
+    "updatedAt": "2026-12-24T02:19:10Z",
+    "riskLevel": "warning",
+    "labels": [
+      {
+        "name": "持续异常 ⚠️",
+        "color": "f59e0b"
+      }
+    ],
+    "summary": "： ： ：1天",
+    "body": "**光速云**：  \n**https://buf7fuf.gsaat.my/#/home**：  \n**已使用时长**：1天\n\n<img width=\"608\" height=\"551\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/39034ac9-36f0-48e6-8130-fd92e92431c3\" />",
+    "commentCount": 30,
+    "reactionCount": 0,
+    "latestComments": [
+      {
+        "author": "TrueDiqing",
+        "text": "> 前些日子疑似跑路，但最近这几天回光返照了，用着用着还是会断网，但重置下就能恢复。\n\n补充：还是不稳定，不稳定的时候，每隔半小时就断网要重置一下！",
+        "createdAt": "2026-12-24T02:19:10Z"
+      },
+      {
+        "author": "TrueDiqing",
+        "text": "前些日子疑似跑路，但最近这几天回光返照了，用着用着还是会断网，但重置下就能恢复。",
+        "createdAt": "2026-12-24T01:39:58Z"
+      },
+      {
+        "author": "Daniel-Jiao",
+        "text": "> 我这边也登录不上了，估计是跑路了。如果用微信或者支付宝付的钱，直接去那一笔交易申请退款，或者让他们提供提供给我们服务的证明。你就当你不知道这笔交易莫名其妙被收了一笔钱，他们拿不出证据那你就有优势。\n\n请问举报类型应该选什么呀？昨天开始连客户端都登陆不了了",
+        "createdAt": "2026-12-17T01:02:06Z"
+      },
+      {
+        "author": "but666",
+        "text": "**我这支付宝显示已记录观察，没有显示退款之类的**\n\n<img width=\"1260\" height=\"3170\" alt=\"ebe02fc067af530a585fd535a068062\" src=\"https://github.com/user-attachments/assets/2b0dcbd8-4d60-46df-a0d3-37f13e0aba74\" />",
+        "createdAt": "2026-12-14T03:37:36Z"
+      },
+      {
+        "author": "asen127",
+        "text": "我这支付宝显示已记录观察好久了，估计是退不了了\n\n---- 回复的原邮件 ----\n| 发件人 | ***@***.***> |\n| 发送日期 | 2026年12月13日 22:21 |\n| 收件人 | limbopro/Paolujichang ***@***.***> |\n| 抄送人 | asen127 ***@***.***>,\nComment ***@***.***> |\n| 主题 | Re: [limbopro/Paolujichang] [机场跑路/预警] 光速云 (Issue #283) |\njingssl left a comment (limbopro/Paolujichang#283)\n\n上上周充的一年99，刚刚退款成功了，参考这个方法\n\n—\nReply to this email directly, view it on GitHub or unsubscribe.\nYou are receiving this email because you commented on the thread.\n\nTriage notifications on the go with GitHub Mobile for iOS or Android.",
+        "createdAt": "2026-12-13T14:26:59Z"
+      },
+      {
+        "author": "jingssl",
+        "text": "上上周充的一年99，刚刚退款成功了，参考这个方法",
+        "createdAt": "2026-12-13T14:21:22Z"
+      },
+      {
+        "author": "jingssl",
+        "text": "我这边也登录不上了，估计是跑路了。如果用微信或者支付宝付的钱，直接去那一笔交易申请退款，或者让他们提供提供给我们服务的证明。你就当你不知道这笔交易莫名其妙被收了一笔钱，他们拿不出证据那你就有优势。",
+        "createdAt": "2026-12-13T14:20:50Z"
+      },
+      {
+        "author": "tiro8183",
+        "text": "已经跑路了，网站都打不开了",
+        "createdAt": "2026-12-13T13:18:58Z"
+      },
+      {
+        "author": "liukuan97",
+        "text": "> > > > > > > > md我也刚买了一年，一直不给退\n> > > > > > > \n> > > > > > > \n> > > > > > > 给退了吗\n> > > > > > \n> > > > > > \n> > > > > > 退不了，每个创建工单都不回，直接给你关了，有人退成功了吗\n> > > > > \n> > > > > \n> > > > > 兄弟我去支付宝申诉已经退款成功了你们可以试试！！直接对订单有疑问发起申诉\n> > > > \n> > > > \n> > > > 我支付宝申诉一直显示已记录观察，你所说的提交了哪些材料方便透露下吗？\n> > > \n> > > \n> > > 我这也是，显示举报成立，会持续观察对方账户，但没有退款，感觉时间还没到\n> > \n> > \n> > 我没显示举报成立，只显示已处理\n> \n> 举报成立应该也没用，估计是时间过了，都一周了\n\n/\n\n> > > > > > > md我也刚买了一年，一直不给退\n> > > > > > \n> > > > > > \n> > > > > > 给退了吗\n> > > > > \n> > > > > \n> > > > > 退不了，每个创建工单都不回，直接给你关了，有人退成功了吗\n> > > > \n> > > > \n> > > > 兄弟我去支付宝申诉已经退款成功了你们可以试试！！直接对订单有疑问发起申诉\n> > > \n> > > \n> > > 我支付宝申诉一直显示已记录观察，你所说的提交了哪些材料方便透露下吗？\n> > \n> > \n> > 我这也是，显示举报成立，会持续观察对方账户，但没有退款，感觉时间还没到\n> \n> 我没显示举报成立，只显示已处理\n\n我的现在显示退款成功了，可能有延迟，周日申诉的，申诉时我把所有提的工单都截图了",
+        "createdAt": "2026-12-01T11:28:20Z"
+      },
+      {
+        "author": "a2408265344-create",
+        "text": "可能我是花呗支付的吧，总之两天内就给我处理了非常快![Screenshot_2026-12-01-18-09-48-206_com.eg.android.AlipayGphone.jpg](https://github.com/user-attachments/assets/cc8cc7c6-6295-4ebf-a642-3e02db859547)",
+        "createdAt": "2026-12-01T10:14:24Z"
+      },
+      {
+        "author": "a2408265344-create",
+        "text": "> > > > > md我也刚买了一年，一直不给退\n> > > > \n> > > > \n> > > > 给退了吗\n> > > \n> > > \n> > > 退不了，每个创建工单都不回，直接给你关了，有人退成功了吗\n> > \n> > 兄弟我去支付宝申诉已经退款成功了你们可以试试！！直接对订单有疑问发起申诉\n> \n> 我支付宝申诉一直显示已记录观察，你怎么说的提交了哪些材料方便透露下吗\n> \n\n![Screenshot_2026-12-01-18-09-48-206_com.eg.android.AlipayGphone.jpg](https://github.com/user-attachments/assets/8a350ffc-9523-4b29-a2f8-4cfbe984bce7)",
+        "createdAt": "2026-12-01T10:12:35Z"
+      },
+      {
+        "author": "a2408265344-create",
+        "text": "> > > > > md我也刚买了一年，一直不给退\n> > > > \n> > > > \n> > > > 给退了吗\n> > > \n> > > \n> > > 退不了，每个创建工单都不回，直接给你关了，有人退成功了吗\n> > \n> > 兄弟我去支付宝申诉已经退款成功了你们可以试试！！直接对订单有疑问发起申诉\n> \n> 我支付宝申诉一直显示已记录观察，你怎么说的提交了哪些材料方便透露下吗\n> \n\n![Screenshot_2026-12-01-18-09-48-206_com.eg.android.AlipayGphone.jpg](https://github.com/user-attachments/assets/2b678140-680d-4944-be87-5e4c114eadd8)",
+        "createdAt": "2026-12-01T10:10:34Z"
+      },
+      {
+        "author": "liukuan97",
+        "text": "> > > > > > > md我也刚买了一年，一直不给退\n> > > > > > \n> > > > > > \n> > > > > > 给退了吗\n> > > > > \n> > > > > \n> > > > > 退不了，每个创建工单都不回，直接给你关了，有人退成功了吗\n> > > > \n> > > > \n> > > > 兄弟我去支付宝申诉已经退款成功了你们可以试试！！直接对订单有疑问发起申诉\n> > > \n> > > \n> > > 我支付宝申诉一直显示已记录观察，你所说的提交了哪些材料方便透露下吗？\n> > \n> > \n> > 我这也是，显示举报成立，会持续观察对方账户，但没有退款，感觉时间还没到\n> \n> 我没显示举报成立，只显示已处理\n\n举报成立应该也没用，估计是时间过了，都一周了",
+        "createdAt": "2026-11-30T02:26:34Z"
+      },
+      {
+        "author": "asen127",
+        "text": "> > > > > > md我也刚买了一年，一直不给退\n> > > > > \n> > > > > \n> > > > > 给退了吗\n> > > > \n> > > > \n> > > > 退不了，每个创建工单都不回，直接给你关了，有人退成功了吗\n> > > \n> > > \n> > > 兄弟我去支付宝申诉已经退款成功了你们可以试试！！直接对订单有疑问发起申诉\n> > \n> > \n> > 我支付宝申诉一直显示已记录观察，你所说的提交了哪些材料方便透露下吗？\n> \n> 我这也是，显示举报成立，会持续观察对方账户，但没有退款，感觉时间还没到\n\n我没显示举报成立，只显示已处理",
+        "createdAt": "2026-11-30T02:23:18Z"
+      },
+      {
+        "author": "liukuan97",
+        "text": "> > > > > md我也刚买了一年，一直不给退\n> > > > \n> > > > \n> > > > 给退了吗\n> > > \n> > > \n> > > 退不了，每个创建工单都不回，直接给你关了，有人退成功了吗\n> > \n> > \n> > 兄弟我去支付宝申诉已经退款成功了你们可以试试！！直接对订单有疑问发起申诉\n> \n> 我支付宝申诉一直显示已记录观察，你怎么说的提交了哪些材料方便透露下吗\n\n我这也是，显示举报成立，会持续观察对方账户，但没退款，感觉是不是时间过了",
+        "createdAt": "2026-11-30T01:53:00Z"
+      },
+      {
+        "author": "asen127",
+        "text": "> > > > md我也刚买了一年，一直不给退\n> > > \n> > > \n> > > 给退了吗\n> > \n> > \n> > 退不了，每个创建工单都不回，直接给你关了，有人退成功了吗\n> \n> 兄弟我去支付宝申诉已经退款成功了你们可以试试！！直接对订单有疑问发起申诉\n\n我支付宝申诉一直显示已记录观察，你怎么说的提交了哪些材料方便透露下吗",
+        "createdAt": "2026-11-30T01:33:47Z"
+      },
+      {
+        "author": "a2408265344-create",
+        "text": "<img width=\"1080\" height=\"2460\" alt=\"Screenshot_2026-11-29-03-45-16-139_com eg android AlipayGphone\" src=\"https://github.com/user-attachments/assets/65cab5d4-40ff-40fd-9483-40504765fa9b\" />已经全额退款",
+        "createdAt": "2026-11-28T19:45:40Z"
+      },
+      {
+        "author": "a2408265344-create",
+        "text": "> > md我也刚买了一年，一直不给退\n> \n> 给退了吗\n\n已经退款成功了直接支付宝 对该笔订单有疑问申诉",
+        "createdAt": "2026-11-28T19:44:34Z"
+      },
+      {
+        "author": "a2408265344-create",
+        "text": "> > > md我也刚买了一年，一直不给退\n> > \n> > \n> > 给退了吗\n> \n> 退不了，每个创建工单都不回，直接给你关了，有人退成功了吗\n\n兄弟我去支付宝申诉已经退款成功了你们可以试试！！ 直接对订单有疑问发起申诉",
+        "createdAt": "2026-11-28T19:43:35Z"
+      },
+      {
+        "author": "a2408265344-create",
+        "text": "> md我也刚买了一年，一直不给退\n\n兄弟我去支付宝申诉已经退款成功了你们可以试试！！ 直接对订单有疑问发起申诉",
+        "createdAt": "2026-11-28T19:43:16Z"
+      },
+      {
+        "author": "liukuan97",
+        "text": "> > md我也刚买了一年，一直不给退\n> \n> 给退了吗\n\n退不了，每创建个工单都不回，直接给你关了，有人退成功了的吗",
+        "createdAt": "2026-11-26T07:59:22Z"
+      },
+      {
+        "author": "asen127",
+        "text": "> md我也刚买了一年，一直不给退\n\n给退了吗",
+        "createdAt": "2026-11-26T02:59:17Z"
+      },
+      {
+        "author": "asen127",
+        "text": "完全无法使用，工单要求退款就说虚拟产品不退，不能用还不退款，就是骗，有没有找他们退了钱的，看到的不要再买了",
+        "createdAt": "2026-11-25T10:00:37Z"
+      },
+      {
+        "author": "liukuan97",
+        "text": "md 这个看晚了，我也是一样的情况，关键是它MD首页还显示推荐使用Clash 、Shadowrocket，结果连订阅链接都没有，用他们的客户端全是超时，完全是骗人的\n\n<img width=\"2292\" height=\"314\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e5b08e5e-5a57-4fec-bf42-5b5d642fc618\" />",
+        "createdAt": "2026-11-25T09:06:47Z"
+      },
+      {
+        "author": "xinlianliyv-design",
+        "text": "只能用他们家自研的",
+        "createdAt": "2026-11-24T09:18:08Z"
+      },
+      {
+        "author": "asen127",
+        "text": "买了一年用几个小时后全部失效，退款不退给我账号封禁了",
+        "createdAt": "2026-11-18T02:59:26Z"
+      },
+      {
+        "author": "pcy200",
+        "text": "md我也刚买了一年，一直不给退",
+        "createdAt": "2026-11-17T04:35:09Z"
+      },
+      {
+        "author": "a2408265344-create",
+        "text": "md刚刚我买了一年",
+        "createdAt": "2026-11-16T14:23:59Z"
+      },
+      {
+        "author": "zwight",
+        "text": "需要在公司网络使用的慎买光速云，客服提供的订阅地址clash verge添加报错，使用自研客户端在公司网络环境访问所有节点都不可用（买过两三家的梯子都不至于所有节点都用不了），当天和客服沟通退款表示可以退款，后面过了一个礼拜没反馈再次询问，给的回复是不是节点问题不通过。\n光速云网站极难访问，客服也很难联系上，关键是客服联系不上之后创建工单，过了一会没有任何回复就把工单关闭了\nPS：价格也不便宜",
+        "createdAt": "2026-11-05T06:27:58Z"
+      },
+      {
+        "author": "mashirozx",
+        "text": "这家不能用clash吗？",
+        "createdAt": "2026-07-08T11:14:04Z"
+      }
+    ]
+  },
+  {
     "id": 270,
     "issueNumber": 270,
     "source": "upstream",
@@ -663,175 +1088,6 @@
         "author": "kanpianer",
         "text": "订阅有更新吗？有发工单吗? 看后续有没有补偿。",
         "createdAt": "2026-11-21T06:58:02Z"
-      }
-    ]
-  },
-  {
-    "id": 207,
-    "issueNumber": 207,
-    "source": "upstream",
-    "repository": "limbopro/Paolujichang",
-    "title": "[机场跑路/预警] SoCloud（已恢复）",
-    "state": "OPEN",
-    "url": "https://github.com/limbopro/Paolujichang/issues/207",
-    "createdAt": "2026-04-11T10:10:23Z",
-    "updatedAt": "2026-12-23T10:10:08Z",
-    "riskLevel": "high",
-    "labels": [
-      {
-        "name": "预警",
-        "color": "d93f0b"
-      }
-    ],
-    "summary": "【机场】SoCloud · 【不可用】4天 - ：SoCloud ：永久网址 socloud.me 备用网址 getgoso.net ：服务暂不可用 ：4 年 ：半年 ：否 ：04.09.2026 - 04.12.2026 ：4 ： 04.09.2026 发现服务不可用，但是官网公告显示",
-    "body": "**机场名称**：SoCloud\n**机场网址**：永久网址 socloud.me  备用网址 getgoso.net\n**机场状态**：服务暂不可用\n**已使用时长**：4 年\n**近期续费套餐时长**：半年\n**能否与机场方取的联系**：否\n**不可用情况起止时间**：04.09.2026 - 04.12.2026\n**1周内的不可用天数**：4\n\n**其他补充**：\n04.09.2026 发现服务不可用，但是官网公告显示正在努力恢复；\n04.10.2026 - ~~至今~~ 04.12.2026 官网直接打不开。\n04.13.2026 官网和节点恢复\n\n~~该机场联系方式只有官网工单系统。自官网无法访问开始，性质从服务不可用变成了失联。\n访问永久网址，浏览器显示 ERR_CONNECTION_TIMED_OUT（连接超时）；\n访问备用网址，浏览器显示 403 Forbidden（拒绝访问）。~~",
-    "commentCount": 29,
-    "reactionCount": 0,
-    "latestComments": [
-      {
-        "author": "xmsley614",
-        "text": "恢复正常个jb，用完绝对不续了，推荐的我朋友工单一个多月没人回复，想升级套餐也不行",
-        "createdAt": "2026-12-23T10:10:08Z"
-      },
-      {
-        "author": "mekayui",
-        "text": "确实烂，开的一年五百多的，V2节点跟V1没球区别一样慢，流量给的也少，今年炸了几次一点补偿没有，用了三四年一直懒得换，等到期了换掉",
-        "createdAt": "2026-12-01T11:15:43Z"
-      },
-      {
-        "author": "bestwnh",
-        "text": "、\n\n> > [@limbopro](https://github.com/limbopro) 我当初何尝不是希望可以妥善解决，但你我皆是被动的一方，而拥有主动权的那一方不解决问题，又有什么办法呢？\n> \n> 这个 issue 有8个月了快 状态无论open或close都是可以继续反馈的可以被搜索到的。你的情况其实很清晰又非常特别 6月开了套餐 没有一个节点能用 退到余额 11月用余额重新购买套餐 还是没有一个节点能用…\n\n情况可能是特别的，我前面都说了，不能用不是问题，多少机场都会有不能用的情况，6月份的时候我也没什么意见，我当时退款的时候还跟他们说等他们修好了稳定了我再用。这次最大的问题时官方的处理态度，你说一个渠道反馈看不见嘛，首先我第一个工单时被人为关闭的，但从头到尾没解决就直接关闭，他们不知道实际情况，没有问也算了，至少可以看到我使用没使用流量啊，我一直有更新订阅，流量始终为0的怎么就判断我的恢复正常了？然后我还尝试通过邮件和页面的客服模块去反馈，所有渠道都石沉大海，这是一句没看到就完事的吗？这是收费服务，商业行为，不是小朋友过家家，这么基本的情况都处理不好，还开什么站呢，其他客人的服务能做好？即使说做不好，那退费总会吧？干嘛不退呢？就是坑钱啊。而且排除我这个情况，前面已经有人反映补偿不给的情况，这些也是明着摆烂，耍无赖。你想想你都问到他脸上了，除了推卸，做了什么实际的事情吗？即使你说他当时觉得自己真的解决了，那一个一整个月的套餐，在最后几天客人才能使用，他们也不觉得自己有责任做出进一步的补偿的吗？所以压根就没真正理会过。",
-        "createdAt": "2026-12-01T00:21:05Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "> [@limbopro](https://github.com/limbopro) 我当初何尝不是希望可以妥善解决，但你我皆是被动的一方，而拥有主动权的那一方不解决问题，又有什么办法呢？\n\n这个 issue 有8个月了快 状态无论open或close都是可以继续反馈的可以被搜索到的。你的情况其实很清晰又非常特别 6月开了套餐 没有一个节点能用 退到余额 11月用余额重新购买套餐 还是没有一个节点能用…",
-        "createdAt": "2026-11-30T18:02:22Z"
-      },
-      {
-        "author": "bestwnh",
-        "text": "@limbopro 我当初何尝不是希望可以妥善解决，但你我皆是被动的一方，而拥有主动权的那一方不解决问题，又有什么办法呢？",
-        "createdAt": "2026-11-30T16:47:22Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "> [@limbopro](https://github.com/limbopro) 本来单纯是机场烂的问题，你没有义务帮我去反馈，首先我谢谢你的帮忙。我只希望你保持中立，别跟着烂就行。少一个机场少问题，这点钱我当喂狗，但既然这个repo是记录跑路预警的，那我把我真实体验发上来，很合理吧，也可以给别人参考吧，这才是这个repo的意义吧。即使我是小概率，但我肯定不是唯一，只是我找到了这个渠道去吐槽，而且发上来了，其他人没有而已。我们花费的是真金白银，这是合同违约，我追究不了这些无赖，吐槽一下让别人避雷总可以吧。\n\n@bestwnh 我删掉了那条“朝中… 我个人自始至终都是希望可以妥善解决的 请务必理解",
-        "createdAt": "2026-11-30T16:14:01Z"
-      },
-      {
-        "author": "bestwnh",
-        "text": "@limbopro 本来单纯是机场烂的问题，你没有义务帮我去反馈，首先我谢谢你的帮忙。我只希望你保持中立，别跟着烂就行。少一个机场少问题，这点钱我当喂狗，但既然这个repo是记录跑路预警的，那我把我真实体验发上来，很合理吧，也可以给别人参考吧，这才是这个repo的意义吧。即使我是小概率，但我肯定不是唯一，只是我找到了这个渠道去吐槽，而且发上来了，其他人没有而已。我们花费的是真金白银，这是合同违约，我追究不了这些无赖，吐槽一下让别人避雷总可以吧。",
-        "createdAt": "2026-11-30T15:02:58Z"
-      },
-      {
-        "author": "bestwnh",
-        "text": "我24号才回复过，你觉得恢复正常的话我会回来说这段话？然后今天到期了，我从头到尾，没有成功使用过1次，1次都没有，这就是他们说的基本恢复正常，我就被排除在基本之外。工单不看的话，邮件也不看？邮件也多？那反馈渠道都不看的话，是安慰剂？\n\n> [@limbopro](https://github.com/limbopro) 5天过去了，半点变化都没有。你都直接把issue给负责人了吧，依然没任何处理和回应，你说这不算跑路那算什么。。唯一完好的功能就是今天刚收到我套餐还剩5天就到期的提醒邮件，而我却连5秒钟都没正常使用过，真是讽刺。\n> \n> 我觉得这个issue可以重开了吧，或者我发个新的也可以，总得让人知道，这才是这个repo的意义不是么。。",
-        "createdAt": "2026-11-30T14:55:33Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "<img width=\"1170\" height=\"350\" alt=\"IMG_2709\" src=\"https://github.com/user-attachments/assets/c72885c2-a6b5-47aa-8751-054e402d0e06\" />\n\n@bestwnh",
-        "createdAt": "2026-11-30T14:55:11Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "<img width=\"1170\" height=\"1820\" alt=\"IMG_2708\" src=\"https://github.com/user-attachments/assets/6becc270-a0e7-4d3b-9e38-b59304a39b20\" />\n\n哎…",
-        "createdAt": "2026-11-30T14:49:36Z"
-      },
-      {
-        "author": "bestwnh",
-        "text": "今天套餐正式到期，依旧是没人管的装死状态，钱是花进去了，只能吃哑巴亏了，大伙拉黑吧。 \n\n@limbopro 标题改一下吧，“已恢复”改成“装死中”差不多了。",
-        "createdAt": "2026-11-30T09:28:28Z"
-      },
-      {
-        "author": "bestwnh",
-        "text": "@limbopro 5天过去了，半点变化都没有。你都直接把issue给负责人了吧，依然没任何处理和回应，你说这不算跑路那算什么。。唯一完好的功能就是今天刚收到我套餐还剩5天就到期的提醒邮件，而我却连5秒钟都没正常使用过，真是讽刺。\n\n我觉得这个issue可以重开了吧，或者我发个新的也可以，总得让人知道，这才是这个repo的意义不是么。。",
-        "createdAt": "2026-11-24T07:11:44Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "@bestwnh 不懂为什么工单也不回… 老群今天又还在回复↩️… ，官网也有出遇到的问题公告… 老群私密了 我把issue 推给他看看…",
-        "createdAt": "2026-11-19T17:37:31Z"
-      },
-      {
-        "author": "bestwnh",
-        "text": "你觉得“一上来就说跑路”，有没有想过前面的时间我尝试了多少种方式去联系网站方。。。这个帖子我6月份就搜到，一直没在这边发是因为我懒得发，不代表就不存在问题。。而这次发出来是因为我觉得是真跑路了，帮其他人避雷。。",
-        "createdAt": "2026-11-19T17:19:54Z"
-      },
-      {
-        "author": "bestwnh",
-        "text": "> > 补充一点，我以前也用了很久，也觉得挺好的。上一次用就是无法使用，找客户退到余额了，然后过了很久，最近有需要再开回来，然后依然不能用，而且这次是没人管的状态。\n> \n> <img alt=\"截屏2026-11-20 00 43 51\" width=\"1816\" height=\"1498\" src=\"https://private-user-images.githubusercontent.com/53378607/712382167-d22a00ad-32e0-4882-8627-8c6a11974afa.jpg?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTUxMDgzNjQsIm5iZiI6MTc5NTEwODA2NCwicGF0aCI6Ii81MzM3ODYwNy83MTIzODIxNjctZDIyYTAwYWQtMzJlMC00ODgyLTg2MjctOGM2YTExOTc0YWZhLmpwZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjExMTklMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMTE5VDE3MDc0NFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTdjMmI3Nzc4YmY0ZDk0NDVmMzVlY2M4YTgwMzdhOWRlZWNlZmEwYzAzNzY5NDEzY2QxMjgwODI2NjVhNDA5NjAmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRmpwZWcifQ.Q5rk3lStY1oBJEQvztEZBpxyjaikjmgdnqAid0nXkRo\">\n> 是吧 因为过去风评一直都还不错的 这个我不会乱说 也没收到更多负面评价。这个 issue 4月开的，恢复后用户自己就关了。时隔半年后就是你的反馈了，**，一上来就说跑路，一个月都完全没法用**？？ 我刷了下自己的订阅，绿的... ，也用了100来GB，APEC期间部分节点timeout，但你说**1个月完全没法用的情况，我这里真没出现过**。所以一定程度上，我也感到诧异。\n\n<img width=\"2380\" height=\"1948\" alt=\"CleanShot 2026-11-20 at 01 09 07@2x\" src=\"https://github.com/user-attachments/assets/a2745d99-9b7a-4989-b36f-32244e3f3f7c\" />\n\n<img width=\"602\" height=\"412\" alt=\"CleanShot 2026-11-20 at 01 09 43@2x\" src=\"https://github.com/user-attachments/assets/1d19f105-2290-4666-b01d-6328d6bb050b\" />\n\n<img width=\"2138\" height=\"752\" alt=\"CleanShot 2026-11-20 at 01 10 13@2x\" src=\"https://github.com/user-attachments/assets/f9eacfd4-d4ba-4966-8120-544073088254\" />\n\n你可以看我这一个月来的使用量，就是0，因为完全没有连通过，套餐剩10天了。地方网络会有差异，有些地方可以有些地方不可以其实也正常，这都不是问题，好好说明一下原因，能处理就处理，暂时处理不了像之前那样先退了后面再开也问题不大，问题是工单没人回复，邮件没人回复，网站客服询问没人回复。这些就不是网络因素能解释得通的，不是跑路也至少是摆烂了。",
-        "createdAt": "2026-11-19T17:16:17Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "> 补充一点，我以前也用了很久，也觉得挺好的。上一次用就是无法使用，找客户退到余额了，然后过了很久，最近有需要再开回来，然后依然不能用，而且这次是没人管的状态。\n\n<img width=\"1816\" height=\"1498\" alt=\"截屏2026-11-20 00 43 51\" src=\"https://github.com/user-attachments/assets/d22a00ad-32e0-4882-8627-8c6a11974afa\" />\n\n是吧 因为过去风评一直都还不错的 这个我不会乱说 也没收到更多负面评价。这个 issue 4月开的，恢复后用户自己就关了。时隔半年后就是你的反馈了，**，一上来就说跑路，一个月都完全没法用**？？ 我刷了下自己的订阅，绿的... ，也用了100来GB，APEC期间部分节点timeout，但你说**1个月完全没法用的情况，我这里真没出现过**。所以一定程度上，我也感到诧异。",
-        "createdAt": "2026-11-19T16:55:43Z"
-      },
-      {
-        "author": "bestwnh",
-        "text": "补充一点，我以前也用了很久，也觉得挺好的。上一次用就是无法使用，找客户退到余额了，然后过了很久，最近有需要再开回来，然后依然不能用，而且这次是没人管的状态。",
-        "createdAt": "2026-11-19T16:28:18Z"
-      },
-      {
-        "author": "bestwnh",
-        "text": "@limbopro 同样电信，南方，快一个月了，一个都连不上，全部fail，无论是官方的客户端还是自己的quanX和clash。链接重置过，客服问过，半点用都没有，工单一直挂着没人管没人回，在线客户只有机器人，邮件也没人回。这告诉我正常运营？",
-        "createdAt": "2026-11-19T16:26:03Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "补充下，我这边是电信，南方。\n\n> [@jasonfish568](https://github.com/jasonfish568) 别说补偿，我最后开的一个月完全不能用都没人管，第一次的工单还有人关掉（但没解决就关掉了），后面的工单完全不管了。邮件咨询也不回了，付费入口还开着，就是想着多骗一点。\n\n我算是老用户 很久很久以前也推荐过，好用。 1 2年前机场说是关闭新用户注册了，记不大清了，也就没推了。**今年4月全网中转拔线，影响很大，然后就有了这个issue。** \n\n\n目前应该也都是些老用户 老用户转介绍 按理说用的这么久了什么波折都遇到过了应该对彼此有些了解 不至于气性这么大 😑 \n\n感慨",
-        "createdAt": "2026-11-19T15:55:12Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "<img width=\"1170\" height=\"2151\" alt=\"IMG_0752\" src=\"https://github.com/user-attachments/assets/597c9372-e4e1-4b9c-85b7-8916639de48d\" />\n\n最近大半个月(重置周期)我用了120Gb这样，不是主力机场用的少一点。挂着，没太注意。\n\n老用户群说是**完全恢复要等APEC结束后，机房封了，目前缝缝补补先用着**。\n\n以上，是博主个人的使用情况和了解到的信息。",
-        "createdAt": "2026-11-19T15:32:09Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "> [@jasonfish568](https://github.com/jasonfish568) 别说补偿，我最后开的一个月完全不能用都没人管，第一次的工单还有人关掉（但没解决就关掉了），后面的工单完全不管了。邮件咨询也不回了，付费入口还开着，就是想着多骗一点。\n\n<img width=\"1168\" height=\"1272\" alt=\"IMG_0711\" src=\"https://github.com/user-attachments/assets/0bb6b991-e8c2-4583-9017-5305ae4fd2a4\" />\n\n@Jackietiger0320 知道是什么情况吗😳 ，这里有1个用户说他一个多月用不了了，说是跑路了  你这边有在使用吗？",
-        "createdAt": "2026-11-19T15:13:33Z"
-      },
-      {
-        "author": "bestwnh",
-        "text": "@jasonfish568 别说补偿，我最后开的一个月完全不能用都没人管，第一次的工单还有人关掉（但没解决就关掉了），后面的工单完全不管了。邮件咨询也不回了，付费入口还开着，就是想着多骗一点。",
-        "createdAt": "2026-11-19T14:42:18Z"
-      },
-      {
-        "author": "jasonfish568",
-        "text": "到最后都没给补偿，垃圾",
-        "createdAt": "2026-11-19T09:52:02Z"
-      },
-      {
-        "author": "bestwnh",
-        "text": "彻底跑路了。差不多一个月用不了，也没人回复。",
-        "createdAt": "2026-11-19T05:28:35Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "> 半个月前开始就非常慢 后来发现用他自己家的客户端就能满速 用v2和clash就慢死 读个网页都得卡 发工单问一个多星期了也没解决 难评 他不跑我都想跑了\n\n用客户端的话可以恢复到以前的速度。",
-        "createdAt": "2026-07-31T02:10:16Z"
-      },
-      {
-        "author": "jasonfish568",
-        "text": "> 半个月前开始就非常慢 后来发现用他自己家的客户端就能满速 用v2和clash就慢死 读个网页都得卡 发工单问一个多星期了也没解决 难评 他不跑我都想跑了\n\n我不敢用他家的客户端，不想装莫名其妙的软件啊。真的准备跑了",
-        "createdAt": "2026-07-30T18:57:11Z"
-      },
-      {
-        "author": "weeww1",
-        "text": "半个月前开始就非常慢 \n后来发现用他自己家的客户端就能满速 用v2和clash就慢死 读个网页都得卡 \n发工单问一个多星期了也没解决 难评 他不跑我都想跑了",
-        "createdAt": "2026-07-30T15:53:32Z"
-      },
-      {
-        "author": "jasonfish568",
-        "text": "该机场在此之后承诺的补偿一直没有兑现，去追问就说事情还没结束就一直不给。\n连接速度超级慢，延迟超高。可以拉黑了，垃圾",
-        "createdAt": "2026-07-30T08:09:45Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "![Image](https://github.com/user-attachments/assets/155df33c-d5e7-47db-9cee-4ad6220f7fd1)\n\n**一些当前确信的情报：**包括但不限于知名奶昔机场（见图）；目前**几乎全部中转机场**都受上游拔线影响陷入高度不稳定状态，或已无线路可用；暂无法确定通报拔线是否会长期持续乃至“变本加厉”，在一切未完全恢复如初之前，购买任何机场，务必**仅月付**；备好备用机场，避免完全掉线；",
-        "createdAt": "2026-04-11T10:17:07Z"
       }
     ]
   },
@@ -5777,64 +6033,6 @@
     ]
   },
   {
-    "id": 429,
-    "issueNumber": 429,
-    "source": "upstream",
-    "repository": "limbopro/Paolujichang",
-    "title": "[机场跑路/风险反馈]：墙裂VPN疑似跑路",
-    "state": "OPEN",
-    "url": "https://github.com/limbopro/Paolujichang/issues/429",
-    "createdAt": "2026-12-15T12:56:44Z",
-    "updatedAt": "2026-12-18T01:47:39Z",
-    "riskLevel": "warning",
-    "labels": [
-      {
-        "name": "观察中 👀",
-        "color": "5750e0"
-      }
-    ],
-    "summary": "【机场】墙裂VPN · 【现状】只剩下三个节点，两个台湾节点，一个新加坡节点，经常性整月无法使用，在我使用到5G或者20G的时候就突然掉线再也无法使用 · 【不可用】6天天 · 【补充】无",
-    "body": "🏷️ **机场名称**：  墙裂VPN\n🔗 **机场网址**： https://www.qianglie.com/ \n🔄 **机场状态**：服务暂不可用  \n⏳ **已使用时长**：3年  \n💰 **近期续费套餐时长**：1年  \n📖 **机场此前使用体验**：节点很多，每个月20rmb/100G流量，链接还算稳定  \n📊 **机场当前使用体验**： 只剩下三个节点，两个台湾节点，一个新加坡节点，经常性整月无法使用，在我使用到5G或者20G的时候就突然掉线再也无法使用\n🕐 **异常开始时间**：2026-07-07 21:58  \n⏱️ **近期不可用情况起止时间**：2026-07-07--2026-12-15  \n📅 **1周内的不可用天数**：6天  \n📞 **是否能够与机场方取得联系**：不能，我的工单均无任何回应  \n💬 **机场方是否有回应**：无  \n📝 **机场方给出的原因或说明**：无 \n📡 **所使用的运营商**：其他  \n💻 **所使用的客户端**：安卓/windos  \n📌 **其他细节补充**：无",
-    "commentCount": 1,
-    "reactionCount": 0,
-    "latestComments": [
-      {
-        "author": "limbopro",
-        "text": "还是不行吗？",
-        "createdAt": "2026-12-18T01:47:39Z"
-      }
-    ]
-  },
-  {
-    "id": 433,
-    "issueNumber": 433,
-    "source": "upstream",
-    "repository": "limbopro/Paolujichang",
-    "title": "[机场跑路/风险反馈]：Nfcloud疑似半跑路",
-    "state": "OPEN",
-    "url": "https://github.com/limbopro/Paolujichang/issues/433",
-    "createdAt": "2026-12-16T14:13:49Z",
-    "updatedAt": "2026-12-18T01:09:05Z",
-    "riskLevel": "warning",
-    "labels": [
-      {
-        "name": "观察中 👀",
-        "color": "5750e0"
-      }
-    ],
-    "summary": "【机场】NFcloud · 【现状】所有节点非常卡顿，经常断线 · 【不可用】时断时续天 · 【补充】从7.1之后，几乎所有反馈“全部节点掉线/延迟测试均为较慢”，“Chatgpt上不去，报ERR_CONNECTION_CLOSED”等发起的工单支持，客服9月底之前通常只会统一回复“您好，客户端x.x.xx版本已发布，请先更新至后重试”；10月1日之后，发起的工单几乎均不回复。",
-    "body": "🏷️ **机场名称**：  NFcloud  \n🔗 **机场网址**：  https://nfcloud.one/  & https://cn1.nfcloud2025.xyz/#/\n🔄 **机场状态**：疑似摆烂状态 \n⏳ **已使用时长**：1年半  \n💰 **近期续费套餐时长**：1年\n📖 **机场此前使用体验**：  26年6月之前一切正常，6月中旬突然几乎全部节点均不可用/延迟极高。7月初开始主推官方客户端后稍有缓解，但自从12月开始官方客户端也开始经常断。\n📊 **机场当前使用体验**：  所有节点非常卡顿，经常断线\n🕐 **异常开始时间**：2026-12-10\n⏱️ **近期不可用情况起止时间**：  2026-12-10\n📅 **1周内的不可用天数**：  时断时续\n📞 **是否能够与机场方取得联系**：不确定  \n💬 **机场方是否有回应**：无  \n📝 **机场方给出的原因或说明**：12月16日客服回复：近期部分线路波动，影响了大家的使用体验，我们向大家致歉。我们已为北京时间 12 月 7 日上午 8 点仍在期的正常账号自动延长套餐 10 天，无需手动续期。请打开客户端刷新节点列表，再选择节点连接。如到期时间没有变化，请联系客服。\n\n但是仍然只有解释，实际节点仍然经常超时断线。\n\n——NFCLOUD \n📡 **所使用的运营商**：中国广电\n💻 **所使用的客户端**：  官方客户端v1.4.35\n📌 **其他细节补充**：从7.1之后，几乎所有反馈“全部节点掉线/延迟测试均为较慢”，“Chatgpt上不去，报ERR_CONNECTION_CLOSED”等发起的工单支持，客服9月底之前通常只会统一回复“您好，客户端x.x.xx版本已发布，请先更新至后重试”；10月1日之后，发起的工单几乎均不回复。",
-    "commentCount": 1,
-    "reactionCount": 0,
-    "latestComments": [
-      {
-        "author": "MaoKuErRR",
-        "text": "总结：官网能上，只能用其自家客户端。节点速度成谜，无法自动切换节点，且经常断线。创建工单后客服几乎从不回复（回复也是说套话），2026.6.18后已经被某gfw评测网站标记为高风险，个人认为其半跑路。",
-        "createdAt": "2026-12-18T01:08:55Z"
-      }
-    ]
-  },
-  {
     "id": 360,
     "issueNumber": 360,
     "source": "upstream",
@@ -6306,170 +6504,6 @@
         "author": "qwedfvbop",
         "text": "完蛋，年付才用了3个多月，已经好几天全部timeout了",
         "createdAt": "2026-05-13T07:19:43Z"
-      }
-    ]
-  },
-  {
-    "id": 283,
-    "issueNumber": 283,
-    "source": "upstream",
-    "repository": "limbopro/Paolujichang",
-    "title": "[机场跑路/预警] 光速云",
-    "state": "OPEN",
-    "url": "https://github.com/limbopro/Paolujichang/issues/283",
-    "createdAt": "2026-07-07T09:06:37Z",
-    "updatedAt": "2026-12-17T01:02:06Z",
-    "riskLevel": "warning",
-    "labels": [
-      {
-        "name": "持续异常 ⚠️",
-        "color": "f59e0b"
-      }
-    ],
-    "summary": "： ： ：1天",
-    "body": "**光速云**：  \n**https://buf7fuf.gsaat.my/#/home**：  \n**已使用时长**：1天\n\n<img width=\"608\" height=\"551\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/39034ac9-36f0-48e6-8130-fd92e92431c3\" />",
-    "commentCount": 28,
-    "reactionCount": 0,
-    "latestComments": [
-      {
-        "author": "Daniel-Jiao",
-        "text": "> 我这边也登录不上了，估计是跑路了。如果用微信或者支付宝付的钱，直接去那一笔交易申请退款，或者让他们提供提供给我们服务的证明。你就当你不知道这笔交易莫名其妙被收了一笔钱，他们拿不出证据那你就有优势。\n\n请问举报类型应该选什么呀？昨天开始连客户端都登陆不了了",
-        "createdAt": "2026-12-17T01:02:06Z"
-      },
-      {
-        "author": "but666",
-        "text": "**我这支付宝显示已记录观察，没有显示退款之类的**\n\n<img width=\"1260\" height=\"3170\" alt=\"ebe02fc067af530a585fd535a068062\" src=\"https://github.com/user-attachments/assets/2b0dcbd8-4d60-46df-a0d3-37f13e0aba74\" />",
-        "createdAt": "2026-12-14T03:37:36Z"
-      },
-      {
-        "author": "asen127",
-        "text": "我这支付宝显示已记录观察好久了，估计是退不了了\n\n---- 回复的原邮件 ----\n| 发件人 | ***@***.***> |\n| 发送日期 | 2026年12月13日 22:21 |\n| 收件人 | limbopro/Paolujichang ***@***.***> |\n| 抄送人 | asen127 ***@***.***>,\nComment ***@***.***> |\n| 主题 | Re: [limbopro/Paolujichang] [机场跑路/预警] 光速云 (Issue #283) |\njingssl left a comment (limbopro/Paolujichang#283)\n\n上上周充的一年99，刚刚退款成功了，参考这个方法\n\n—\nReply to this email directly, view it on GitHub or unsubscribe.\nYou are receiving this email because you commented on the thread.\n\nTriage notifications on the go with GitHub Mobile for iOS or Android.",
-        "createdAt": "2026-12-13T14:26:59Z"
-      },
-      {
-        "author": "jingssl",
-        "text": "上上周充的一年99，刚刚退款成功了，参考这个方法",
-        "createdAt": "2026-12-13T14:21:22Z"
-      },
-      {
-        "author": "jingssl",
-        "text": "我这边也登录不上了，估计是跑路了。如果用微信或者支付宝付的钱，直接去那一笔交易申请退款，或者让他们提供提供给我们服务的证明。你就当你不知道这笔交易莫名其妙被收了一笔钱，他们拿不出证据那你就有优势。",
-        "createdAt": "2026-12-13T14:20:50Z"
-      },
-      {
-        "author": "tiro8183",
-        "text": "已经跑路了，网站都打不开了",
-        "createdAt": "2026-12-13T13:18:58Z"
-      },
-      {
-        "author": "liukuan97",
-        "text": "> > > > > > > > md我也刚买了一年，一直不给退\n> > > > > > > \n> > > > > > > \n> > > > > > > 给退了吗\n> > > > > > \n> > > > > > \n> > > > > > 退不了，每个创建工单都不回，直接给你关了，有人退成功了吗\n> > > > > \n> > > > > \n> > > > > 兄弟我去支付宝申诉已经退款成功了你们可以试试！！直接对订单有疑问发起申诉\n> > > > \n> > > > \n> > > > 我支付宝申诉一直显示已记录观察，你所说的提交了哪些材料方便透露下吗？\n> > > \n> > > \n> > > 我这也是，显示举报成立，会持续观察对方账户，但没有退款，感觉时间还没到\n> > \n> > \n> > 我没显示举报成立，只显示已处理\n> \n> 举报成立应该也没用，估计是时间过了，都一周了\n\n/\n\n> > > > > > > md我也刚买了一年，一直不给退\n> > > > > > \n> > > > > > \n> > > > > > 给退了吗\n> > > > > \n> > > > > \n> > > > > 退不了，每个创建工单都不回，直接给你关了，有人退成功了吗\n> > > > \n> > > > \n> > > > 兄弟我去支付宝申诉已经退款成功了你们可以试试！！直接对订单有疑问发起申诉\n> > > \n> > > \n> > > 我支付宝申诉一直显示已记录观察，你所说的提交了哪些材料方便透露下吗？\n> > \n> > \n> > 我这也是，显示举报成立，会持续观察对方账户，但没有退款，感觉时间还没到\n> \n> 我没显示举报成立，只显示已处理\n\n我的现在显示退款成功了，可能有延迟，周日申诉的，申诉时我把所有提的工单都截图了",
-        "createdAt": "2026-12-01T11:28:20Z"
-      },
-      {
-        "author": "a2408265344-create",
-        "text": "可能我是花呗支付的吧，总之两天内就给我处理了非常快![Screenshot_2026-12-01-18-09-48-206_com.eg.android.AlipayGphone.jpg](https://github.com/user-attachments/assets/cc8cc7c6-6295-4ebf-a642-3e02db859547)",
-        "createdAt": "2026-12-01T10:14:24Z"
-      },
-      {
-        "author": "a2408265344-create",
-        "text": "> > > > > md我也刚买了一年，一直不给退\n> > > > \n> > > > \n> > > > 给退了吗\n> > > \n> > > \n> > > 退不了，每个创建工单都不回，直接给你关了，有人退成功了吗\n> > \n> > 兄弟我去支付宝申诉已经退款成功了你们可以试试！！直接对订单有疑问发起申诉\n> \n> 我支付宝申诉一直显示已记录观察，你怎么说的提交了哪些材料方便透露下吗\n> \n\n![Screenshot_2026-12-01-18-09-48-206_com.eg.android.AlipayGphone.jpg](https://github.com/user-attachments/assets/8a350ffc-9523-4b29-a2f8-4cfbe984bce7)",
-        "createdAt": "2026-12-01T10:12:35Z"
-      },
-      {
-        "author": "a2408265344-create",
-        "text": "> > > > > md我也刚买了一年，一直不给退\n> > > > \n> > > > \n> > > > 给退了吗\n> > > \n> > > \n> > > 退不了，每个创建工单都不回，直接给你关了，有人退成功了吗\n> > \n> > 兄弟我去支付宝申诉已经退款成功了你们可以试试！！直接对订单有疑问发起申诉\n> \n> 我支付宝申诉一直显示已记录观察，你怎么说的提交了哪些材料方便透露下吗\n> \n\n![Screenshot_2026-12-01-18-09-48-206_com.eg.android.AlipayGphone.jpg](https://github.com/user-attachments/assets/2b678140-680d-4944-be87-5e4c114eadd8)",
-        "createdAt": "2026-12-01T10:10:34Z"
-      },
-      {
-        "author": "liukuan97",
-        "text": "> > > > > > > md我也刚买了一年，一直不给退\n> > > > > > \n> > > > > > \n> > > > > > 给退了吗\n> > > > > \n> > > > > \n> > > > > 退不了，每个创建工单都不回，直接给你关了，有人退成功了吗\n> > > > \n> > > > \n> > > > 兄弟我去支付宝申诉已经退款成功了你们可以试试！！直接对订单有疑问发起申诉\n> > > \n> > > \n> > > 我支付宝申诉一直显示已记录观察，你所说的提交了哪些材料方便透露下吗？\n> > \n> > \n> > 我这也是，显示举报成立，会持续观察对方账户，但没有退款，感觉时间还没到\n> \n> 我没显示举报成立，只显示已处理\n\n举报成立应该也没用，估计是时间过了，都一周了",
-        "createdAt": "2026-11-30T02:26:34Z"
-      },
-      {
-        "author": "asen127",
-        "text": "> > > > > > md我也刚买了一年，一直不给退\n> > > > > \n> > > > > \n> > > > > 给退了吗\n> > > > \n> > > > \n> > > > 退不了，每个创建工单都不回，直接给你关了，有人退成功了吗\n> > > \n> > > \n> > > 兄弟我去支付宝申诉已经退款成功了你们可以试试！！直接对订单有疑问发起申诉\n> > \n> > \n> > 我支付宝申诉一直显示已记录观察，你所说的提交了哪些材料方便透露下吗？\n> \n> 我这也是，显示举报成立，会持续观察对方账户，但没有退款，感觉时间还没到\n\n我没显示举报成立，只显示已处理",
-        "createdAt": "2026-11-30T02:23:18Z"
-      },
-      {
-        "author": "liukuan97",
-        "text": "> > > > > md我也刚买了一年，一直不给退\n> > > > \n> > > > \n> > > > 给退了吗\n> > > \n> > > \n> > > 退不了，每个创建工单都不回，直接给你关了，有人退成功了吗\n> > \n> > \n> > 兄弟我去支付宝申诉已经退款成功了你们可以试试！！直接对订单有疑问发起申诉\n> \n> 我支付宝申诉一直显示已记录观察，你怎么说的提交了哪些材料方便透露下吗\n\n我这也是，显示举报成立，会持续观察对方账户，但没退款，感觉是不是时间过了",
-        "createdAt": "2026-11-30T01:53:00Z"
-      },
-      {
-        "author": "asen127",
-        "text": "> > > > md我也刚买了一年，一直不给退\n> > > \n> > > \n> > > 给退了吗\n> > \n> > \n> > 退不了，每个创建工单都不回，直接给你关了，有人退成功了吗\n> \n> 兄弟我去支付宝申诉已经退款成功了你们可以试试！！直接对订单有疑问发起申诉\n\n我支付宝申诉一直显示已记录观察，你怎么说的提交了哪些材料方便透露下吗",
-        "createdAt": "2026-11-30T01:33:47Z"
-      },
-      {
-        "author": "a2408265344-create",
-        "text": "<img width=\"1080\" height=\"2460\" alt=\"Screenshot_2026-11-29-03-45-16-139_com eg android AlipayGphone\" src=\"https://github.com/user-attachments/assets/65cab5d4-40ff-40fd-9483-40504765fa9b\" />已经全额退款",
-        "createdAt": "2026-11-28T19:45:40Z"
-      },
-      {
-        "author": "a2408265344-create",
-        "text": "> > md我也刚买了一年，一直不给退\n> \n> 给退了吗\n\n已经退款成功了直接支付宝 对该笔订单有疑问申诉",
-        "createdAt": "2026-11-28T19:44:34Z"
-      },
-      {
-        "author": "a2408265344-create",
-        "text": "> > > md我也刚买了一年，一直不给退\n> > \n> > \n> > 给退了吗\n> \n> 退不了，每个创建工单都不回，直接给你关了，有人退成功了吗\n\n兄弟我去支付宝申诉已经退款成功了你们可以试试！！ 直接对订单有疑问发起申诉",
-        "createdAt": "2026-11-28T19:43:35Z"
-      },
-      {
-        "author": "a2408265344-create",
-        "text": "> md我也刚买了一年，一直不给退\n\n兄弟我去支付宝申诉已经退款成功了你们可以试试！！ 直接对订单有疑问发起申诉",
-        "createdAt": "2026-11-28T19:43:16Z"
-      },
-      {
-        "author": "liukuan97",
-        "text": "> > md我也刚买了一年，一直不给退\n> \n> 给退了吗\n\n退不了，每创建个工单都不回，直接给你关了，有人退成功了的吗",
-        "createdAt": "2026-11-26T07:59:22Z"
-      },
-      {
-        "author": "asen127",
-        "text": "> md我也刚买了一年，一直不给退\n\n给退了吗",
-        "createdAt": "2026-11-26T02:59:17Z"
-      },
-      {
-        "author": "asen127",
-        "text": "完全无法使用，工单要求退款就说虚拟产品不退，不能用还不退款，就是骗，有没有找他们退了钱的，看到的不要再买了",
-        "createdAt": "2026-11-25T10:00:37Z"
-      },
-      {
-        "author": "liukuan97",
-        "text": "md 这个看晚了，我也是一样的情况，关键是它MD首页还显示推荐使用Clash 、Shadowrocket，结果连订阅链接都没有，用他们的客户端全是超时，完全是骗人的\n\n<img width=\"2292\" height=\"314\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e5b08e5e-5a57-4fec-bf42-5b5d642fc618\" />",
-        "createdAt": "2026-11-25T09:06:47Z"
-      },
-      {
-        "author": "xinlianliyv-design",
-        "text": "只能用他们家自研的",
-        "createdAt": "2026-11-24T09:18:08Z"
-      },
-      {
-        "author": "asen127",
-        "text": "买了一年用几个小时后全部失效，退款不退给我账号封禁了",
-        "createdAt": "2026-11-18T02:59:26Z"
-      },
-      {
-        "author": "pcy200",
-        "text": "md我也刚买了一年，一直不给退",
-        "createdAt": "2026-11-17T04:35:09Z"
-      },
-      {
-        "author": "a2408265344-create",
-        "text": "md刚刚我买了一年",
-        "createdAt": "2026-11-16T14:23:59Z"
-      },
-      {
-        "author": "zwight",
-        "text": "需要在公司网络使用的慎买光速云，客服提供的订阅地址clash verge添加报错，使用自研客户端在公司网络环境访问所有节点都不可用（买过两三家的梯子都不至于所有节点都用不了），当天和客服沟通退款表示可以退款，后面过了一个礼拜没反馈再次询问，给的回复是不是节点问题不通过。\n光速云网站极难访问，客服也很难联系上，关键是客服联系不上之后创建工单，过了一会没有任何回复就把工单关闭了\nPS：价格也不便宜",
-        "createdAt": "2026-11-05T06:27:58Z"
-      },
-      {
-        "author": "mashirozx",
-        "text": "这家不能用clash吗？",
-        "createdAt": "2026-07-08T11:14:04Z"
       }
     ]
   },
@@ -13684,30 +13718,6 @@
         "author": "limbopro",
         "text": "活跃 issue https://github.com/limbopro/Paolujichang/issues/270 ，可至此统一反馈。",
         "createdAt": "2026-11-19T14:34:55Z"
-      }
-    ]
-  },
-  {
-    "id": 387,
-    "issueNumber": 387,
-    "source": "upstream",
-    "repository": "limbopro/Paolujichang",
-    "title": "星岛梦网速极差",
-    "state": "OPEN",
-    "url": "https://github.com/limbopro/Paolujichang/issues/387",
-    "createdAt": "2026-11-15T04:14:44Z",
-    "updatedAt": "2026-11-19T04:21:50Z",
-    "riskLevel": "warning",
-    "labels": [],
-    "summary": "反馈：星岛梦 2026-11-14 实测更新 购买：2026-11-13 永久不限时 100GB，¥100。 实测（中国移动宽带，同一条线）： • 2026-11-14 中午，星岛梦 SG02 51ms，但 fast.com 下载 330Kbps，加载延迟 440ms；同线裸连 195.85Mbps，樱花猫新加坡 200Mbps • 2026-11-14 2",
-    "body": "反馈：星岛梦 2026-11-14 实测更新\n购买：2026-11-13 永久不限时 100GB，¥100。\n实测（中国移动宽带，同一条线）：\n•  2026-11-14 中午，星岛梦 SG02 51ms，但 fast.com 下载 330Kbps，加载延迟 440ms；同线裸连 195.85Mbps，樱花猫新加坡 200Mbps\n•  2026-11-14 21:38 晚高峰，星岛梦 SG02 fast.com 230Kbps，加载延迟 487ms，上传 25Mbps；21:40 同线樱花猫新加坡 210Mbps，延迟 149/240ms，上传 29Mbps\n•  换了多个新加坡节点，都是几百 Kbps，延迟好看但带宽崩了\n客服：\n•  2026-11-14 下午客服回复：拒绝提供 Clash 订阅，只能使用他们提供的软件。\n•  后台无订阅按钮，知识库只推官方客户端，永久包提示“当前套餐不允许发起工单”，只能走右下角在线客服\n•  客服让重登换节点排查，本人已换多个节点无效，客服排队后至今未给解决方案、未处理退费",
-    "commentCount": 1,
-    "reactionCount": 0,
-    "latestComments": [
-      {
-        "author": "limbopro",
-        "text": "机场相关活跃 issue https://github.com/limbopro/Paolujichang/issues/354 ，请至该 issue 讨论。",
-        "createdAt": "2026-11-19T04:21:43Z"
       }
     ]
   },

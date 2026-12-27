@@ -1,5 +1,547 @@
 [
   {
+    "id": 446,
+    "issueNumber": 446,
+    "source": "upstream",
+    "repository": "limbopro/Paolujichang",
+    "title": "[机场跑路/风险反馈]：飞鸟",
+    "state": "OPEN",
+    "url": "https://github.com/limbopro/Paolujichang/issues/446",
+    "createdAt": "2026-12-27T08:01:39Z",
+    "updatedAt": "2026-12-27T08:01:39Z",
+    "riskLevel": "warning",
+    "labels": [
+      {
+        "name": "观察中 👀",
+        "color": "5750e0"
+      }
+    ],
+    "summary": "【机场】Flyingbird · 【现状】糟糕 · 【补充】昨天晚上用的挺好 去充了1年费用 冲完windows和安卓版就无法使用了 获取不到任何节点。但是ios版能照常使用。重装软件 更换电脑 更换手机 更换网络都无法恢复。找客服，客服给了公式化的答复就再也不回答了。用ai查询说是",
+    "body": "🏷️ **机场名称**：  Flyingbird\n🔗 **机场网址**：  https://flyingbird.cc/\n🔄 **机场状态**：非ios都无法用\n⏳ **已使用时长**：2年\n💰 **近期续费套餐时长**：527天\n📖 **机场此前使用体验**：  一般\n📊 **机场当前使用体验**：  糟糕\n🕐 **异常开始时间**：2026年12月27日1点15分左右\n📞 **是否能够与机场方取得联系**：  \n💬 **机场方是否有回应**：不回应 \n📝 **机场方给出的原因或说明**：无\n📡 **所使用的运营商**：联通/电信\n💻 **所使用的客户端**：  windows android ios\n📌 **其他细节补充**：昨天晚上用的挺好 去充了1年费用 冲完windows和安卓版就无法使用了 获取不到任何节点。但是ios版能照常使用。重装软件 更换电脑 更换手机 更换网络都无法恢复。找客服，客服给了公式化的答复就再也不回答了。用ai查询说是\n===================================================\n如果联系飞鸟客服，可以直接把这段发给对方：\n\nWindows 客户端已正常登录，套餐有效，但节点更新提示“配置文件下载失败，请检查订阅链接是否正确”。本地 profiles[0].url 为空，保存的订阅域名 fbdyv1.fadr501.com 已无法解析。请检查账号订阅域名是否已迁移，并重新下发有效的订阅地址。\nfbaxapi.apiv2.a047.com → 超时\nfbaxsub.web.ak005.com → 超时\n====================================================\n\n发给客服完全没有回应",
+    "commentCount": 0,
+    "reactionCount": 0,
+    "latestComments": []
+  },
+  {
+    "id": 261,
+    "issueNumber": 261,
+    "source": "upstream",
+    "repository": "limbopro/Paolujichang",
+    "title": "[机场跑路/预警] 西部数据WESTDATA",
+    "state": "OPEN",
+    "url": "https://github.com/limbopro/Paolujichang/issues/261",
+    "createdAt": "2026-06-14T10:57:08Z",
+    "updatedAt": "2026-12-27T02:31:09Z",
+    "riskLevel": "high",
+    "labels": [],
+    "summary": "【机场】西部数据WESTDATA · 【现状】经常节点超时，断连，稳定性堪忧 · 【不可用】自购买起，4天内，节点时不时断连、超时天 · 【补充】怀疑节点有可能出问题了，不过由于我家只有电信网络，电信一直对代理不太友好，所以还是希望这么好的机场不要出问题，然后就是该机场客服怀疑跑路？都没有人运营和解决问题了",
+    "body": "**机场名称**：  西部数据WESTDATA\n**机场网址**：  https://wd-gold.net\n**已使用时长**：3年\n**近期续费套餐时长**：6月11日刚刚续费一个月\n**机场此前使用体验：**   速度、体验、稳定性均不错，偶有炸节点的情况\n**机场当前使用体验**：  经常节点超时，断连，稳定性堪忧\n**机场当前能否与机场方取的联系**：否，当天购买发现节点不正常，即发出工单，2天没回，13号继续追加工单，直到今天依旧没有任何回复\n**近期不可用情况起止时间**：  每天不定时节点爆炸、超时\n**1周内的不可用天数**：  自购买起，4天内，节点时不时断连、超时\n**所使用的运营商**：  电信\n**所使用的客户端**：   clash verge\n**其他细节补充**：  怀疑节点有可能出问题了，不过由于我家只有电信网络，电信一直对代理不太友好，所以还是希望这么好的机场不要出问题，然后就是该机场客服怀疑跑路？都没有人运营和解决问题了",
+    "commentCount": 101,
+    "reactionCount": 3,
+    "latestComments": [
+      {
+        "author": "luzhiming666888-oss",
+        "text": "我也用一年多了，很稳定啊，但是最近付不了钱，也不知道为啥",
+        "createdAt": "2026-12-27T02:31:09Z"
+      },
+      {
+        "author": "CHN-CYC",
+        "text": "这两天也有问题, 真麻烦.",
+        "createdAt": "2026-12-16T08:46:07Z"
+      },
+      {
+        "author": "weiliangrongm",
+        "text": "<img width=\"1440\" height=\"3168\" alt=\"Screenshot_2026-12-15-19-27-26-48_a252b927494330cdc2c8ba3b3f952e5e\" src=\"https://github.com/user-attachments/assets/328e9d31-bb86-4312-8104-0bd1f3877377\" />",
+        "createdAt": "2026-12-15T11:27:40Z"
+      },
+      {
+        "author": "weiliangrongm",
+        "text": "12.15 7.26pm 官网https://wd-gold.net/持续性timed out 522",
+        "createdAt": "2026-12-15T11:26:24Z"
+      },
+      {
+        "author": "kingball2333",
+        "text": "所以还有什么其他机场推荐吗xdm",
+        "createdAt": "2026-11-25T08:00:39Z"
+      },
+      {
+        "author": "wang473208",
+        "text": "我早就换了，放弃幻想\n\nDayDream ***@***.***>于2026年11月17日 周二17:22写道：\n\n> *ClockCake* left a comment (limbopro/Paolujichang#261)\n> <https://github.com/limbopro/Paolujichang/issues/261#issuecomment-6943950012>\n>\n> 很垃圾的机场，谁买谁上当，80%\n> 的用户全部被分到海外透传，也就是你如果访问香港，得先绕日本一圈，亚太延迟在200ms以上，一炸炸一天，有问题就捂嘴，官网标的什么IPLC全扯淡\n>\n> —\n> Reply to this email directly, view it on GitHub\n> <https://github.com/limbopro/Paolujichang/issues/261?email_source=notifications&email_token=BMMPJCUFO6ZFI7CTUJ65BT35ZQKEZA5CNFSNUABFM5UWIORPF5TWS5BNNB2WEL2JONZXKZKDN5WW2ZLOOQXTMOJUGM4TKMBQGEZKM4TFMFZW63VHMNXW23LFNZ2KKZLWMVXHJLDGN5XXIZLSL5RWY2LDNM#issuecomment-6943950012>,\n> or unsubscribe\n> <https://github.com/notifications/unsubscribe-auth/BMMPJCR24O6CNQNNCU45GY35ZQKEZAVCNFSNUABFKJSXA33TNF2G64TZHMZTCOBSHAZTIMBQHNEXG43VMU5TINRVHA4DGOBXGE3KC5QC>\n> .\n> Triage notifications, keep track of coding agent tasks and review pull\n> requests on the go with GitHub Mobile for iOS\n> <https://github.com/notifications/mobile/ios/BMMPJCTWFB7VDHHBWEQGJIL5ZQKEZA5CNFSNUABFM5UWIORPF5TWS5BNNB2WEL2JONZXKZKDN5WW2ZLOOQXTMOJUGM4TKMBQGEZKM4TFMFZW63VHMNXW23LFNZ2KKZLWMVXHJKTGN5XXIZLSL5UW64Y>\n> and Android\n> <https://github.com/notifications/mobile/android/BMMPJCVBDWNMCEC4YYWVTVT5ZQKEZA5CNFSNUABFM5UWIORPF5TWS5BNNB2WEL2JONZXKZKDN5WW2ZLOOQXTMOJUGM4TKMBQGEZKM4TFMFZW63VHMNXW23LFNZ2KKZLWMVXHJLTGN5XXIZLSL5QW4ZDSN5UWI>.\n> Download it today!\n> You are receiving this because you commented.Message ID:\n> ***@***.***>\n>",
+        "createdAt": "2026-11-17T09:25:37Z"
+      },
+      {
+        "author": "ClockCake",
+        "text": "最新情报:  很垃圾的机场，谁买谁上当，官网标注的是BGP 和IPLC，80% 的用户全部被分到海外透传，也就是你如果访问香港，得先绕日本一圈，亚太延迟在200ms以上，一炸炸一天，有问题就捂嘴，想要用中转，必须得用他们的那套托管配置，不给用户自定义规则.",
+        "createdAt": "2026-11-17T09:21:49Z"
+      },
+      {
+        "author": "CHN-CYC",
+        "text": "> 最新查到的数据，西部数据的官网域名已续费至27年4月，也就是说明年4月之前跑路概率不大，且最近一个月使用非常好，故撤销此跑路预警\n> \n> <img alt=\"image\" width=\"823\" height=\"270\" src=\"https://private-user-images.githubusercontent.com/106483452/706172663-35117efc-e6eb-432d-949a-d76dea8837c6.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTQ2NTU1MDUsIm5iZiI6MTc5NDY1NTIwNSwicGF0aCI6Ii8xMDY0ODM0NTIvNzA2MTcyNjYzLTM1MTE3ZWZjLWU2ZWItNDMyZC05NDlhLWQ3NmRlYTg4MzdjNi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMTE0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTExNFQxMTIwMDVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1hMjM5NWY5ZDk1MjU5NTY4OGZmZjUyNDVhZGM3MTgyYmQxZTVjYmEyZGJiNDg5MGNmMmM3ZDU1NTZmNGI5YzRmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.HNVgWy7u_kTu7ZYp2GjS9pYRA2ETyla2xWbgtpCR05U\">\n\n最近用的确实还不错",
+        "createdAt": "2026-11-14T11:20:30Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "@hireling-hub 建议: 购买任何机场尽量**保持月付，季付最多**，随用随付，用着不烧心。具体视个人日常使用体验和风险承受能力而定。另，外部风险不可控，一如今年4月起全网中转拔线，被恶意ddos等等，购买长时套餐前务必考虑潜在风险。",
+        "createdAt": "2026-11-14T11:00:50Z"
+      },
+      {
+        "author": "hireling-hub",
+        "text": "最新查到的数据，西部数据的官网域名已续费至27年4月，也就是说明年4月之前跑路概率不大，且最近一个月使用非常好，故撤销此跑路预警\n\n<img width=\"823\" height=\"270\" alt=\"image\" src=\"https://github.com/user-attachments/assets/35117efc-e6eb-432d-949a-d76dea8837c6\" />",
+        "createdAt": "2026-11-14T09:41:05Z"
+      },
+      {
+        "author": "WANSIJK",
+        "text": "@WANSIJK  最终直接退款了，不懂为啥，\n\n<img width=\"604\" height=\"169\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/88a4a57b-78b9-4e5f-aa5a-d19c623e817d\" />",
+        "createdAt": "2026-09-10T06:56:08Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "> 我的服务直接没了？！ 啥情况啊，工单还没回复\n> \n> <img alt=\"Image\" width=\"940\" height=\"333\" src=\"https://private-user-images.githubusercontent.com/223238652/649164958-c9a5cc09-60ba-486d-aa75-a47d1ead6767.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODkwMTI0ODUsIm5iZiI6MTc4OTAxMjE4NSwicGF0aCI6Ii8yMjMyMzg2NTIvNjQ5MTY0OTU4LWM5YTVjYzA5LTYwYmEtNDg2ZC1hYTc1LWE0N2QxZWFkNjc2Ny5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwOTEwJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDkxMFQwMzQ5NDVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iOTIwZGM3ZDFmMWMxMzdjY2QzMmNkMjMxMzE5Y2YyODExN2JiYjZkMGYzNmE1OWE2Y2UzMzFiM2Q5NThiNzRlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.Z9CMxsR65uQqZc7B3CdW4-rAwdxps31qIDD04XHIcDI\">\n\n等等工单回复。或把工单内容写写清楚，这样后台人员处理起来会快一点。",
+        "createdAt": "2026-09-10T03:51:25Z"
+      },
+      {
+        "author": "WANSIJK",
+        "text": "我的服务直接没了？！  啥情况啊，工单还没回复\n\n<img width=\"940\" height=\"333\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/c9a5cc09-60ba-486d-aa75-a47d1ead6767\" />",
+        "createdAt": "2026-09-10T03:45:05Z"
+      },
+      {
+        "author": "Mghaoge",
+        "text": "> 回来诈尸一下：更新，黑龙江联通，主力使用场景是手机和电脑。从昨天开始，WESTDATA晚上的速度又不行了，Ping值非常高，网速明显卡顿。\n\n测了一下，我这里只有日本节点特别卡，应该是我之前一直用的是日本线路导致流量数据太多了？",
+        "createdAt": "2026-09-09T11:35:44Z"
+      },
+      {
+        "author": "Mghaoge",
+        "text": "回来诈尸一下：更新，黑龙江联通，主力使用场景是手机和电脑。从昨天开始，WESTDATA晚上的速度又不行了，Ping值非常高，网速明显卡顿。",
+        "createdAt": "2026-09-09T11:10:57Z"
+      },
+      {
+        "author": "monkeydzw",
+        "text": "额。。。",
+        "createdAt": "2026-08-31T07:13:00Z"
+      },
+      {
+        "author": "Mghaoge",
+        "text": "> > <img alt=\"Image\" width=\"1030\" height=\"393\" src=\"https://private-user-images.githubusercontent.com/82012173/643309086-a85065e5-bdd9-421d-8c25-add63e778747.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODgxNDMyNzYsIm5iZiI6MTc4ODE0Mjk3NiwicGF0aCI6Ii84MjAxMjE3My82NDMzMDkwODYtYTg1MDY1ZTUtYmRkOS00MjFkLThjMjUtYWRkNjNlNzc4NzQ3LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MzElMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODMxVDAyMjI1NlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTZkZmQxZDY3MTAxOWVkMDY1MjgzNmFhNTA0MzY1Yzk3NDE1MDdjNWNkZDA2N2ZlZDA2MTYwMTM1M2E3ZjFlNjQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.SBmUM1AmzakPvCpYpbEWylWd2svu9aJw8g0jOCHEpbs\"> 一直用着来着，你们都啥地方的，西安电信还好，就是telegram明显感觉加载慢了，其他的感觉还行，我都想升级套餐来着\n> \n> 俺在广东，估计这边人又多，限制也多，西部数据的算是这几个月来用得比较稳定的了，其他家都是动不动全面炸💢\n\n黑龙江联通，一直没啥大问题，还挺稳定的。我现在也是两个机场付费，也一直都好使。",
+        "createdAt": "2026-08-31T03:07:33Z"
+      },
+      {
+        "author": "woobhurk",
+        "text": "> <img alt=\"Image\" width=\"1030\" height=\"393\" src=\"https://private-user-images.githubusercontent.com/82012173/643309086-a85065e5-bdd9-421d-8c25-add63e778747.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODgxNDMyNzYsIm5iZiI6MTc4ODE0Mjk3NiwicGF0aCI6Ii84MjAxMjE3My82NDMzMDkwODYtYTg1MDY1ZTUtYmRkOS00MjFkLThjMjUtYWRkNjNlNzc4NzQ3LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MzElMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODMxVDAyMjI1NlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTZkZmQxZDY3MTAxOWVkMDY1MjgzNmFhNTA0MzY1Yzk3NDE1MDdjNWNkZDA2N2ZlZDA2MTYwMTM1M2E3ZjFlNjQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.SBmUM1AmzakPvCpYpbEWylWd2svu9aJw8g0jOCHEpbs\"> 一直用着来着，你们都啥地方的，西安电信还好，就是telegram明显感觉加载慢了，其他的感觉还行，我都想升级套餐来着\n\n俺在广东，估计这边人又多，限制也多，西部数据的算是这几个月来用得比较稳定的了，其他家都是动不动全面炸💢",
+        "createdAt": "2026-08-31T02:24:44Z"
+      },
+      {
+        "author": "monkeydzw",
+        "text": "<img width=\"1030\" height=\"393\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/a85065e5-bdd9-421d-8c25-add63e778747\" />\n一直用着来着，你们都啥地方的，西安电信还好，就是telegram明显感觉加载慢了，其他的感觉还行，我都想升级套餐来着",
+        "createdAt": "2026-08-31T02:22:19Z"
+      },
+      {
+        "author": "woobhurk",
+        "text": "> > 反馈：这几天晚上速度都奇慢，下载速度基本不超过 1MB/s，看 YouTube 都卡到自动切成 180p 清晰度了\n> \n> 机场稳定性和用户的所在地也有差异，区别是某个省或地区还会不会有“软封”和“硬封”。同样，三大运营商、用户的手机系统（安卓或iOS）甚至路由器设备对机场的网络速度都或多或少有影响。对于某家机场，好不好用个人主观性其实太强了：没人能保证机场24×7小时一直稳定快速水管不变小。。。。。PS：除非尝试一下直连，最近几个月直连机场搜索量不是又火起来了吗。\n\n晚上就只能换直连机场了，现在就是两个机场换着来用😞",
+        "createdAt": "2026-08-31T01:56:36Z"
+      },
+      {
+        "author": "Mghaoge",
+        "text": "> 反馈：这几天晚上速度都奇慢，下载速度基本不超过 1MB/s，看 YouTube 都卡到自动切成 180p 清晰度了\n\n机场稳定性和用户的所在地也有差异，区别是某个省或地区还会不会有“软封”和“硬封”。同样，三大运营商、用户的手机系统（安卓或iOS）甚至路由器设备对机场的网络速度都或多或少有影响。对于某家机场，好不好用个人主观性其实太强了：没人能保证机场24×7小时一直稳定快速水管不变小。。。。。PS：除非尝试一下直连，最近几个月直连机场搜索量不是又火起来了吗。",
+        "createdAt": "2026-08-29T14:40:38Z"
+      },
+      {
+        "author": "woobhurk",
+        "text": "反馈：这几天晚上速度都奇慢，下载速度基本不超过 1MB/s，看 YouTube 都卡到自动切成 180p 清晰度了",
+        "createdAt": "2026-08-29T14:10:18Z"
+      },
+      {
+        "author": "jiuqianyuan",
+        "text": "> > 跑路了吗，都上不去了，客服也没人\n> \n> 有公告吗？机场方面怎么说？\n\n中转变直连了，搞得办公网络上不去，客服没人回",
+        "createdAt": "2026-08-21T16:00:35Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "> 跑路了吗，都上不去了，客服也没人\n\n有公告吗？机场方面怎么说？",
+        "createdAt": "2026-08-21T11:06:52Z"
+      },
+      {
+        "author": "jiuqianyuan",
+        "text": "跑路了吗，都上不去了，客服也没人",
+        "createdAt": "2026-08-21T10:39:11Z"
+      },
+      {
+        "author": "woobhurk",
+        "text": "<img width=\"700\" height=\"384\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/5e2a75c5-6062-4011-a457-95d99af2b5dd\" />\n\n\n节点很脏很脏……从未用过风险这么高的",
+        "createdAt": "2026-08-14T08:13:57Z"
+      },
+      {
+        "author": "Cryton-Satanion",
+        "text": "> 我已经放弃了，换机场了，现在太烂了\n> \n> Cryton-Satanion ***@***.***>于2026年8月12日 周三22:38写道：\n> […](#)\n还好就一个月了，昨天下午刚好晚上又抽风，快一个半月了，就是被ddos也没这么个搞法的",
+        "createdAt": "2026-08-13T07:20:29Z"
+      },
+      {
+        "author": "boleyn",
+        "text": "又凉了吗？",
+        "createdAt": "2026-08-13T01:54:05Z"
+      },
+      {
+        "author": "wang473208",
+        "text": "我已经放弃了，换机场了，现在太烂了\n\nCryton-Satanion ***@***.***>于2026年8月12日 周三22:38写道：\n\n> *Cryton-Satanion* left a comment (limbopro/Paolujichang#261)\n> <https://github.com/limbopro/Paolujichang/issues/261#issuecomment-5268294908>\n>\n> 这机场最近几天延迟快赶上6块钱直连了，不如赔钱的真的是头一次见\n>\n> —\n> Reply to this email directly, view it on GitHub\n> <https://github.com/limbopro/Paolujichang/issues/261?email_source=notifications&email_token=BMMPJCVW625GFJPNYNVE5KL5JR6OPA5CNFSNUABFM5UWIORPF5TWS5BNNB2WEL2JONZXKZKDN5WW2ZLOOQXTKMRWHAZDSNBZGA4KM4TFMFZW63VHMNXW23LFNZ2KKZLWMVXHJLDGN5XXIZLSL5RWY2LDNM#issuecomment-5268294908>,\n> or unsubscribe\n> <https://github.com/notifications/unsubscribe-auth/BMMPJCQBET4FXYQ5CM55YT35JR6OPAVCNFSNUABFKJSXA33TNF2G64TZHMZTCOBSHAZTIMBQHNEXG43VMU5TINRVHA4DGOBXGE3KC5QC>\n> .\n> Triage notifications, keep track of coding agent tasks and review pull\n> requests on the go with GitHub Mobile for iOS\n> <https://github.com/notifications/mobile/ios/BMMPJCRZQZRZBP5XE3OO4TL5JR6OPA5CNFSNUABFM5UWIORPF5TWS5BNNB2WEL2JONZXKZKDN5WW2ZLOOQXTKMRWHAZDSNBZGA4KM4TFMFZW63VHMNXW23LFNZ2KKZLWMVXHJKTGN5XXIZLSL5UW64Y>\n> and Android\n> <https://github.com/notifications/mobile/android/BMMPJCSEID5CD6ZTIDGUVFT5JR6OPA5CNFSNUABFM5UWIORPF5TWS5BNNB2WEL2JONZXKZKDN5WW2ZLOOQXTKMRWHAZDSNBZGA4KM4TFMFZW63VHMNXW23LFNZ2KKZLWMVXHJLTGN5XXIZLSL5QW4ZDSN5UWI>.\n> Download it today!\n> You are receiving this because you commented.Message ID:\n> ***@***.***>\n>",
+        "createdAt": "2026-08-13T01:07:48Z"
+      },
+      {
+        "author": "Cryton-Satanion",
+        "text": "这机场最近几天延迟快赶上6块钱直连了，不如赔钱的真的是头一次见",
+        "createdAt": "2026-08-12T14:38:06Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "> 牛逼大发了，现在这家机场倒是不再抽风了。。。。。但是给我谷歌浏览器干出：“我们的系统检测到您的计算机网络中存在异常流量。此网页用于确认这些请求是由您而不是自动程序发出的。”这个提示来了，我现在搜索啥都特么有这个页面，傻逼死了。\n\n可能是节点太脏了",
+        "createdAt": "2026-08-09T09:58:19Z"
+      },
+      {
+        "author": "Mghaoge",
+        "text": "牛逼大发了，现在这家机场倒是不再抽风了。。。。。但是给我谷歌浏览器干出：“我们的系统检测到您的计算机网络中存在异常流量。此网页用于确认这些请求是由您而不是自动程序发出的。”这个提示来了，我现在搜索啥都特么有这个页面，傻逼死了。",
+        "createdAt": "2026-08-09T09:24:41Z"
+      },
+      {
+        "author": "jklsakg",
+        "text": "> 还支持v2rayN和v2rayNG吗\n\n不支持了",
+        "createdAt": "2026-08-08T08:27:24Z"
+      },
+      {
+        "author": "jiuqianyuan",
+        "text": "还支持v2rayN和v2rayNG吗",
+        "createdAt": "2026-08-08T08:05:47Z"
+      },
+      {
+        "author": "enkyad",
+        "text": "> > 我又回来了，貌似今天westdata的抽风好多了，节点也稳定了不少，似乎他们还在”坚守岗位“？反正我再用几天看看吧，后续有待观察。\n> \n> 并非稳定，依旧在抽风\n刚更新完客户端，确实是协议改了，如果是quanx,原来的原生api变成了现成的配置文件，还是挺稳了，小猫跟火箭都没问题",
+        "createdAt": "2026-07-24T17:45:34Z"
+      },
+      {
+        "author": "jklsakg",
+        "text": "今天也持续抽风，并且他家公告还说不再支持v2ray的客户端，因为v2ray使用的Xray内核不再支持跳过证书方式连接，这种方式有中间人攻击的风险",
+        "createdAt": "2026-07-24T15:01:46Z"
+      },
+      {
+        "author": "Mghaoge",
+        "text": "好吧，西数今天从今天又开始抽风了，断断续续的超时无法连接，这换了新客户端和订阅还是这样。",
+        "createdAt": "2026-07-24T04:59:50Z"
+      },
+      {
+        "author": "hireling-hub",
+        "text": "一句话，不如6块钱的直连",
+        "createdAt": "2026-07-16T16:25:03Z"
+      },
+      {
+        "author": "Mghaoge",
+        "text": "> 到底跑路没，有没有兄弟给个准话的，现在稳定吗还能不能用，带订阅的真不好找了吧\n\n没跑路这是确定的，但网速咋说呢我用的还行，反正一个月20块钱200GB，对我来说够用了。稳定性：最近几天，我的使用情况没有大规模崩溃的记录。",
+        "createdAt": "2026-07-16T11:48:44Z"
+      },
+      {
+        "author": "givens15q1sc4-ship-it",
+        "text": "> 我最近连续买了几个机场，发现基本上没有正常的，只要带订阅链接的基本上都不太稳定，西部在这几个里面算好点的了，白天基本正常，就是到了晚上开始犯病，别的机场更惨。估计是4月份拔线导致的，现在能稳定的都取消了订阅链接，用独立客户端龟缩起来了。\n\n现在稳定吗",
+        "createdAt": "2026-07-16T08:10:05Z"
+      },
+      {
+        "author": "givens15q1sc4-ship-it",
+        "text": "到底跑路没，有没有兄弟给个准话的，现在稳定吗还能不能用，带订阅的真不好找了吧",
+        "createdAt": "2026-07-16T08:09:13Z"
+      },
+      {
+        "author": "Mghaoge",
+        "text": "> 我最近连续买了几个机场，发现基本上没有正常的，只要带订阅链接的基本上都不太稳定，西部在这几个里面算好点的了，白天基本正常，就是到了晚上开始犯病，别的机场更惨。估计是4月份拔线导致的，现在能稳定的都取消了订阅链接，用独立客户端龟缩起来了。\n\n有些机场自家的客户端太难用，用Clash好处就在于切换简单使用方便。订阅制客户端已经很简单了，甚至比那些所谓的自家客户端都优秀了：反正不支持Clash订阅的机场我是不会买的。PS：机场稳定性和用户的所在地、使用的运营商这些都有差异，区别是某个省或地区还会不会有附加“软封”。",
+        "createdAt": "2026-07-15T04:07:21Z"
+      },
+      {
+        "author": "wang473208",
+        "text": "我最近连续买了几个机场，发现基本上没有正常的，只要带订阅链接的基本上都不太稳定，西部在这几个里面算好点的了，白天基本正常，就是到了晚上开始犯病，别的机场更惨。估计是4月份拔线导致的，现在能稳定的都取消了订阅链接，用独立客户端龟缩起来了。",
+        "createdAt": "2026-07-15T02:48:05Z"
+      },
+      {
+        "author": "diaodiaodema",
+        "text": "> > > > 刚续费1年，显示服务已终止，节点无法使用，提交工单也没人理。\n> > > \n> > > \n> > > 最近防火墙升级，节点断断续续跟断流似的。续年费=(  )\n> > \n> > 我觉得我可能是遇到了bug，应该不是跑路了。但是这个bug现在不给解决也挺头疼的，还是用不了。\n> \n> 工单没人理，服务商基本是开摆了，现在大多🪜现状都不乐观\n\n最新进展，给回复了。已经帮忙手动激活了。",
+        "createdAt": "2026-07-11T13:53:12Z"
+      },
+      {
+        "author": "jklsakg",
+        "text": "为什么你们还不稳定？最近两周我感觉我的很稳定。是取决于软件吗？最近好像技术也在升级，软件该升级升级",
+        "createdAt": "2026-07-11T12:59:50Z"
+      },
+      {
+        "author": "khiyb",
+        "text": "> > > 刚续费1年，显示服务已终止，节点无法使用，提交工单也没人理。\n> > \n> > \n> > 最近防火墙升级，节点断断续续跟断流似的。续年费=(  )\n> \n> 我觉得我可能是遇到了bug，应该不是跑路了。但是这个bug现在不给解决也挺头疼的，还是用不了。\n\n工单没人理，服务商基本是开摆了，现在大多🪜现状都不乐观",
+        "createdAt": "2026-07-11T09:05:38Z"
+      },
+      {
+        "author": "diaodiaodema",
+        "text": "> > 刚续费1年，显示服务已终止，节点无法使用，提交工单也没人理。\n> > \n> 最近防火墙升级，节点断断续续跟断流似的。续年费=(  )\n> \n我觉得我可能是遇到了bug，应该不是跑路了。但是这个bug现在不给解决也挺头疼的，还是用不了。",
+        "createdAt": "2026-07-11T02:10:32Z"
+      },
+      {
+        "author": "diaodiaodema",
+        "text": "> > 刚续费1年，显示服务已终止，节点无法使用，提交工单也没人理。\n> > \n> > <img alt=\"Image\" width=\"1157\" height=\"1829\" src=\"https://private-user-images.githubusercontent.com/136832289/619471168-771a7c55-aaf0-4b09-bd4a-449034c7a5ce.jpeg?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODM2MDk2NjYsIm5iZiI6MTc4MzYwOTM2NiwicGF0aCI6Ii8xMzY4MzIyODkvNjE5NDcxMTY4LTc3MWE3YzU1LWFhZjAtNGIwOS1iZDRhLTQ0OTAzNGM3YTVjZS5qcGVnP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI2MDcwOSUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNjA3MDlUMTUwMjQ2WiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9ODc4YzZlMzRjZWI0NjdkODk0OWMyYTQwZTgyMzRlYjA4YjE2N2ZiODk3NWYzNWM5ZTAyOWUzZDZiMjYyZjg1MSZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmcmVzcG9uc2UtY29udGVudC10eXBlPWltYWdlJTJGanBlZyJ9.Hj3Httsfc6nBsj6M-VXRe55cx9WIcYd4ZV1RIkLEf8U\"> <img alt=\"Image\" width=\"924\" height=\"2000\" src=\"https://private-user-images.githubusercontent.com/136832289/619471631-e4359f3a-7caa-42b9-ad7a-6a0a8cb37ae0.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODM2MDk2NjYsIm5iZiI6MTc4MzYwOTM2NiwicGF0aCI6Ii8xMzY4MzIyODkvNjE5NDcxNjMxLWU0MzU5ZjNhLTdjYWEtNDJiOS1hZDdhLTZhMGE4Y2IzN2FlMC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwNzA5JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDcwOVQxNTAyNDZaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jYzQ1YmUxZjBmNTI5NmUzMDhjMThlYTQ1NTI3YmZiOTlkZjAzZjVmZDY5YjA5NjViN2IxMDNiNGQ4YTQ4ZmQzJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.GKE5GGym23hxE00uwHwsctRm2EOBB-p_0JDT-e59lAo\">\n> \n> 是什么支撑你为它续费一年\n\n这家机场我已经用了好多年了，虽然有时候网络波动，但是整体来说还是挺好的。\n我想知道，我账单显示支付成功，但是服务没开启，是啥原因呢？不会是刚好赶上跑路了吧？\n![image](https://github.com/user-attachments/assets/071d2903-c435-431a-b356-52329d07c340)",
+        "createdAt": "2026-07-11T01:56:07Z"
+      },
+      {
+        "author": "khiyb",
+        "text": "> 刚续费1年，显示服务已终止，节点无法使用，提交工单也没人理。\n> \n最近防火墙升级，节点断断续续跟断流似的。续年费=(  )",
+        "createdAt": "2026-07-10T08:57:37Z"
+      },
+      {
+        "author": "hireling-hub",
+        "text": "> 刚续费1年，显示服务已终止，节点无法使用，提交工单也没人理。\n> \n> <img alt=\"Image\" width=\"1157\" height=\"1829\" src=\"https://private-user-images.githubusercontent.com/136832289/619471168-771a7c55-aaf0-4b09-bd4a-449034c7a5ce.jpeg?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODM2MDk2NjYsIm5iZiI6MTc4MzYwOTM2NiwicGF0aCI6Ii8xMzY4MzIyODkvNjE5NDcxMTY4LTc3MWE3YzU1LWFhZjAtNGIwOS1iZDRhLTQ0OTAzNGM3YTVjZS5qcGVnP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI2MDcwOSUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNjA3MDlUMTUwMjQ2WiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9ODc4YzZlMzRjZWI0NjdkODk0OWMyYTQwZTgyMzRlYjA4YjE2N2ZiODk3NWYzNWM5ZTAyOWUzZDZiMjYyZjg1MSZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmcmVzcG9uc2UtY29udGVudC10eXBlPWltYWdlJTJGanBlZyJ9.Hj3Httsfc6nBsj6M-VXRe55cx9WIcYd4ZV1RIkLEf8U\"> <img alt=\"Image\" width=\"924\" height=\"2000\" src=\"https://private-user-images.githubusercontent.com/136832289/619471631-e4359f3a-7caa-42b9-ad7a-6a0a8cb37ae0.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODM2MDk2NjYsIm5iZiI6MTc4MzYwOTM2NiwicGF0aCI6Ii8xMzY4MzIyODkvNjE5NDcxNjMxLWU0MzU5ZjNhLTdjYWEtNDJiOS1hZDdhLTZhMGE4Y2IzN2FlMC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwNzA5JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDcwOVQxNTAyNDZaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jYzQ1YmUxZjBmNTI5NmUzMDhjMThlYTQ1NTI3YmZiOTlkZjAzZjVmZDY5YjA5NjViN2IxMDNiNGQ4YTQ4ZmQzJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.GKE5GGym23hxE00uwHwsctRm2EOBB-p_0JDT-e59lAo\">\n\n是什么支撑你为它续费一年",
+        "createdAt": "2026-07-09T15:03:43Z"
+      },
+      {
+        "author": "diaodiaodema",
+        "text": "刚续费1年，显示服务已终止，节点无法使用，提交工单也没人理。\n\n<img width=\"1157\" height=\"1829\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/771a7c55-aaf0-4b09-bd4a-449034c7a5ce\" />\n\n<img width=\"1170\" height=\"2532\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/e4359f3a-7caa-42b9-ad7a-6a0a8cb37ae0\" />",
+        "createdAt": "2026-07-09T13:38:24Z"
+      },
+      {
+        "author": "FlyingCream",
+        "text": "> > > > 我之前有过手机和电脑一个能用的情况。现在不太清楚，大概是我白天一天都上班吧。有一点也比较重要：机场稳定性和用户的驻地也有差异，区别是某些省或地区不会有“软封”和“硬封”，相关的可以自己查。 iOS端不知道，我有苹果设备。\n> > > \n> > > \n> > > 我刚看到他们官网，有新消息了：西数以后将不再支持老板Clash客户端的使用，无敌了。 。 。 。 。\n> > \n> > \n> > 不支持老版软件没什么吧？更新软件应该不算什么问题，倒是都十多天了还没给我退款！ ！淦。看来是不认账了。\n> \n> 不是，他们协议上都写了本产品不支持退款。 。 。 。 。机场默认的规则，只有极少数你去问客服软磨硬泡没准行。干这行业是典型的灰色地带，一直如此，而且西数平心而论之前就已经算机场中性价比很高的一档了：二线扛把子。\n\n又哪个机场协议上不是写着不支持退款呢？我买来就不行，我甚至觉得是特殊时期，等了好几天才发工单问，工单回复就让我提交信息退款。别张嘴就来造谣别人软磨硬泡仅退款；干这行业是典型的灰色地带？他们干灰产赚钱，结果不能用，让我用我钱给他们托底是吧？灰产是有什么不能退款的苦衷吗；平心而论？性价比高上天，我也是买来就不能用，你平我的心论一下呗。皇军托你来带句话？\n\n<img width=\"1447\" height=\"456\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/cb3f5f6b-e87c-4882-9a93-53c44631eaad\" />",
+        "createdAt": "2026-07-09T00:55:42Z"
+      },
+      {
+        "author": "kudykafei",
+        "text": "<img width=\"836\" height=\"336\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/15d6fd35-1dc2-4539-b0ba-81371a0a79e3\" />westdata就是垃圾千万别用了，一个月30天最少炸10天，还不如我5块钱一个月的，千万别用！！！",
+        "createdAt": "2026-07-08T16:22:43Z"
+      },
+      {
+        "author": "hireling-hub",
+        "text": "> > 我之前有过手机和电脑一个能用一个不能用的情况。现在不太清楚，大概是我白天一天都上班吧。有一点也比较重要：机场稳定性和用户的所在地也有差异，区别是某个省或地区还会不会有“软封”和“硬封”，相关的可以自己查。iOS端不知道，因为我没有苹果设备。\n> \n> 我刚看见他们官网，有新消息了：西数以后将不再支持老版本Clash客户端的使用和更新了。。。。。\n\n不支持的是clash for Windows和clash x，这两都是上古元老了，早都没人用了，现在都是clash verge，还是一个鸟样",
+        "createdAt": "2026-07-08T14:19:27Z"
+      },
+      {
+        "author": "Mghaoge",
+        "text": "> > > 我之前有过手机和电脑一个能用的情况。现在不太清楚，大概是我白天一天都上班吧。有一点也比较重要：机场稳定性和用户的驻地也有差异，区别是某些省或地区不会有“软封”和“硬封”，相关的可以自己查。iOS端不知道，我有苹果设备。\n> > \n> > \n> > 我刚看到他们官网，有新消息了：西数以后将不再支持老板Clash客户端的使用，无敌了。。。。。\n> \n> 不支持老版软件没什么吧？更新软件应该不算什么问题，倒是都十多天了 还没给我退款！！淦。看来是不认账了。\n\n不是，他们协议上都写了本产品不支持退款。。。。。机场默认的规则，只有极少数你去问客服软磨硬泡没准行。干这行业是典型的灰色地带，一直如此，而且西数平心而论之前就已经算机场中性价比很高的一档了：二线扛把子。",
+        "createdAt": "2026-07-08T11:42:36Z"
+      },
+      {
+        "author": "zhangsr66-blip",
+        "text": "> > 我之前有过手机和电脑一个能用一个不能用的情况。现在不太清楚，大概是我白天一天都上班吧。有一点也比较重要：机场稳定性和用户的所在地也有差异，区别是某个省或地区还会不会有“软封”和“硬封”，相关的可以自己查。iOS端不知道，因为我没有苹果设备。\n> \n> 我刚看见他们官网，有新消息了：西数以后将不再支持老板Clash客户端的使用，无敌了。。。。。\n\n看了一下，是真的，不过更新了最新他们ios端的配置的教程，目前ios端也可用了。希望别跑路就行hhhh，跑了两条年付的quq",
+        "createdAt": "2026-07-08T08:56:18Z"
+      },
+      {
+        "author": "FlyingCream",
+        "text": "> > 我之前有过手机和电脑一个能用的情况。现在不太清楚，大概是我白天一天都上班吧。有一点也比较重要：机场稳定性和用户的驻地也有差异，区别是某些省或地区不会有“软封”和“硬封”，相关的可以自己查。iOS端不知道，我有苹果设备。\n> \n> 我刚看到他们官网，有新消息了：西数以后将不再支持老板Clash客户端的使用，无敌了。。。。。\n\n不支持老版软件没什么吧？更新软件应该不算什么问题，倒是都十多天了 还没给我退款！！淦。看来是不认账了。",
+        "createdAt": "2026-07-08T08:10:05Z"
+      },
+      {
+        "author": "Mghaoge",
+        "text": "> 我之前有过手机和电脑一个能用一个不能用的情况。现在不太清楚，大概是我白天一天都上班吧。有一点也比较重要：机场稳定性和用户的所在地也有差异，区别是某个省或地区还会不会有“软封”和“硬封”，相关的可以自己查。iOS端不知道，因为我没有苹果设备。\n\n我刚看见他们官网，有新消息了：西数以后将不再支持老版本Clash客户端的使用和更新了。。。。。",
+        "createdAt": "2026-07-08T08:06:08Z"
+      },
+      {
+        "author": "Mghaoge",
+        "text": "我之前有过手机和电脑一个能用一个不能用的情况。现在不太清楚，大概是我白天一天都上班吧。有一点也比较重要：机场稳定性和用户的所在地也有差异，区别是某个省或地区还会不会有“软封”和“硬封”，相关的可以自己查。iOS端不知道，因为我没有苹果设备。",
+        "createdAt": "2026-07-08T07:59:18Z"
+      },
+      {
+        "author": "zhangsr66-blip",
+        "text": "最近感觉真的崩的特别离谱，有没有小伙伴有下面这种情况：\n1. ios小火箭扫码或者手动添加订阅链接都失败，之前的也更新不了，显示获取订阅节点失败什么的。\n2.但是mac端用clash verge还是可以导入正常使用。\n发了官方工单也没有回复，最近体感特别差。",
+        "createdAt": "2026-07-08T07:16:10Z"
+      },
+      {
+        "author": "hireling-hub",
+        "text": "> 目前本人的移动连接西数这边暂时正常，今天一天的稳定性很可以。\n\n你用的时间不多，不然不可能一天稳定",
+        "createdAt": "2026-07-07T18:59:01Z"
+      },
+      {
+        "author": "hireling-hub",
+        "text": "> 我的是联通 到了下午就开始发疯了，夜里直接没法用了，持续快1个月了，联系工单 几天才回复，再回问一次直接强行关闭工单了..。。看样子是去求了\n\n我觉得跑路概率升至70%，因为它的官方频道也死了，近两个月已经没有发布任何通知和公告了",
+        "createdAt": "2026-07-07T18:57:39Z"
+      },
+      {
+        "author": "hireling-hub",
+        "text": "<img width=\"1516\" height=\"463\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/dbff3dbf-bcc9-4b3f-b46d-6eaaba70a402\" />\n它就像一个笑话",
+        "createdAt": "2026-07-07T18:55:44Z"
+      },
+      {
+        "author": "wang473208",
+        "text": "我的是联通 到了下午就开始发疯了，夜里直接没法用了，持续快1个月了，联系工单 几天才回复，再回问一次直接强行关闭工单了..。。看样子是去求了",
+        "createdAt": "2026-07-07T05:10:52Z"
+      },
+      {
+        "author": "Mghaoge",
+        "text": "目前本人的移动连接西数这边暂时正常，今天一天的稳定性很可以。",
+        "createdAt": "2026-07-05T14:10:41Z"
+      },
+      {
+        "author": "hireling-hub",
+        "text": "> 4月中转大规模拔线事件的影响还是很深远的….\n\n要么升级协议，要么全部玩完，但全部玩完的可能性很小，估计最近几个月即使技术更新，专线和中转价格也会集体上涨了，对于直连而言倒是一个好机会",
+        "createdAt": "2026-07-05T11:24:52Z"
+      },
+      {
+        "author": "jklsakg",
+        "text": "不知道是不是地区运营商ban入口，我这边使用就都正常\n\n> > 新来的，我也来说一下吧。这个WESTDATA机场我也用了挺长时间了，快一年了。他这个机场今年4月30号那天炸了，足足掉线五个小时。然后后来恢复了，我也一直用着他，还算挺稳定。然后昨天晚上开始我也是（我家的宽带和我的套餐都是联通的）：这个WESTDATA不停抽风，我都不知道到底是我还是他的问题。我有的时候WIFI路由器连着我的设备，上不了外网，结果我切换成4G流量模式，又能用了！有的时候电脑的某些节点炸了，结果我手机的Clash节点却是正常的。反反复复，我折腾了好几次，关了路由器再插上，还换了网络的DNS好几次，结果也没什么变化，还是老样子。PS：他现在为止暂时没有跑路迹象，我也刚才提交了一个工单，看他回不回吧。目前他官网也是正常的，但是确实还是在抽风的状态。\n> \n> 我感觉西数机场又有这些迹象了，这还不到一个月呢又开始不稳定了。目前电脑Clash端使用还算正常，手机端就又不行了（感觉应该又是节点被ip被ban了）。这次运营商的宽带换成移动的了，不过目前和联通使用起还没有什么区别。应该得再观察一下，花云的客服回答我说这个月中上旬应该会持续如此。。。。。",
+        "createdAt": "2026-07-05T02:00:17Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "4月中转大规模拔线事件的影响还是很深远的….",
+        "createdAt": "2026-07-05T01:42:30Z"
+      },
+      {
+        "author": "Mghaoge",
+        "text": "> 新来的，我也来说一下吧。这个WESTDATA机场我也用了挺长时间了，快一年了。他这个机场今年4月30号那天炸了，足足掉线五个小时。然后后来恢复了，我也一直用着他，还算挺稳定。然后昨天晚上开始我也是（我家的宽带和我的套餐都是联通的）：这个WESTDATA不停抽风，我都不知道到底是我还是他的问题。我有的时候WIFI路由器连着我的设备，上不了外网，结果我切换成4G流量模式，又能用了！有的时候电脑的某些节点炸了，结果我手机的Clash节点却是正常的。反反复复，我折腾了好几次，关了路由器再插上，还换了网络的DNS好几次，结果也没什么变化，还是老样子。PS：他现在为止暂时没有跑路迹象，我也刚才提交了一个工单，看他回不回吧。目前他官网也是正常的，但是确实还是在抽风的状态。\n\n我感觉西数机场又有这些迹象了，这还不到一个月呢又开始不稳定了。目前电脑Clash端使用还算正常，手机端就又不行了（感觉应该又是节点被ip被ban了）。这次运营商的宽带换成移动的了，不过目前和联通使用起还没有什么区别。应该得再观察一下，花云的客服回答我说这个月中上旬应该会持续如此。。。。。",
+        "createdAt": "2026-07-05T01:16:23Z"
+      },
+      {
+        "author": "hireling-hub",
+        "text": "> 我今天刚买的，一直订阅失败，退也退不了，还有救吗\n\n可以发工单申请退款，目前已经炸了一个月了，包括奶昔、花云、amy、ytoo、西数等在内的老牌专线、中转机场目前均处于不稳定状态，建议使用自建或直连机场/月付。",
+        "createdAt": "2026-07-04T15:43:47Z"
+      },
+      {
+        "author": "bryanjia222",
+        "text": "> 我今天刚买的，一直订阅失败，退也退不了，还有救吗\n\n这个机场我用了好几年了，之前几年也出现过这种大面积不稳定的情况，当时换成别的用了几个月换回来发现又能用了。有可能这次也是这种情况。机场确实挺好，跑了还是挺可惜的。",
+        "createdAt": "2026-07-04T15:33:20Z"
+      },
+      {
+        "author": "66dspan",
+        "text": "我今天刚买的，一直订阅失败，退也退不了，还有救吗",
+        "createdAt": "2026-07-04T15:09:06Z"
+      },
+      {
+        "author": "JINGQING233",
+        "text": "> > 用了4年了，虽然一直怕跑路一直是一个月一充，但真是好机场，相当稳定于是乎上个月提了工单，换了半年一跑，然后这个月马上就全部路完了，几乎没有稳定超过十分钟的节点……不知道是什么情况\n> \n> 我觉得这个家机场，感觉前景不太乐观，我工单也好几个小时没人理了。原来买机场就记得，千万要月付，不要年付，这个行当水很深的。而且没人会保证机场都是每年365天，24×7小时稳定的。咋说呢，且且珍惜吧，westdata这家机场一直都是二线的承载把子，价格实惠速度快还稳定：但也每个时期被恶意攻击然后节点爆炸。一定要留一个备用的，万一。\n\n你才几个小时，我六月份提交四五天也没人理，没办法只能买别家的机场红杏云，也是特别\n\n> 不知道现在这家机场正常了没有？这都两周时间了。。。。\n\n我今天又炸了，最近一个月内炸了两次了！",
+        "createdAt": "2026-07-03T13:10:29Z"
+      },
+      {
+        "author": "hireling-hub",
+        "text": "> 不知道现在这家机场正常了不？这都两个星期时间了。。。。",
+        "createdAt": "2026-06-30T06:35:21Z"
+      },
+      {
+        "author": "Mghaoge",
+        "text": "不知道现在这家机场正常了不？这都两个星期时间了。。。。",
+        "createdAt": "2026-06-29T10:24:44Z"
+      },
+      {
+        "author": "hireling-hub",
+        "text": "> 踩坑花云；转身又踩坑这个；工单联系已经让我申请退款了。退款话术和花云一模一样的模板 一字不差 网络也一模一样的差。 比花云好一点的是这个用延迟180的德国节点可以勉强不频繁掉线；花云是全掉没一个能用。\n\n花云和西部是一个东西，一个炸了，另一个肯定炸，但花云至少技术客服还在，西部是完全死了",
+        "createdAt": "2026-06-26T12:57:05Z"
+      },
+      {
+        "author": "hireling-hub",
+        "text": "<img width=\"850\" height=\"264\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/18a8c7e3-4e1b-4893-be4d-9d02884f2bf2\" />我也去申请退款了，但是要提供真实信息，机场退款都这样？",
+        "createdAt": "2026-06-26T12:56:05Z"
+      },
+      {
+        "author": "FlyingCream",
+        "text": "踩坑花云；转身又踩坑这个；工单联系已经让我申请退款了。退款话术和花云一模一样的模板 一字不差 网络也一模一样的差。 比花云好一点的是这个用延迟180的德国节点可以勉强不频繁掉线；花云是全掉没一个能用。",
+        "createdAt": "2026-06-26T02:37:24Z"
+      },
+      {
+        "author": "hireling-hub",
+        "text": "<img width=\"1122\" height=\"668\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/9bc5c1f1-cb32-404b-bc06-7a2cc9b6d6b9\" />哈哈哈哈哈哈哈哈哈哈哈哈哈哈",
+        "createdAt": "2026-06-23T14:24:47Z"
+      },
+      {
+        "author": "Mghaoge",
+        "text": "> 今天好像依然抽风严重\n\n我这边倒是一到晚上就开始卡的不行（延迟高的离谱），速度很慢很慢，我估摸是水管变小了，也不稳定了。",
+        "createdAt": "2026-06-22T09:15:24Z"
+      },
+      {
+        "author": "bryanjia222",
+        "text": "今天好像依然抽风严重",
+        "createdAt": "2026-06-22T08:28:14Z"
+      },
+      {
+        "author": "hireling-hub",
+        "text": "<img width=\"882\" height=\"521\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/92d01bbb-ef19-49ae-a43b-a32ecde555be\" />气笑了",
+        "createdAt": "2026-06-17T07:06:51Z"
+      },
+      {
+        "author": "Mghaoge",
+        "text": "> 现在好像还可以 不过好像还没回到最好状态 四月份拉闸了一次 一直用着还算稳定 主要是便宜性价比很高 不过用他家discord一直断连，其他家就这没问题\n\n网络状态貌似是恢复了，但是他家的工单已经毫无用处了，根本没人回复：本来就不多的沟通渠道也没了。",
+        "createdAt": "2026-06-17T06:17:36Z"
+      },
+      {
+        "author": "aon1ma",
+        "text": "现在好像还可以 不过好像还没回到最好状态 四月份拉闸了一次 一直用着还算稳定 主要是便宜性价比很高 不过用他家discord一直断连，其他家就这没问题",
+        "createdAt": "2026-06-17T05:25:33Z"
+      },
+      {
+        "author": "hireling-hub",
+        "text": "> > 我又回来了，貌似今天westdata的抽风好多了，节点也稳定了不少，似乎他们还在”坚守岗位“？反正我再用几天看看吧，后续有待观察。\n> \n> 老哥有推荐机场吗？老机场快不行了\n\n月付、观望，熬过去，老机场就依旧坚挺，熬不过去，机场圈大洗牌，会有更好的选择的",
+        "createdAt": "2026-06-16T17:22:50Z"
+      },
+      {
+        "author": "hireling-hub",
+        "text": "大晚上的都tm睡了，还抽风，抽上瘾了，一直都是对西部数据的好评，便宜、线路稳定，性价比高，现在真不知道说啥了,今天登上官网发现工单没有任何回复被悄悄关了，牛",
+        "createdAt": "2026-06-16T17:21:34Z"
+      },
+      {
+        "author": "646465465",
+        "text": "> 我又回来了，貌似今天westdata的抽风好多了，节点也稳定了不少，似乎他们还在”坚守岗位“？反正我再用几天看看吧，后续有待观察。\n\n老哥有推荐机场吗？老机场快不行了",
+        "createdAt": "2026-06-16T17:07:00Z"
+      },
+      {
+        "author": "hireling-hub",
+        "text": "> 请大家理性讨论，少扯淡。\n\n没错，发个这个给我弄懵逼了，跑这刷存在感来了",
+        "createdAt": "2026-06-16T13:10:05Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "请大家理性讨论，少扯淡。",
+        "createdAt": "2026-06-16T12:54:31Z"
+      },
+      {
+        "author": "hireling-hub",
+        "text": "> 我又回来了，貌似今天westdata的抽风好多了，节点也稳定了不少，似乎他们还在”坚守岗位“？反正我再用几天看看吧，后续有待观察。\n\n并非稳定，依旧在抽风",
+        "createdAt": "2026-06-16T07:37:49Z"
+      },
+      {
+        "author": "Mghaoge",
+        "text": "我又回来了，貌似今天westdata的抽风好多了，节点也稳定了不少，似乎他们还在”坚守岗位“？反正我再用几天看看吧，后续有待观察。",
+        "createdAt": "2026-06-16T05:10:04Z"
+      },
+      {
+        "author": "Mghaoge",
+        "text": "+1，我现在情况也是一模一样（一样的运营商一样的路由WiFi），有的时候手机能用电脑不能用，然后过了一会儿设备状况又反过来了。",
+        "createdAt": "2026-06-16T02:27:59Z"
+      },
+      {
+        "author": "jklsakg",
+        "text": "+1，感觉是机场的问题，我手机和电脑可用节点不一样，但连接的是同一个路由",
+        "createdAt": "2026-06-16T00:15:55Z"
+      },
+      {
+        "author": "harusol",
+        "text": "+1",
+        "createdAt": "2026-06-15T15:09:59Z"
+      },
+      {
+        "author": "Mghaoge",
+        "text": "> > 新来的，我也来说一下吧。这个WESTDATA机场我也用了挺长时间了，快一年了。他这个机场今年4月30号那天炸了，足足掉线五个小时。然后后来恢复了，我也一直用着他，还算挺稳定。然后昨天晚上开始我也是（我家的宽带和我的套餐都是联通的）：这个WESTDATA不停抽风，我都不知道到底是我还是他的问题。我有的时候WIFI路由器连着我的设备，上不了外网，结果我切换成4G流量模式，又能用了！有的时候电脑的某些节点炸了，结果我手机的Clash节点却是正常的。反反复复，我折腾了好几次，关了路由器再插上，还换了网络的DNS好几次，结果也没什么变化，还是老样子。PS：他现在为止暂时没有跑路迹象，我也刚才提交了一个工单，看他回不回吧。目前他官网也是正常的，但是确实还是在抽风的状态。\n> \n> 你这种有点像是ip被ban了，路由器的WiFi提供的ip被运营商检测到异常流量，从而导致节点无法连接，一般来说重启路由会解决，但是治标不治本，一段时间后被检测到还是会ban，要么只能自己上高防，但那不是买机场的初衷，机场应该有自己的ip更换机制，被ban后节点自动换ip才是正道理\n\n唉，现在想找一个稳定的机场上个外网越来越复杂困难了。主要也是大环境越来越差了（最近几年就没有好消息过，全是坏消息）。虽然我也想过哪怕再买一个小贵些的，但是实际上如果真的“大波动”来袭，实际上机场不分贫富都会或多或少的受到影响。",
+        "createdAt": "2026-06-15T13:32:11Z"
+      },
+      {
+        "author": "Mghaoge",
+        "text": "> 补充：印象中好像西部和花云的入口似乎是同一家？花云官方已经公布找到问题，并在三个工作日陆续恢复，不知道西部怎么样了，官方在5月份发布了一项问题排查的公告并解决后很久没有消息了\n\n机场一般都是集中买资源吧，毕竟国内的接入口其实就那么几个。花云我还真用过一年呢，但都是2023断断续续，然后2024长期月付。从去年初到现在我已经不用花云了，他家咋说呢，机场实力是有的但真的太贵了（比westdata贵了整整一倍）。",
+        "createdAt": "2026-06-15T13:27:27Z"
+      },
+      {
+        "author": "Mghaoge",
+        "text": "> 用了4年了，虽然一直怕跑路一直是一个月一充，但真是好机场，相当稳定 于是乎上个月提了工单，换成了半年一充，然后这个月马上就跑路全部了，几乎没有稳定超过十分钟的节点……不知道是什么情况\n\n我觉得这家机场，感觉前景不是很乐观，我那个工单也好几个小时没人理了。反正买机场就记住，千万要月付，不要年付，这个行当水很深的。并且没人会保证机场都是每年365天，24×7小时稳定的。咋说呢，且用且珍惜吧，westdata这家机场一直都是二线的扛把子，价格实惠速度快还稳定：但也每隔一段时间被恶意攻击然后节点爆炸。一定要留一个备用的，以防万一。",
+        "createdAt": "2026-06-15T13:19:03Z"
+      },
+      {
+        "author": "hireling-hub",
+        "text": "> 新来的，我也来说一下吧。这个WESTDATA机场我也用了挺长时间了，快一年了。他这个机场今年4月30号那天炸了，足足掉线五个小时。然后后来恢复了，我也一直用着他，还算挺稳定。然后昨天晚上开始我也是（我家的宽带和我的套餐都是联通的）：这个WESTDATA不停抽风，我都不知道到底是我还是他的问题。我有的时候WIFI路由器连着我的设备，上不了外网，结果我切换成4G流量模式，又能用了！有的时候电脑的某些节点炸了，结果我手机的Clash节点却是正常的。反反复复，我折腾了好几次，关了路由器再插上，还换了网络的DNS好几次，结果也没什么变化，还是老样子。PS：他现在为止暂时没有跑路迹象，我也刚才提交了一个工单，看他回不回吧。目前他官网也是正常的，但是确实还是在抽风的状态。\n\n你这种有点像是ip被ban了，路由器的WiFi提供的ip被运营商检测到异常流量，从而导致节点无法连接，一般来说重启路由会解决，但是治标不治本，一段时间后被检测到还是会ban，要么只能自己上高防，但那不是买机场的初衷，机场应该有自己的ip更换机制，被ban后节点自动换ip才是正道理",
+        "createdAt": "2026-06-15T12:24:14Z"
+      },
+      {
+        "author": "hireling-hub",
+        "text": "补充：印象中好像西部和花云的入口似乎是同一家？花云官方已经公布找到问题，并在三个工作日陆续恢复，不知道西部怎么样了，官方在5月份发布了一项问题排查的公告并解决后很久没有消息了",
+        "createdAt": "2026-06-15T12:16:55Z"
+      },
+      {
+        "author": "theveryfirstking",
+        "text": "用了4年了，虽然一直怕跑路一直是一个月一充，但真是好机场，相当稳定\n于是乎上个月提了工单，换成了半年一充，然后这个月马上就有跑路迹象了，几乎没有稳定超过十分钟的节点...不知道是什么情况",
+        "createdAt": "2026-06-15T11:54:10Z"
+      }
+    ]
+  },
+  {
     "id": 249,
     "issueNumber": 249,
     "source": "upstream",
@@ -8696,525 +9238,6 @@
         "author": "Cintser",
         "text": "靠北，我买了两三次月费感觉问题不大才买的年费，结果才俩月就崩了",
         "createdAt": "2026-12-12T16:37:27Z"
-      }
-    ]
-  },
-  {
-    "id": 261,
-    "issueNumber": 261,
-    "source": "upstream",
-    "repository": "limbopro/Paolujichang",
-    "title": "[机场跑路/预警] 西部数据WESTDATA",
-    "state": "OPEN",
-    "url": "https://github.com/limbopro/Paolujichang/issues/261",
-    "createdAt": "2026-06-14T10:57:08Z",
-    "updatedAt": "2026-12-16T09:06:44Z",
-    "riskLevel": "high",
-    "labels": [],
-    "summary": "【机场】西部数据WESTDATA · 【现状】经常节点超时，断连，稳定性堪忧 · 【不可用】自购买起，4天内，节点时不时断连、超时天 · 【补充】怀疑节点有可能出问题了，不过由于我家只有电信网络，电信一直对代理不太友好，所以还是希望这么好的机场不要出问题，然后就是该机场客服怀疑跑路？都没有人运营和解决问题了",
-    "body": "**机场名称**：  西部数据WESTDATA\n**机场网址**：  https://wd-gold.net\n**已使用时长**：3年\n**近期续费套餐时长**：6月11日刚刚续费一个月\n**机场此前使用体验：**   速度、体验、稳定性均不错，偶有炸节点的情况\n**机场当前使用体验**：  经常节点超时，断连，稳定性堪忧\n**机场当前能否与机场方取的联系**：否，当天购买发现节点不正常，即发出工单，2天没回，13号继续追加工单，直到今天依旧没有任何回复\n**近期不可用情况起止时间**：  每天不定时节点爆炸、超时\n**1周内的不可用天数**：  自购买起，4天内，节点时不时断连、超时\n**所使用的运营商**：  电信\n**所使用的客户端**：   clash verge\n**其他细节补充**：  怀疑节点有可能出问题了，不过由于我家只有电信网络，电信一直对代理不太友好，所以还是希望这么好的机场不要出问题，然后就是该机场客服怀疑跑路？都没有人运营和解决问题了",
-    "commentCount": 100,
-    "reactionCount": 3,
-    "latestComments": [
-      {
-        "author": "CHN-CYC",
-        "text": "这两天也有问题, 真麻烦.",
-        "createdAt": "2026-12-16T08:46:07Z"
-      },
-      {
-        "author": "weiliangrongm",
-        "text": "<img width=\"1440\" height=\"3168\" alt=\"Screenshot_2026-12-15-19-27-26-48_a252b927494330cdc2c8ba3b3f952e5e\" src=\"https://github.com/user-attachments/assets/328e9d31-bb86-4312-8104-0bd1f3877377\" />",
-        "createdAt": "2026-12-15T11:27:40Z"
-      },
-      {
-        "author": "weiliangrongm",
-        "text": "12.15 7.26pm 官网https://wd-gold.net/持续性timed out 522",
-        "createdAt": "2026-12-15T11:26:24Z"
-      },
-      {
-        "author": "kingball2333",
-        "text": "所以还有什么其他机场推荐吗xdm",
-        "createdAt": "2026-11-25T08:00:39Z"
-      },
-      {
-        "author": "wang473208",
-        "text": "我早就换了，放弃幻想\n\nDayDream ***@***.***>于2026年11月17日 周二17:22写道：\n\n> *ClockCake* left a comment (limbopro/Paolujichang#261)\n> <https://github.com/limbopro/Paolujichang/issues/261#issuecomment-6943950012>\n>\n> 很垃圾的机场，谁买谁上当，80%\n> 的用户全部被分到海外透传，也就是你如果访问香港，得先绕日本一圈，亚太延迟在200ms以上，一炸炸一天，有问题就捂嘴，官网标的什么IPLC全扯淡\n>\n> —\n> Reply to this email directly, view it on GitHub\n> <https://github.com/limbopro/Paolujichang/issues/261?email_source=notifications&email_token=BMMPJCUFO6ZFI7CTUJ65BT35ZQKEZA5CNFSNUABFM5UWIORPF5TWS5BNNB2WEL2JONZXKZKDN5WW2ZLOOQXTMOJUGM4TKMBQGEZKM4TFMFZW63VHMNXW23LFNZ2KKZLWMVXHJLDGN5XXIZLSL5RWY2LDNM#issuecomment-6943950012>,\n> or unsubscribe\n> <https://github.com/notifications/unsubscribe-auth/BMMPJCR24O6CNQNNCU45GY35ZQKEZAVCNFSNUABFKJSXA33TNF2G64TZHMZTCOBSHAZTIMBQHNEXG43VMU5TINRVHA4DGOBXGE3KC5QC>\n> .\n> Triage notifications, keep track of coding agent tasks and review pull\n> requests on the go with GitHub Mobile for iOS\n> <https://github.com/notifications/mobile/ios/BMMPJCTWFB7VDHHBWEQGJIL5ZQKEZA5CNFSNUABFM5UWIORPF5TWS5BNNB2WEL2JONZXKZKDN5WW2ZLOOQXTMOJUGM4TKMBQGEZKM4TFMFZW63VHMNXW23LFNZ2KKZLWMVXHJKTGN5XXIZLSL5UW64Y>\n> and Android\n> <https://github.com/notifications/mobile/android/BMMPJCVBDWNMCEC4YYWVTVT5ZQKEZA5CNFSNUABFM5UWIORPF5TWS5BNNB2WEL2JONZXKZKDN5WW2ZLOOQXTMOJUGM4TKMBQGEZKM4TFMFZW63VHMNXW23LFNZ2KKZLWMVXHJLTGN5XXIZLSL5QW4ZDSN5UWI>.\n> Download it today!\n> You are receiving this because you commented.Message ID:\n> ***@***.***>\n>",
-        "createdAt": "2026-11-17T09:25:37Z"
-      },
-      {
-        "author": "ClockCake",
-        "text": "最新情报:  很垃圾的机场，谁买谁上当，官网标注的是BGP 和IPLC，80% 的用户全部被分到海外透传，也就是你如果访问香港，得先绕日本一圈，亚太延迟在200ms以上，一炸炸一天，有问题就捂嘴，想要用中转，必须得用他们的那套托管配置，不给用户自定义规则.",
-        "createdAt": "2026-11-17T09:21:49Z"
-      },
-      {
-        "author": "CHN-CYC",
-        "text": "> 最新查到的数据，西部数据的官网域名已续费至27年4月，也就是说明年4月之前跑路概率不大，且最近一个月使用非常好，故撤销此跑路预警\n> \n> <img alt=\"image\" width=\"823\" height=\"270\" src=\"https://private-user-images.githubusercontent.com/106483452/706172663-35117efc-e6eb-432d-949a-d76dea8837c6.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTQ2NTU1MDUsIm5iZiI6MTc5NDY1NTIwNSwicGF0aCI6Ii8xMDY0ODM0NTIvNzA2MTcyNjYzLTM1MTE3ZWZjLWU2ZWItNDMyZC05NDlhLWQ3NmRlYTg4MzdjNi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMTE0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTExNFQxMTIwMDVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1hMjM5NWY5ZDk1MjU5NTY4OGZmZjUyNDVhZGM3MTgyYmQxZTVjYmEyZGJiNDg5MGNmMmM3ZDU1NTZmNGI5YzRmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.HNVgWy7u_kTu7ZYp2GjS9pYRA2ETyla2xWbgtpCR05U\">\n\n最近用的确实还不错",
-        "createdAt": "2026-11-14T11:20:30Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "@hireling-hub 建议: 购买任何机场尽量**保持月付，季付最多**，随用随付，用着不烧心。具体视个人日常使用体验和风险承受能力而定。另，外部风险不可控，一如今年4月起全网中转拔线，被恶意ddos等等，购买长时套餐前务必考虑潜在风险。",
-        "createdAt": "2026-11-14T11:00:50Z"
-      },
-      {
-        "author": "hireling-hub",
-        "text": "最新查到的数据，西部数据的官网域名已续费至27年4月，也就是说明年4月之前跑路概率不大，且最近一个月使用非常好，故撤销此跑路预警\n\n<img width=\"823\" height=\"270\" alt=\"image\" src=\"https://github.com/user-attachments/assets/35117efc-e6eb-432d-949a-d76dea8837c6\" />",
-        "createdAt": "2026-11-14T09:41:05Z"
-      },
-      {
-        "author": "WANSIJK",
-        "text": "@WANSIJK  最终直接退款了，不懂为啥，\n\n<img width=\"604\" height=\"169\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/88a4a57b-78b9-4e5f-aa5a-d19c623e817d\" />",
-        "createdAt": "2026-09-10T06:56:08Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "> 我的服务直接没了？！ 啥情况啊，工单还没回复\n> \n> <img alt=\"Image\" width=\"940\" height=\"333\" src=\"https://private-user-images.githubusercontent.com/223238652/649164958-c9a5cc09-60ba-486d-aa75-a47d1ead6767.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODkwMTI0ODUsIm5iZiI6MTc4OTAxMjE4NSwicGF0aCI6Ii8yMjMyMzg2NTIvNjQ5MTY0OTU4LWM5YTVjYzA5LTYwYmEtNDg2ZC1hYTc1LWE0N2QxZWFkNjc2Ny5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwOTEwJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDkxMFQwMzQ5NDVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iOTIwZGM3ZDFmMWMxMzdjY2QzMmNkMjMxMzE5Y2YyODExN2JiYjZkMGYzNmE1OWE2Y2UzMzFiM2Q5NThiNzRlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.Z9CMxsR65uQqZc7B3CdW4-rAwdxps31qIDD04XHIcDI\">\n\n等等工单回复。或把工单内容写写清楚，这样后台人员处理起来会快一点。",
-        "createdAt": "2026-09-10T03:51:25Z"
-      },
-      {
-        "author": "WANSIJK",
-        "text": "我的服务直接没了？！  啥情况啊，工单还没回复\n\n<img width=\"940\" height=\"333\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/c9a5cc09-60ba-486d-aa75-a47d1ead6767\" />",
-        "createdAt": "2026-09-10T03:45:05Z"
-      },
-      {
-        "author": "Mghaoge",
-        "text": "> 回来诈尸一下：更新，黑龙江联通，主力使用场景是手机和电脑。从昨天开始，WESTDATA晚上的速度又不行了，Ping值非常高，网速明显卡顿。\n\n测了一下，我这里只有日本节点特别卡，应该是我之前一直用的是日本线路导致流量数据太多了？",
-        "createdAt": "2026-09-09T11:35:44Z"
-      },
-      {
-        "author": "Mghaoge",
-        "text": "回来诈尸一下：更新，黑龙江联通，主力使用场景是手机和电脑。从昨天开始，WESTDATA晚上的速度又不行了，Ping值非常高，网速明显卡顿。",
-        "createdAt": "2026-09-09T11:10:57Z"
-      },
-      {
-        "author": "monkeydzw",
-        "text": "额。。。",
-        "createdAt": "2026-08-31T07:13:00Z"
-      },
-      {
-        "author": "Mghaoge",
-        "text": "> > <img alt=\"Image\" width=\"1030\" height=\"393\" src=\"https://private-user-images.githubusercontent.com/82012173/643309086-a85065e5-bdd9-421d-8c25-add63e778747.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODgxNDMyNzYsIm5iZiI6MTc4ODE0Mjk3NiwicGF0aCI6Ii84MjAxMjE3My82NDMzMDkwODYtYTg1MDY1ZTUtYmRkOS00MjFkLThjMjUtYWRkNjNlNzc4NzQ3LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MzElMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODMxVDAyMjI1NlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTZkZmQxZDY3MTAxOWVkMDY1MjgzNmFhNTA0MzY1Yzk3NDE1MDdjNWNkZDA2N2ZlZDA2MTYwMTM1M2E3ZjFlNjQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.SBmUM1AmzakPvCpYpbEWylWd2svu9aJw8g0jOCHEpbs\"> 一直用着来着，你们都啥地方的，西安电信还好，就是telegram明显感觉加载慢了，其他的感觉还行，我都想升级套餐来着\n> \n> 俺在广东，估计这边人又多，限制也多，西部数据的算是这几个月来用得比较稳定的了，其他家都是动不动全面炸💢\n\n黑龙江联通，一直没啥大问题，还挺稳定的。我现在也是两个机场付费，也一直都好使。",
-        "createdAt": "2026-08-31T03:07:33Z"
-      },
-      {
-        "author": "woobhurk",
-        "text": "> <img alt=\"Image\" width=\"1030\" height=\"393\" src=\"https://private-user-images.githubusercontent.com/82012173/643309086-a85065e5-bdd9-421d-8c25-add63e778747.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODgxNDMyNzYsIm5iZiI6MTc4ODE0Mjk3NiwicGF0aCI6Ii84MjAxMjE3My82NDMzMDkwODYtYTg1MDY1ZTUtYmRkOS00MjFkLThjMjUtYWRkNjNlNzc4NzQ3LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MzElMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODMxVDAyMjI1NlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTZkZmQxZDY3MTAxOWVkMDY1MjgzNmFhNTA0MzY1Yzk3NDE1MDdjNWNkZDA2N2ZlZDA2MTYwMTM1M2E3ZjFlNjQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.SBmUM1AmzakPvCpYpbEWylWd2svu9aJw8g0jOCHEpbs\"> 一直用着来着，你们都啥地方的，西安电信还好，就是telegram明显感觉加载慢了，其他的感觉还行，我都想升级套餐来着\n\n俺在广东，估计这边人又多，限制也多，西部数据的算是这几个月来用得比较稳定的了，其他家都是动不动全面炸💢",
-        "createdAt": "2026-08-31T02:24:44Z"
-      },
-      {
-        "author": "monkeydzw",
-        "text": "<img width=\"1030\" height=\"393\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/a85065e5-bdd9-421d-8c25-add63e778747\" />\n一直用着来着，你们都啥地方的，西安电信还好，就是telegram明显感觉加载慢了，其他的感觉还行，我都想升级套餐来着",
-        "createdAt": "2026-08-31T02:22:19Z"
-      },
-      {
-        "author": "woobhurk",
-        "text": "> > 反馈：这几天晚上速度都奇慢，下载速度基本不超过 1MB/s，看 YouTube 都卡到自动切成 180p 清晰度了\n> \n> 机场稳定性和用户的所在地也有差异，区别是某个省或地区还会不会有“软封”和“硬封”。同样，三大运营商、用户的手机系统（安卓或iOS）甚至路由器设备对机场的网络速度都或多或少有影响。对于某家机场，好不好用个人主观性其实太强了：没人能保证机场24×7小时一直稳定快速水管不变小。。。。。PS：除非尝试一下直连，最近几个月直连机场搜索量不是又火起来了吗。\n\n晚上就只能换直连机场了，现在就是两个机场换着来用😞",
-        "createdAt": "2026-08-31T01:56:36Z"
-      },
-      {
-        "author": "Mghaoge",
-        "text": "> 反馈：这几天晚上速度都奇慢，下载速度基本不超过 1MB/s，看 YouTube 都卡到自动切成 180p 清晰度了\n\n机场稳定性和用户的所在地也有差异，区别是某个省或地区还会不会有“软封”和“硬封”。同样，三大运营商、用户的手机系统（安卓或iOS）甚至路由器设备对机场的网络速度都或多或少有影响。对于某家机场，好不好用个人主观性其实太强了：没人能保证机场24×7小时一直稳定快速水管不变小。。。。。PS：除非尝试一下直连，最近几个月直连机场搜索量不是又火起来了吗。",
-        "createdAt": "2026-08-29T14:40:38Z"
-      },
-      {
-        "author": "woobhurk",
-        "text": "反馈：这几天晚上速度都奇慢，下载速度基本不超过 1MB/s，看 YouTube 都卡到自动切成 180p 清晰度了",
-        "createdAt": "2026-08-29T14:10:18Z"
-      },
-      {
-        "author": "jiuqianyuan",
-        "text": "> > 跑路了吗，都上不去了，客服也没人\n> \n> 有公告吗？机场方面怎么说？\n\n中转变直连了，搞得办公网络上不去，客服没人回",
-        "createdAt": "2026-08-21T16:00:35Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "> 跑路了吗，都上不去了，客服也没人\n\n有公告吗？机场方面怎么说？",
-        "createdAt": "2026-08-21T11:06:52Z"
-      },
-      {
-        "author": "jiuqianyuan",
-        "text": "跑路了吗，都上不去了，客服也没人",
-        "createdAt": "2026-08-21T10:39:11Z"
-      },
-      {
-        "author": "woobhurk",
-        "text": "<img width=\"700\" height=\"384\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/5e2a75c5-6062-4011-a457-95d99af2b5dd\" />\n\n\n节点很脏很脏……从未用过风险这么高的",
-        "createdAt": "2026-08-14T08:13:57Z"
-      },
-      {
-        "author": "Cryton-Satanion",
-        "text": "> 我已经放弃了，换机场了，现在太烂了\n> \n> Cryton-Satanion ***@***.***>于2026年8月12日 周三22:38写道：\n> […](#)\n还好就一个月了，昨天下午刚好晚上又抽风，快一个半月了，就是被ddos也没这么个搞法的",
-        "createdAt": "2026-08-13T07:20:29Z"
-      },
-      {
-        "author": "boleyn",
-        "text": "又凉了吗？",
-        "createdAt": "2026-08-13T01:54:05Z"
-      },
-      {
-        "author": "wang473208",
-        "text": "我已经放弃了，换机场了，现在太烂了\n\nCryton-Satanion ***@***.***>于2026年8月12日 周三22:38写道：\n\n> *Cryton-Satanion* left a comment (limbopro/Paolujichang#261)\n> <https://github.com/limbopro/Paolujichang/issues/261#issuecomment-5268294908>\n>\n> 这机场最近几天延迟快赶上6块钱直连了，不如赔钱的真的是头一次见\n>\n> —\n> Reply to this email directly, view it on GitHub\n> <https://github.com/limbopro/Paolujichang/issues/261?email_source=notifications&email_token=BMMPJCVW625GFJPNYNVE5KL5JR6OPA5CNFSNUABFM5UWIORPF5TWS5BNNB2WEL2JONZXKZKDN5WW2ZLOOQXTKMRWHAZDSNBZGA4KM4TFMFZW63VHMNXW23LFNZ2KKZLWMVXHJLDGN5XXIZLSL5RWY2LDNM#issuecomment-5268294908>,\n> or unsubscribe\n> <https://github.com/notifications/unsubscribe-auth/BMMPJCQBET4FXYQ5CM55YT35JR6OPAVCNFSNUABFKJSXA33TNF2G64TZHMZTCOBSHAZTIMBQHNEXG43VMU5TINRVHA4DGOBXGE3KC5QC>\n> .\n> Triage notifications, keep track of coding agent tasks and review pull\n> requests on the go with GitHub Mobile for iOS\n> <https://github.com/notifications/mobile/ios/BMMPJCRZQZRZBP5XE3OO4TL5JR6OPA5CNFSNUABFM5UWIORPF5TWS5BNNB2WEL2JONZXKZKDN5WW2ZLOOQXTKMRWHAZDSNBZGA4KM4TFMFZW63VHMNXW23LFNZ2KKZLWMVXHJKTGN5XXIZLSL5UW64Y>\n> and Android\n> <https://github.com/notifications/mobile/android/BMMPJCSEID5CD6ZTIDGUVFT5JR6OPA5CNFSNUABFM5UWIORPF5TWS5BNNB2WEL2JONZXKZKDN5WW2ZLOOQXTKMRWHAZDSNBZGA4KM4TFMFZW63VHMNXW23LFNZ2KKZLWMVXHJLTGN5XXIZLSL5QW4ZDSN5UWI>.\n> Download it today!\n> You are receiving this because you commented.Message ID:\n> ***@***.***>\n>",
-        "createdAt": "2026-08-13T01:07:48Z"
-      },
-      {
-        "author": "Cryton-Satanion",
-        "text": "这机场最近几天延迟快赶上6块钱直连了，不如赔钱的真的是头一次见",
-        "createdAt": "2026-08-12T14:38:06Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "> 牛逼大发了，现在这家机场倒是不再抽风了。。。。。但是给我谷歌浏览器干出：“我们的系统检测到您的计算机网络中存在异常流量。此网页用于确认这些请求是由您而不是自动程序发出的。”这个提示来了，我现在搜索啥都特么有这个页面，傻逼死了。\n\n可能是节点太脏了",
-        "createdAt": "2026-08-09T09:58:19Z"
-      },
-      {
-        "author": "Mghaoge",
-        "text": "牛逼大发了，现在这家机场倒是不再抽风了。。。。。但是给我谷歌浏览器干出：“我们的系统检测到您的计算机网络中存在异常流量。此网页用于确认这些请求是由您而不是自动程序发出的。”这个提示来了，我现在搜索啥都特么有这个页面，傻逼死了。",
-        "createdAt": "2026-08-09T09:24:41Z"
-      },
-      {
-        "author": "jklsakg",
-        "text": "> 还支持v2rayN和v2rayNG吗\n\n不支持了",
-        "createdAt": "2026-08-08T08:27:24Z"
-      },
-      {
-        "author": "jiuqianyuan",
-        "text": "还支持v2rayN和v2rayNG吗",
-        "createdAt": "2026-08-08T08:05:47Z"
-      },
-      {
-        "author": "enkyad",
-        "text": "> > 我又回来了，貌似今天westdata的抽风好多了，节点也稳定了不少，似乎他们还在”坚守岗位“？反正我再用几天看看吧，后续有待观察。\n> \n> 并非稳定，依旧在抽风\n刚更新完客户端，确实是协议改了，如果是quanx,原来的原生api变成了现成的配置文件，还是挺稳了，小猫跟火箭都没问题",
-        "createdAt": "2026-07-24T17:45:34Z"
-      },
-      {
-        "author": "jklsakg",
-        "text": "今天也持续抽风，并且他家公告还说不再支持v2ray的客户端，因为v2ray使用的Xray内核不再支持跳过证书方式连接，这种方式有中间人攻击的风险",
-        "createdAt": "2026-07-24T15:01:46Z"
-      },
-      {
-        "author": "Mghaoge",
-        "text": "好吧，西数今天从今天又开始抽风了，断断续续的超时无法连接，这换了新客户端和订阅还是这样。",
-        "createdAt": "2026-07-24T04:59:50Z"
-      },
-      {
-        "author": "hireling-hub",
-        "text": "一句话，不如6块钱的直连",
-        "createdAt": "2026-07-16T16:25:03Z"
-      },
-      {
-        "author": "Mghaoge",
-        "text": "> 到底跑路没，有没有兄弟给个准话的，现在稳定吗还能不能用，带订阅的真不好找了吧\n\n没跑路这是确定的，但网速咋说呢我用的还行，反正一个月20块钱200GB，对我来说够用了。稳定性：最近几天，我的使用情况没有大规模崩溃的记录。",
-        "createdAt": "2026-07-16T11:48:44Z"
-      },
-      {
-        "author": "givens15q1sc4-ship-it",
-        "text": "> 我最近连续买了几个机场，发现基本上没有正常的，只要带订阅链接的基本上都不太稳定，西部在这几个里面算好点的了，白天基本正常，就是到了晚上开始犯病，别的机场更惨。估计是4月份拔线导致的，现在能稳定的都取消了订阅链接，用独立客户端龟缩起来了。\n\n现在稳定吗",
-        "createdAt": "2026-07-16T08:10:05Z"
-      },
-      {
-        "author": "givens15q1sc4-ship-it",
-        "text": "到底跑路没，有没有兄弟给个准话的，现在稳定吗还能不能用，带订阅的真不好找了吧",
-        "createdAt": "2026-07-16T08:09:13Z"
-      },
-      {
-        "author": "Mghaoge",
-        "text": "> 我最近连续买了几个机场，发现基本上没有正常的，只要带订阅链接的基本上都不太稳定，西部在这几个里面算好点的了，白天基本正常，就是到了晚上开始犯病，别的机场更惨。估计是4月份拔线导致的，现在能稳定的都取消了订阅链接，用独立客户端龟缩起来了。\n\n有些机场自家的客户端太难用，用Clash好处就在于切换简单使用方便。订阅制客户端已经很简单了，甚至比那些所谓的自家客户端都优秀了：反正不支持Clash订阅的机场我是不会买的。PS：机场稳定性和用户的所在地、使用的运营商这些都有差异，区别是某个省或地区还会不会有附加“软封”。",
-        "createdAt": "2026-07-15T04:07:21Z"
-      },
-      {
-        "author": "wang473208",
-        "text": "我最近连续买了几个机场，发现基本上没有正常的，只要带订阅链接的基本上都不太稳定，西部在这几个里面算好点的了，白天基本正常，就是到了晚上开始犯病，别的机场更惨。估计是4月份拔线导致的，现在能稳定的都取消了订阅链接，用独立客户端龟缩起来了。",
-        "createdAt": "2026-07-15T02:48:05Z"
-      },
-      {
-        "author": "diaodiaodema",
-        "text": "> > > > 刚续费1年，显示服务已终止，节点无法使用，提交工单也没人理。\n> > > \n> > > \n> > > 最近防火墙升级，节点断断续续跟断流似的。续年费=(  )\n> > \n> > 我觉得我可能是遇到了bug，应该不是跑路了。但是这个bug现在不给解决也挺头疼的，还是用不了。\n> \n> 工单没人理，服务商基本是开摆了，现在大多🪜现状都不乐观\n\n最新进展，给回复了。已经帮忙手动激活了。",
-        "createdAt": "2026-07-11T13:53:12Z"
-      },
-      {
-        "author": "jklsakg",
-        "text": "为什么你们还不稳定？最近两周我感觉我的很稳定。是取决于软件吗？最近好像技术也在升级，软件该升级升级",
-        "createdAt": "2026-07-11T12:59:50Z"
-      },
-      {
-        "author": "khiyb",
-        "text": "> > > 刚续费1年，显示服务已终止，节点无法使用，提交工单也没人理。\n> > \n> > \n> > 最近防火墙升级，节点断断续续跟断流似的。续年费=(  )\n> \n> 我觉得我可能是遇到了bug，应该不是跑路了。但是这个bug现在不给解决也挺头疼的，还是用不了。\n\n工单没人理，服务商基本是开摆了，现在大多🪜现状都不乐观",
-        "createdAt": "2026-07-11T09:05:38Z"
-      },
-      {
-        "author": "diaodiaodema",
-        "text": "> > 刚续费1年，显示服务已终止，节点无法使用，提交工单也没人理。\n> > \n> 最近防火墙升级，节点断断续续跟断流似的。续年费=(  )\n> \n我觉得我可能是遇到了bug，应该不是跑路了。但是这个bug现在不给解决也挺头疼的，还是用不了。",
-        "createdAt": "2026-07-11T02:10:32Z"
-      },
-      {
-        "author": "diaodiaodema",
-        "text": "> > 刚续费1年，显示服务已终止，节点无法使用，提交工单也没人理。\n> > \n> > <img alt=\"Image\" width=\"1157\" height=\"1829\" src=\"https://private-user-images.githubusercontent.com/136832289/619471168-771a7c55-aaf0-4b09-bd4a-449034c7a5ce.jpeg?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODM2MDk2NjYsIm5iZiI6MTc4MzYwOTM2NiwicGF0aCI6Ii8xMzY4MzIyODkvNjE5NDcxMTY4LTc3MWE3YzU1LWFhZjAtNGIwOS1iZDRhLTQ0OTAzNGM3YTVjZS5qcGVnP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI2MDcwOSUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNjA3MDlUMTUwMjQ2WiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9ODc4YzZlMzRjZWI0NjdkODk0OWMyYTQwZTgyMzRlYjA4YjE2N2ZiODk3NWYzNWM5ZTAyOWUzZDZiMjYyZjg1MSZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmcmVzcG9uc2UtY29udGVudC10eXBlPWltYWdlJTJGanBlZyJ9.Hj3Httsfc6nBsj6M-VXRe55cx9WIcYd4ZV1RIkLEf8U\"> <img alt=\"Image\" width=\"924\" height=\"2000\" src=\"https://private-user-images.githubusercontent.com/136832289/619471631-e4359f3a-7caa-42b9-ad7a-6a0a8cb37ae0.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODM2MDk2NjYsIm5iZiI6MTc4MzYwOTM2NiwicGF0aCI6Ii8xMzY4MzIyODkvNjE5NDcxNjMxLWU0MzU5ZjNhLTdjYWEtNDJiOS1hZDdhLTZhMGE4Y2IzN2FlMC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwNzA5JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDcwOVQxNTAyNDZaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jYzQ1YmUxZjBmNTI5NmUzMDhjMThlYTQ1NTI3YmZiOTlkZjAzZjVmZDY5YjA5NjViN2IxMDNiNGQ4YTQ4ZmQzJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.GKE5GGym23hxE00uwHwsctRm2EOBB-p_0JDT-e59lAo\">\n> \n> 是什么支撑你为它续费一年\n\n这家机场我已经用了好多年了，虽然有时候网络波动，但是整体来说还是挺好的。\n我想知道，我账单显示支付成功，但是服务没开启，是啥原因呢？不会是刚好赶上跑路了吧？\n![image](https://github.com/user-attachments/assets/071d2903-c435-431a-b356-52329d07c340)",
-        "createdAt": "2026-07-11T01:56:07Z"
-      },
-      {
-        "author": "khiyb",
-        "text": "> 刚续费1年，显示服务已终止，节点无法使用，提交工单也没人理。\n> \n最近防火墙升级，节点断断续续跟断流似的。续年费=(  )",
-        "createdAt": "2026-07-10T08:57:37Z"
-      },
-      {
-        "author": "hireling-hub",
-        "text": "> 刚续费1年，显示服务已终止，节点无法使用，提交工单也没人理。\n> \n> <img alt=\"Image\" width=\"1157\" height=\"1829\" src=\"https://private-user-images.githubusercontent.com/136832289/619471168-771a7c55-aaf0-4b09-bd4a-449034c7a5ce.jpeg?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODM2MDk2NjYsIm5iZiI6MTc4MzYwOTM2NiwicGF0aCI6Ii8xMzY4MzIyODkvNjE5NDcxMTY4LTc3MWE3YzU1LWFhZjAtNGIwOS1iZDRhLTQ0OTAzNGM3YTVjZS5qcGVnP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI2MDcwOSUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNjA3MDlUMTUwMjQ2WiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9ODc4YzZlMzRjZWI0NjdkODk0OWMyYTQwZTgyMzRlYjA4YjE2N2ZiODk3NWYzNWM5ZTAyOWUzZDZiMjYyZjg1MSZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmcmVzcG9uc2UtY29udGVudC10eXBlPWltYWdlJTJGanBlZyJ9.Hj3Httsfc6nBsj6M-VXRe55cx9WIcYd4ZV1RIkLEf8U\"> <img alt=\"Image\" width=\"924\" height=\"2000\" src=\"https://private-user-images.githubusercontent.com/136832289/619471631-e4359f3a-7caa-42b9-ad7a-6a0a8cb37ae0.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODM2MDk2NjYsIm5iZiI6MTc4MzYwOTM2NiwicGF0aCI6Ii8xMzY4MzIyODkvNjE5NDcxNjMxLWU0MzU5ZjNhLTdjYWEtNDJiOS1hZDdhLTZhMGE4Y2IzN2FlMC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwNzA5JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDcwOVQxNTAyNDZaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jYzQ1YmUxZjBmNTI5NmUzMDhjMThlYTQ1NTI3YmZiOTlkZjAzZjVmZDY5YjA5NjViN2IxMDNiNGQ4YTQ4ZmQzJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.GKE5GGym23hxE00uwHwsctRm2EOBB-p_0JDT-e59lAo\">\n\n是什么支撑你为它续费一年",
-        "createdAt": "2026-07-09T15:03:43Z"
-      },
-      {
-        "author": "diaodiaodema",
-        "text": "刚续费1年，显示服务已终止，节点无法使用，提交工单也没人理。\n\n<img width=\"1157\" height=\"1829\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/771a7c55-aaf0-4b09-bd4a-449034c7a5ce\" />\n\n<img width=\"1170\" height=\"2532\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/e4359f3a-7caa-42b9-ad7a-6a0a8cb37ae0\" />",
-        "createdAt": "2026-07-09T13:38:24Z"
-      },
-      {
-        "author": "FlyingCream",
-        "text": "> > > > 我之前有过手机和电脑一个能用的情况。现在不太清楚，大概是我白天一天都上班吧。有一点也比较重要：机场稳定性和用户的驻地也有差异，区别是某些省或地区不会有“软封”和“硬封”，相关的可以自己查。 iOS端不知道，我有苹果设备。\n> > > \n> > > \n> > > 我刚看到他们官网，有新消息了：西数以后将不再支持老板Clash客户端的使用，无敌了。 。 。 。 。\n> > \n> > \n> > 不支持老版软件没什么吧？更新软件应该不算什么问题，倒是都十多天了还没给我退款！ ！淦。看来是不认账了。\n> \n> 不是，他们协议上都写了本产品不支持退款。 。 。 。 。机场默认的规则，只有极少数你去问客服软磨硬泡没准行。干这行业是典型的灰色地带，一直如此，而且西数平心而论之前就已经算机场中性价比很高的一档了：二线扛把子。\n\n又哪个机场协议上不是写着不支持退款呢？我买来就不行，我甚至觉得是特殊时期，等了好几天才发工单问，工单回复就让我提交信息退款。别张嘴就来造谣别人软磨硬泡仅退款；干这行业是典型的灰色地带？他们干灰产赚钱，结果不能用，让我用我钱给他们托底是吧？灰产是有什么不能退款的苦衷吗；平心而论？性价比高上天，我也是买来就不能用，你平我的心论一下呗。皇军托你来带句话？\n\n<img width=\"1447\" height=\"456\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/cb3f5f6b-e87c-4882-9a93-53c44631eaad\" />",
-        "createdAt": "2026-07-09T00:55:42Z"
-      },
-      {
-        "author": "kudykafei",
-        "text": "<img width=\"836\" height=\"336\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/15d6fd35-1dc2-4539-b0ba-81371a0a79e3\" />westdata就是垃圾千万别用了，一个月30天最少炸10天，还不如我5块钱一个月的，千万别用！！！",
-        "createdAt": "2026-07-08T16:22:43Z"
-      },
-      {
-        "author": "hireling-hub",
-        "text": "> > 我之前有过手机和电脑一个能用一个不能用的情况。现在不太清楚，大概是我白天一天都上班吧。有一点也比较重要：机场稳定性和用户的所在地也有差异，区别是某个省或地区还会不会有“软封”和“硬封”，相关的可以自己查。iOS端不知道，因为我没有苹果设备。\n> \n> 我刚看见他们官网，有新消息了：西数以后将不再支持老版本Clash客户端的使用和更新了。。。。。\n\n不支持的是clash for Windows和clash x，这两都是上古元老了，早都没人用了，现在都是clash verge，还是一个鸟样",
-        "createdAt": "2026-07-08T14:19:27Z"
-      },
-      {
-        "author": "Mghaoge",
-        "text": "> > > 我之前有过手机和电脑一个能用的情况。现在不太清楚，大概是我白天一天都上班吧。有一点也比较重要：机场稳定性和用户的驻地也有差异，区别是某些省或地区不会有“软封”和“硬封”，相关的可以自己查。iOS端不知道，我有苹果设备。\n> > \n> > \n> > 我刚看到他们官网，有新消息了：西数以后将不再支持老板Clash客户端的使用，无敌了。。。。。\n> \n> 不支持老版软件没什么吧？更新软件应该不算什么问题，倒是都十多天了 还没给我退款！！淦。看来是不认账了。\n\n不是，他们协议上都写了本产品不支持退款。。。。。机场默认的规则，只有极少数你去问客服软磨硬泡没准行。干这行业是典型的灰色地带，一直如此，而且西数平心而论之前就已经算机场中性价比很高的一档了：二线扛把子。",
-        "createdAt": "2026-07-08T11:42:36Z"
-      },
-      {
-        "author": "zhangsr66-blip",
-        "text": "> > 我之前有过手机和电脑一个能用一个不能用的情况。现在不太清楚，大概是我白天一天都上班吧。有一点也比较重要：机场稳定性和用户的所在地也有差异，区别是某个省或地区还会不会有“软封”和“硬封”，相关的可以自己查。iOS端不知道，因为我没有苹果设备。\n> \n> 我刚看见他们官网，有新消息了：西数以后将不再支持老板Clash客户端的使用，无敌了。。。。。\n\n看了一下，是真的，不过更新了最新他们ios端的配置的教程，目前ios端也可用了。希望别跑路就行hhhh，跑了两条年付的quq",
-        "createdAt": "2026-07-08T08:56:18Z"
-      },
-      {
-        "author": "FlyingCream",
-        "text": "> > 我之前有过手机和电脑一个能用的情况。现在不太清楚，大概是我白天一天都上班吧。有一点也比较重要：机场稳定性和用户的驻地也有差异，区别是某些省或地区不会有“软封”和“硬封”，相关的可以自己查。iOS端不知道，我有苹果设备。\n> \n> 我刚看到他们官网，有新消息了：西数以后将不再支持老板Clash客户端的使用，无敌了。。。。。\n\n不支持老版软件没什么吧？更新软件应该不算什么问题，倒是都十多天了 还没给我退款！！淦。看来是不认账了。",
-        "createdAt": "2026-07-08T08:10:05Z"
-      },
-      {
-        "author": "Mghaoge",
-        "text": "> 我之前有过手机和电脑一个能用一个不能用的情况。现在不太清楚，大概是我白天一天都上班吧。有一点也比较重要：机场稳定性和用户的所在地也有差异，区别是某个省或地区还会不会有“软封”和“硬封”，相关的可以自己查。iOS端不知道，因为我没有苹果设备。\n\n我刚看见他们官网，有新消息了：西数以后将不再支持老版本Clash客户端的使用和更新了。。。。。",
-        "createdAt": "2026-07-08T08:06:08Z"
-      },
-      {
-        "author": "Mghaoge",
-        "text": "我之前有过手机和电脑一个能用一个不能用的情况。现在不太清楚，大概是我白天一天都上班吧。有一点也比较重要：机场稳定性和用户的所在地也有差异，区别是某个省或地区还会不会有“软封”和“硬封”，相关的可以自己查。iOS端不知道，因为我没有苹果设备。",
-        "createdAt": "2026-07-08T07:59:18Z"
-      },
-      {
-        "author": "zhangsr66-blip",
-        "text": "最近感觉真的崩的特别离谱，有没有小伙伴有下面这种情况：\n1. ios小火箭扫码或者手动添加订阅链接都失败，之前的也更新不了，显示获取订阅节点失败什么的。\n2.但是mac端用clash verge还是可以导入正常使用。\n发了官方工单也没有回复，最近体感特别差。",
-        "createdAt": "2026-07-08T07:16:10Z"
-      },
-      {
-        "author": "hireling-hub",
-        "text": "> 目前本人的移动连接西数这边暂时正常，今天一天的稳定性很可以。\n\n你用的时间不多，不然不可能一天稳定",
-        "createdAt": "2026-07-07T18:59:01Z"
-      },
-      {
-        "author": "hireling-hub",
-        "text": "> 我的是联通 到了下午就开始发疯了，夜里直接没法用了，持续快1个月了，联系工单 几天才回复，再回问一次直接强行关闭工单了..。。看样子是去求了\n\n我觉得跑路概率升至70%，因为它的官方频道也死了，近两个月已经没有发布任何通知和公告了",
-        "createdAt": "2026-07-07T18:57:39Z"
-      },
-      {
-        "author": "hireling-hub",
-        "text": "<img width=\"1516\" height=\"463\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/dbff3dbf-bcc9-4b3f-b46d-6eaaba70a402\" />\n它就像一个笑话",
-        "createdAt": "2026-07-07T18:55:44Z"
-      },
-      {
-        "author": "wang473208",
-        "text": "我的是联通 到了下午就开始发疯了，夜里直接没法用了，持续快1个月了，联系工单 几天才回复，再回问一次直接强行关闭工单了..。。看样子是去求了",
-        "createdAt": "2026-07-07T05:10:52Z"
-      },
-      {
-        "author": "Mghaoge",
-        "text": "目前本人的移动连接西数这边暂时正常，今天一天的稳定性很可以。",
-        "createdAt": "2026-07-05T14:10:41Z"
-      },
-      {
-        "author": "hireling-hub",
-        "text": "> 4月中转大规模拔线事件的影响还是很深远的….\n\n要么升级协议，要么全部玩完，但全部玩完的可能性很小，估计最近几个月即使技术更新，专线和中转价格也会集体上涨了，对于直连而言倒是一个好机会",
-        "createdAt": "2026-07-05T11:24:52Z"
-      },
-      {
-        "author": "jklsakg",
-        "text": "不知道是不是地区运营商ban入口，我这边使用就都正常\n\n> > 新来的，我也来说一下吧。这个WESTDATA机场我也用了挺长时间了，快一年了。他这个机场今年4月30号那天炸了，足足掉线五个小时。然后后来恢复了，我也一直用着他，还算挺稳定。然后昨天晚上开始我也是（我家的宽带和我的套餐都是联通的）：这个WESTDATA不停抽风，我都不知道到底是我还是他的问题。我有的时候WIFI路由器连着我的设备，上不了外网，结果我切换成4G流量模式，又能用了！有的时候电脑的某些节点炸了，结果我手机的Clash节点却是正常的。反反复复，我折腾了好几次，关了路由器再插上，还换了网络的DNS好几次，结果也没什么变化，还是老样子。PS：他现在为止暂时没有跑路迹象，我也刚才提交了一个工单，看他回不回吧。目前他官网也是正常的，但是确实还是在抽风的状态。\n> \n> 我感觉西数机场又有这些迹象了，这还不到一个月呢又开始不稳定了。目前电脑Clash端使用还算正常，手机端就又不行了（感觉应该又是节点被ip被ban了）。这次运营商的宽带换成移动的了，不过目前和联通使用起还没有什么区别。应该得再观察一下，花云的客服回答我说这个月中上旬应该会持续如此。。。。。",
-        "createdAt": "2026-07-05T02:00:17Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "4月中转大规模拔线事件的影响还是很深远的….",
-        "createdAt": "2026-07-05T01:42:30Z"
-      },
-      {
-        "author": "Mghaoge",
-        "text": "> 新来的，我也来说一下吧。这个WESTDATA机场我也用了挺长时间了，快一年了。他这个机场今年4月30号那天炸了，足足掉线五个小时。然后后来恢复了，我也一直用着他，还算挺稳定。然后昨天晚上开始我也是（我家的宽带和我的套餐都是联通的）：这个WESTDATA不停抽风，我都不知道到底是我还是他的问题。我有的时候WIFI路由器连着我的设备，上不了外网，结果我切换成4G流量模式，又能用了！有的时候电脑的某些节点炸了，结果我手机的Clash节点却是正常的。反反复复，我折腾了好几次，关了路由器再插上，还换了网络的DNS好几次，结果也没什么变化，还是老样子。PS：他现在为止暂时没有跑路迹象，我也刚才提交了一个工单，看他回不回吧。目前他官网也是正常的，但是确实还是在抽风的状态。\n\n我感觉西数机场又有这些迹象了，这还不到一个月呢又开始不稳定了。目前电脑Clash端使用还算正常，手机端就又不行了（感觉应该又是节点被ip被ban了）。这次运营商的宽带换成移动的了，不过目前和联通使用起还没有什么区别。应该得再观察一下，花云的客服回答我说这个月中上旬应该会持续如此。。。。。",
-        "createdAt": "2026-07-05T01:16:23Z"
-      },
-      {
-        "author": "hireling-hub",
-        "text": "> 我今天刚买的，一直订阅失败，退也退不了，还有救吗\n\n可以发工单申请退款，目前已经炸了一个月了，包括奶昔、花云、amy、ytoo、西数等在内的老牌专线、中转机场目前均处于不稳定状态，建议使用自建或直连机场/月付。",
-        "createdAt": "2026-07-04T15:43:47Z"
-      },
-      {
-        "author": "bryanjia222",
-        "text": "> 我今天刚买的，一直订阅失败，退也退不了，还有救吗\n\n这个机场我用了好几年了，之前几年也出现过这种大面积不稳定的情况，当时换成别的用了几个月换回来发现又能用了。有可能这次也是这种情况。机场确实挺好，跑了还是挺可惜的。",
-        "createdAt": "2026-07-04T15:33:20Z"
-      },
-      {
-        "author": "66dspan",
-        "text": "我今天刚买的，一直订阅失败，退也退不了，还有救吗",
-        "createdAt": "2026-07-04T15:09:06Z"
-      },
-      {
-        "author": "JINGQING233",
-        "text": "> > 用了4年了，虽然一直怕跑路一直是一个月一充，但真是好机场，相当稳定于是乎上个月提了工单，换了半年一跑，然后这个月马上就全部路完了，几乎没有稳定超过十分钟的节点……不知道是什么情况\n> \n> 我觉得这个家机场，感觉前景不太乐观，我工单也好几个小时没人理了。原来买机场就记得，千万要月付，不要年付，这个行当水很深的。而且没人会保证机场都是每年365天，24×7小时稳定的。咋说呢，且且珍惜吧，westdata这家机场一直都是二线的承载把子，价格实惠速度快还稳定：但也每个时期被恶意攻击然后节点爆炸。一定要留一个备用的，万一。\n\n你才几个小时，我六月份提交四五天也没人理，没办法只能买别家的机场红杏云，也是特别\n\n> 不知道现在这家机场正常了没有？这都两周时间了。。。。\n\n我今天又炸了，最近一个月内炸了两次了！",
-        "createdAt": "2026-07-03T13:10:29Z"
-      },
-      {
-        "author": "hireling-hub",
-        "text": "> 不知道现在这家机场正常了不？这都两个星期时间了。。。。",
-        "createdAt": "2026-06-30T06:35:21Z"
-      },
-      {
-        "author": "Mghaoge",
-        "text": "不知道现在这家机场正常了不？这都两个星期时间了。。。。",
-        "createdAt": "2026-06-29T10:24:44Z"
-      },
-      {
-        "author": "hireling-hub",
-        "text": "> 踩坑花云；转身又踩坑这个；工单联系已经让我申请退款了。退款话术和花云一模一样的模板 一字不差 网络也一模一样的差。 比花云好一点的是这个用延迟180的德国节点可以勉强不频繁掉线；花云是全掉没一个能用。\n\n花云和西部是一个东西，一个炸了，另一个肯定炸，但花云至少技术客服还在，西部是完全死了",
-        "createdAt": "2026-06-26T12:57:05Z"
-      },
-      {
-        "author": "hireling-hub",
-        "text": "<img width=\"850\" height=\"264\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/18a8c7e3-4e1b-4893-be4d-9d02884f2bf2\" />我也去申请退款了，但是要提供真实信息，机场退款都这样？",
-        "createdAt": "2026-06-26T12:56:05Z"
-      },
-      {
-        "author": "FlyingCream",
-        "text": "踩坑花云；转身又踩坑这个；工单联系已经让我申请退款了。退款话术和花云一模一样的模板 一字不差 网络也一模一样的差。 比花云好一点的是这个用延迟180的德国节点可以勉强不频繁掉线；花云是全掉没一个能用。",
-        "createdAt": "2026-06-26T02:37:24Z"
-      },
-      {
-        "author": "hireling-hub",
-        "text": "<img width=\"1122\" height=\"668\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/9bc5c1f1-cb32-404b-bc06-7a2cc9b6d6b9\" />哈哈哈哈哈哈哈哈哈哈哈哈哈哈",
-        "createdAt": "2026-06-23T14:24:47Z"
-      },
-      {
-        "author": "Mghaoge",
-        "text": "> 今天好像依然抽风严重\n\n我这边倒是一到晚上就开始卡的不行（延迟高的离谱），速度很慢很慢，我估摸是水管变小了，也不稳定了。",
-        "createdAt": "2026-06-22T09:15:24Z"
-      },
-      {
-        "author": "bryanjia222",
-        "text": "今天好像依然抽风严重",
-        "createdAt": "2026-06-22T08:28:14Z"
-      },
-      {
-        "author": "hireling-hub",
-        "text": "<img width=\"882\" height=\"521\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/92d01bbb-ef19-49ae-a43b-a32ecde555be\" />气笑了",
-        "createdAt": "2026-06-17T07:06:51Z"
-      },
-      {
-        "author": "Mghaoge",
-        "text": "> 现在好像还可以 不过好像还没回到最好状态 四月份拉闸了一次 一直用着还算稳定 主要是便宜性价比很高 不过用他家discord一直断连，其他家就这没问题\n\n网络状态貌似是恢复了，但是他家的工单已经毫无用处了，根本没人回复：本来就不多的沟通渠道也没了。",
-        "createdAt": "2026-06-17T06:17:36Z"
-      },
-      {
-        "author": "aon1ma",
-        "text": "现在好像还可以 不过好像还没回到最好状态 四月份拉闸了一次 一直用着还算稳定 主要是便宜性价比很高 不过用他家discord一直断连，其他家就这没问题",
-        "createdAt": "2026-06-17T05:25:33Z"
-      },
-      {
-        "author": "hireling-hub",
-        "text": "> > 我又回来了，貌似今天westdata的抽风好多了，节点也稳定了不少，似乎他们还在”坚守岗位“？反正我再用几天看看吧，后续有待观察。\n> \n> 老哥有推荐机场吗？老机场快不行了\n\n月付、观望，熬过去，老机场就依旧坚挺，熬不过去，机场圈大洗牌，会有更好的选择的",
-        "createdAt": "2026-06-16T17:22:50Z"
-      },
-      {
-        "author": "hireling-hub",
-        "text": "大晚上的都tm睡了，还抽风，抽上瘾了，一直都是对西部数据的好评，便宜、线路稳定，性价比高，现在真不知道说啥了,今天登上官网发现工单没有任何回复被悄悄关了，牛",
-        "createdAt": "2026-06-16T17:21:34Z"
-      },
-      {
-        "author": "646465465",
-        "text": "> 我又回来了，貌似今天westdata的抽风好多了，节点也稳定了不少，似乎他们还在”坚守岗位“？反正我再用几天看看吧，后续有待观察。\n\n老哥有推荐机场吗？老机场快不行了",
-        "createdAt": "2026-06-16T17:07:00Z"
-      },
-      {
-        "author": "hireling-hub",
-        "text": "> 请大家理性讨论，少扯淡。\n\n没错，发个这个给我弄懵逼了，跑这刷存在感来了",
-        "createdAt": "2026-06-16T13:10:05Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "请大家理性讨论，少扯淡。",
-        "createdAt": "2026-06-16T12:54:31Z"
-      },
-      {
-        "author": "hireling-hub",
-        "text": "> 我又回来了，貌似今天westdata的抽风好多了，节点也稳定了不少，似乎他们还在”坚守岗位“？反正我再用几天看看吧，后续有待观察。\n\n并非稳定，依旧在抽风",
-        "createdAt": "2026-06-16T07:37:49Z"
-      },
-      {
-        "author": "Mghaoge",
-        "text": "我又回来了，貌似今天westdata的抽风好多了，节点也稳定了不少，似乎他们还在”坚守岗位“？反正我再用几天看看吧，后续有待观察。",
-        "createdAt": "2026-06-16T05:10:04Z"
-      },
-      {
-        "author": "Mghaoge",
-        "text": "+1，我现在情况也是一模一样（一样的运营商一样的路由WiFi），有的时候手机能用电脑不能用，然后过了一会儿设备状况又反过来了。",
-        "createdAt": "2026-06-16T02:27:59Z"
-      },
-      {
-        "author": "jklsakg",
-        "text": "+1，感觉是机场的问题，我手机和电脑可用节点不一样，但连接的是同一个路由",
-        "createdAt": "2026-06-16T00:15:55Z"
-      },
-      {
-        "author": "harusol",
-        "text": "+1",
-        "createdAt": "2026-06-15T15:09:59Z"
-      },
-      {
-        "author": "Mghaoge",
-        "text": "> > 新来的，我也来说一下吧。这个WESTDATA机场我也用了挺长时间了，快一年了。他这个机场今年4月30号那天炸了，足足掉线五个小时。然后后来恢复了，我也一直用着他，还算挺稳定。然后昨天晚上开始我也是（我家的宽带和我的套餐都是联通的）：这个WESTDATA不停抽风，我都不知道到底是我还是他的问题。我有的时候WIFI路由器连着我的设备，上不了外网，结果我切换成4G流量模式，又能用了！有的时候电脑的某些节点炸了，结果我手机的Clash节点却是正常的。反反复复，我折腾了好几次，关了路由器再插上，还换了网络的DNS好几次，结果也没什么变化，还是老样子。PS：他现在为止暂时没有跑路迹象，我也刚才提交了一个工单，看他回不回吧。目前他官网也是正常的，但是确实还是在抽风的状态。\n> \n> 你这种有点像是ip被ban了，路由器的WiFi提供的ip被运营商检测到异常流量，从而导致节点无法连接，一般来说重启路由会解决，但是治标不治本，一段时间后被检测到还是会ban，要么只能自己上高防，但那不是买机场的初衷，机场应该有自己的ip更换机制，被ban后节点自动换ip才是正道理\n\n唉，现在想找一个稳定的机场上个外网越来越复杂困难了。主要也是大环境越来越差了（最近几年就没有好消息过，全是坏消息）。虽然我也想过哪怕再买一个小贵些的，但是实际上如果真的“大波动”来袭，实际上机场不分贫富都会或多或少的受到影响。",
-        "createdAt": "2026-06-15T13:32:11Z"
-      },
-      {
-        "author": "Mghaoge",
-        "text": "> 补充：印象中好像西部和花云的入口似乎是同一家？花云官方已经公布找到问题，并在三个工作日陆续恢复，不知道西部怎么样了，官方在5月份发布了一项问题排查的公告并解决后很久没有消息了\n\n机场一般都是集中买资源吧，毕竟国内的接入口其实就那么几个。花云我还真用过一年呢，但都是2023断断续续，然后2024长期月付。从去年初到现在我已经不用花云了，他家咋说呢，机场实力是有的但真的太贵了（比westdata贵了整整一倍）。",
-        "createdAt": "2026-06-15T13:27:27Z"
-      },
-      {
-        "author": "Mghaoge",
-        "text": "> 用了4年了，虽然一直怕跑路一直是一个月一充，但真是好机场，相当稳定 于是乎上个月提了工单，换成了半年一充，然后这个月马上就跑路全部了，几乎没有稳定超过十分钟的节点……不知道是什么情况\n\n我觉得这家机场，感觉前景不是很乐观，我那个工单也好几个小时没人理了。反正买机场就记住，千万要月付，不要年付，这个行当水很深的。并且没人会保证机场都是每年365天，24×7小时稳定的。咋说呢，且用且珍惜吧，westdata这家机场一直都是二线的扛把子，价格实惠速度快还稳定：但也每隔一段时间被恶意攻击然后节点爆炸。一定要留一个备用的，以防万一。",
-        "createdAt": "2026-06-15T13:19:03Z"
-      },
-      {
-        "author": "hireling-hub",
-        "text": "> 新来的，我也来说一下吧。这个WESTDATA机场我也用了挺长时间了，快一年了。他这个机场今年4月30号那天炸了，足足掉线五个小时。然后后来恢复了，我也一直用着他，还算挺稳定。然后昨天晚上开始我也是（我家的宽带和我的套餐都是联通的）：这个WESTDATA不停抽风，我都不知道到底是我还是他的问题。我有的时候WIFI路由器连着我的设备，上不了外网，结果我切换成4G流量模式，又能用了！有的时候电脑的某些节点炸了，结果我手机的Clash节点却是正常的。反反复复，我折腾了好几次，关了路由器再插上，还换了网络的DNS好几次，结果也没什么变化，还是老样子。PS：他现在为止暂时没有跑路迹象，我也刚才提交了一个工单，看他回不回吧。目前他官网也是正常的，但是确实还是在抽风的状态。\n\n你这种有点像是ip被ban了，路由器的WiFi提供的ip被运营商检测到异常流量，从而导致节点无法连接，一般来说重启路由会解决，但是治标不治本，一段时间后被检测到还是会ban，要么只能自己上高防，但那不是买机场的初衷，机场应该有自己的ip更换机制，被ban后节点自动换ip才是正道理",
-        "createdAt": "2026-06-15T12:24:14Z"
-      },
-      {
-        "author": "hireling-hub",
-        "text": "补充：印象中好像西部和花云的入口似乎是同一家？花云官方已经公布找到问题，并在三个工作日陆续恢复，不知道西部怎么样了，官方在5月份发布了一项问题排查的公告并解决后很久没有消息了",
-        "createdAt": "2026-06-15T12:16:55Z"
-      },
-      {
-        "author": "theveryfirstking",
-        "text": "用了4年了，虽然一直怕跑路一直是一个月一充，但真是好机场，相当稳定\n于是乎上个月提了工单，换成了半年一充，然后这个月马上就有跑路迹象了，几乎没有稳定超过十分钟的节点...不知道是什么情况",
-        "createdAt": "2026-06-15T11:54:10Z"
-      },
-      {
-        "author": "Mghaoge",
-        "text": "新来的，我也来说一下吧。这个WESTDATA机场我也用了挺长时间了，快一年了。他这个机场今年4月30号那天炸了，足足掉线五个小时。然后后来恢复了，我也一直用着他，还算挺稳定。然后昨天晚上开始我也是（我家的宽带和我的套餐都是联通的）：这个WESTDATA不停抽风，我都不知道到底是我还是他的问题。我有的时候WIFI路由器连着我的设备，上不了外网，结果我切换成4G流量模式，又能用了！有的时候电脑的某些节点炸了，结果我手机的Clash节点却是正常的。反反复复，我折腾了好几次，关了路由器再插上，还换了网络的DNS好几次，结果也没什么变化，还是老样子。PS：他现在为止暂时没有跑路迹象，我也刚才提交了一个工单，看他回不回吧。目前他官网也是正常的，但是确实还是在抽风的状态。",
-        "createdAt": "2026-06-15T07:47:41Z"
       }
     ]
   },

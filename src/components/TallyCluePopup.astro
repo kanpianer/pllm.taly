@@ -93,7 +93,7 @@ import tallyForm from '../data/tally-form.json';
     padding: 13px 15px;
     border: none;
     border-radius: 10px;
-    background: rgba(17, 24, 39, 0.55);
+    background: rgba(255, 255, 255, 0.05);
     color: var(--text);
     font: inherit;
     text-align: left;
@@ -101,9 +101,9 @@ import tallyForm from '../data/tally-form.json';
     cursor: pointer;
     transition: background 0.15s ease, transform 0.15s ease;
   }
-  .clue-option:hover { background: var(--surface-hover); transform: translateY(-1px); }
+  .clue-option:hover, .clue-option:focus-visible { background: rgba(16, 185, 129, 0.14); transform: translateY(-1px); }
   .clue-option-primary { background: rgba(110, 231, 183, 0.20); color: #e6f7ef; }
-  .clue-option-primary:hover { background: rgba(110, 231, 183, 0.26); }
+  .clue-option-primary:hover, .clue-option-primary:focus-visible { background: rgba(110, 231, 183, 0.26); }
   .clue-option-primary .clue-option-desc { color: #bdd8cd; }
   .clue-option-title { font-size: 0.94rem; font-weight: 650; }
   .clue-option-desc { font-size: 0.82rem; line-height: 1.45; color: var(--text-muted); }

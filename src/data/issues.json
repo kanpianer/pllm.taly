@@ -1,5 +1,73 @@
 [
   {
+    "id": 296,
+    "issueNumber": 296,
+    "source": "upstream",
+    "repository": "limbopro/Paolujichang",
+    "title": "[机场跑路/预警]极速云机场",
+    "state": "OPEN",
+    "url": "https://github.com/limbopro/Paolujichang/issues/296",
+    "createdAt": "2026-07-21T03:35:02Z",
+    "updatedAt": "2026-12-27T15:21:36Z",
+    "riskLevel": "high",
+    "labels": [
+      {
+        "name": "持续异常 ⚠️",
+        "color": "f59e0b"
+      },
+      {
+        "name": "预警",
+        "color": "d93f0b"
+      }
+    ],
+    "summary": "【机场】极速云 · 【现状】差 · 【不可用】6天天 · 【补充】无法联系客服，且尝试在支付宝申请退款后，商家直接关闭了我的账号，剩余使用时间归0！ - ： 极速云 ： https://905.jsy902.xyz/ ： 20天 ：1年 差，节点大部分不可用，即使连接几乎无法使用 ： 差 ：否 ： ： 6天 ： 联通 ： windows ： 无法联系客服，且尝试在支付宝申请退款后，商家直接关",
+    "body": "**机场名称**：  极速云\n**机场网址**：  https://905.jsy902.xyz/\n**已使用时长**：  20天\n**近期续费套餐时长**：1年\n**机场此前使用体验：**   差，节点大部分不可用，即使连接几乎无法使用\n**机场当前使用体验**：  差\n**机场当前能否与机场方取的联系**：否\n**近期不可用情况起止时间**：  \n**1周内的不可用天数**：  6天\n**所使用的运营商**：  联通\n**所使用的客户端**：   windows\n**其他细节补充**：  无法联系客服，且尝试在支付宝申请退款后，商家直接关闭了我的账号，剩余使用时间归0！\n\n**客服不回复**\n<img width=\"942\" height=\"623\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/df598b94-ace1-491e-97c5-5373644fe63f\" />\n\n**可以看到我申请工单的时候：\n注册时间：2026/06/26\n套餐名称：【端午特惠】年付-1000G\n到期时间：2027/06/26**\n<img width=\"1210\" height=\"575\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/f562b00d-0f93-4526-99f0-ddcf7279d5d9\" />\n\n**申请退款后，商家直接给我关停账号，剩余天数归0**\n<img width=\"1066\" height=\"452\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/0ad899d7-f30f-452f-a7aa-71e4e450c466\" />",
+    "commentCount": 8,
+    "reactionCount": 0,
+    "latestComments": [
+      {
+        "author": "MaxwellXSF",
+        "text": "我也买了,全红啊, 完全用不了, 就是一家骗子公司 ,客服天天回同样的问题, 就是不给解决,大家避雷",
+        "createdAt": "2026-12-27T13:34:31Z"
+      },
+      {
+        "author": "no2ooo",
+        "text": "确实 基本用不了了。",
+        "createdAt": "2026-12-23T02:26:27Z"
+      },
+      {
+        "author": "Lmce",
+        "text": "> 2026.11.16 全红，不能用，tg群禁言，客服不回复\n\n妈的 我买错了 我以为以前是其他的机场 这机场跑路了钱又退不了",
+        "createdAt": "2026-11-19T14:14:36Z"
+      },
+      {
+        "author": "axh2008",
+        "text": "我也是，极速云节点全红，不是延时高是Error，1000G才用了15.8G",
+        "createdAt": "2026-11-17T06:41:58Z"
+      },
+      {
+        "author": "13348874211-boop",
+        "text": "2026.11.16\n全红，不能用，tg群禁言，客服不回复",
+        "createdAt": "2026-11-16T02:17:25Z"
+      },
+      {
+        "author": "Mitchellkobe",
+        "text": "4月份买到现在，中间有不能用的，但是贵在便宜啊，现在还在用",
+        "createdAt": "2026-11-15T17:33:44Z"
+      },
+      {
+        "author": "welcomeH",
+        "text": "重点关注极速云，是不是要跑路，摆烂了，节点真的是一言难尽啊，不断更新订阅和刷新，一点用也没有，后来者注意避坑",
+        "createdAt": "2026-09-09T03:58:17Z"
+      },
+      {
+        "author": "xugaocai847-a11y",
+        "text": "我也是用的这个垃圾，几个月了，完全无法正常使用。反馈问题就是让更新客户端，更新节点，完全无用。电报群直接全部禁言，没人能发言了，让退费也是不退的",
+        "createdAt": "2026-08-09T05:07:27Z"
+      }
+    ]
+  },
+  {
     "id": 446,
     "issueNumber": 446,
     "source": "upstream",
@@ -4704,65 +4772,6 @@
         "author": "gezzdn",
         "text": "年费100g的套餐，结果现在只有50g每个月，找客服几天都看不到人回复。tg邮箱各项渠道都没办法联系到人。",
         "createdAt": "2026-04-19T12:57:30Z"
-      }
-    ]
-  },
-  {
-    "id": 296,
-    "issueNumber": 296,
-    "source": "upstream",
-    "repository": "limbopro/Paolujichang",
-    "title": "[机场跑路/预警]极速云机场",
-    "state": "OPEN",
-    "url": "https://github.com/limbopro/Paolujichang/issues/296",
-    "createdAt": "2026-07-21T03:35:02Z",
-    "updatedAt": "2026-12-23T02:26:27Z",
-    "riskLevel": "high",
-    "labels": [
-      {
-        "name": "预警",
-        "color": "d93f0b"
-      }
-    ],
-    "summary": "【机场】极速云 · 【现状】差 · 【不可用】6天天 · 【补充】无法联系客服，且尝试在支付宝申请退款后，商家直接关闭了我的账号，剩余使用时间归0！ - ： 极速云 ： https://905.jsy902.xyz/ ： 20天 ：1年 差，节点大部分不可用，即使连接几乎无法使用 ： 差 ：否 ： ： 6天 ： 联通 ： windows ： 无法联系客服，且尝试在支付宝申请退款后，商家直接关",
-    "body": "**机场名称**：  极速云\n**机场网址**：  https://905.jsy902.xyz/\n**已使用时长**：  20天\n**近期续费套餐时长**：1年\n**机场此前使用体验：**   差，节点大部分不可用，即使连接几乎无法使用\n**机场当前使用体验**：  差\n**机场当前能否与机场方取的联系**：否\n**近期不可用情况起止时间**：  \n**1周内的不可用天数**：  6天\n**所使用的运营商**：  联通\n**所使用的客户端**：   windows\n**其他细节补充**：  无法联系客服，且尝试在支付宝申请退款后，商家直接关闭了我的账号，剩余使用时间归0！\n\n**客服不回复**\n<img width=\"942\" height=\"623\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/df598b94-ace1-491e-97c5-5373644fe63f\" />\n\n**可以看到我申请工单的时候：\n注册时间：2026/06/26\n套餐名称：【端午特惠】年付-1000G\n到期时间：2027/06/26**\n<img width=\"1210\" height=\"575\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/f562b00d-0f93-4526-99f0-ddcf7279d5d9\" />\n\n**申请退款后，商家直接给我关停账号，剩余天数归0**\n<img width=\"1066\" height=\"452\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/0ad899d7-f30f-452f-a7aa-71e4e450c466\" />",
-    "commentCount": 7,
-    "reactionCount": 0,
-    "latestComments": [
-      {
-        "author": "no2ooo",
-        "text": "确实 基本用不了了。",
-        "createdAt": "2026-12-23T02:26:27Z"
-      },
-      {
-        "author": "Lmce",
-        "text": "> 2026.11.16 全红，不能用，tg群禁言，客服不回复\n\n妈的 我买错了 我以为以前是其他的机场 这机场跑路了钱又退不了",
-        "createdAt": "2026-11-19T14:14:36Z"
-      },
-      {
-        "author": "axh2008",
-        "text": "我也是，极速云节点全红，不是延时高是Error，1000G才用了15.8G",
-        "createdAt": "2026-11-17T06:41:58Z"
-      },
-      {
-        "author": "13348874211-boop",
-        "text": "2026.11.16\n全红，不能用，tg群禁言，客服不回复",
-        "createdAt": "2026-11-16T02:17:25Z"
-      },
-      {
-        "author": "Mitchellkobe",
-        "text": "4月份买到现在，中间有不能用的，但是贵在便宜啊，现在还在用",
-        "createdAt": "2026-11-15T17:33:44Z"
-      },
-      {
-        "author": "welcomeH",
-        "text": "重点关注极速云，是不是要跑路，摆烂了，节点真的是一言难尽啊，不断更新订阅和刷新，一点用也没有，后来者注意避坑",
-        "createdAt": "2026-09-09T03:58:17Z"
-      },
-      {
-        "author": "xugaocai847-a11y",
-        "text": "我也是用的这个垃圾，几个月了，完全无法正常使用。反馈问题就是让更新客户端，更新节点，完全无用。电报群直接全部禁言，没人能发言了，让退费也是不退的",
-        "createdAt": "2026-08-09T05:07:27Z"
       }
     ]
   },
